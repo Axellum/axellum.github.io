@@ -63,7 +63,7 @@
 				"@id": "https://auxfilsdesidees.fr/#site"
 			},
 			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/tab5-themes-fr.webp",
-			"dateModified": "2026-11-06"
+			"dateModified": "2026-11-29"
 		},
 		{
 			"@type": "BreadcrumbList",
@@ -127,6 +127,7 @@
 		<p class="chapeau">Un écran mural qui tourne directement sur un M5Stack Tab5 ou une Waveshare ESP32-P4 7B, sans navigateur : Home Assistant lui pousse ce qui a changé, et l'écran ne redessine que cela. C'est l'écran de ma maison.</p>
 		<ul class="liens">
 			<li><a class="principal" href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/install/">Installer depuis le navigateur</a></li>
+			<li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/demo/">L'essayer dans le navigateur</a></li>
 			<li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/fr/">Documentation</a></li>
 			<li><a href="https://github.com/Axellum/M5-Tab5-ESPHome-LVGL">Code sur GitHub</a></li>
 		</ul>
@@ -270,13 +271,18 @@
 	<h2 id="installer">Installer</h2>
 	<p>Pas besoin de compiler : il faut Chrome ou Edge sur un ordinateur et un câble USB-C qui transmet les données.</p>
 	<ol class="etapes">
-		<li>Ajouter les fichiers Home Assistant, par HACS (intégration « Tab5 ») ou avec l'archive à décompresser dans <code>config</code>.</li>
+		<li>Ajouter <a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/fr/installation/home-assistant-files/">les fichiers Home Assistant</a>, par HACS (intégration « Tab5 », recommandé) ou avec l'archive à décompresser dans <code>config</code>.</li>
 		<li>Installer le micrologiciel depuis <a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/install/">la page d'installation</a>, puis le Wi-Fi.</li>
 		<li>Ajouter l'écran dans Home Assistant (découverte ESPHome).</li>
 		<li>Choisir les sources météo et les calendriers.</li>
 		<li>Décrire les pièces, tuiles et capteurs avec un blueprint, sans reflasher.</li>
 	</ol>
-	<p>Les mises à jour arrivent ensuite par Home Assistant ; l'écran n'accepte que le micrologiciel signé par le projet. Tout est détaillé dans le <a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/fr/installation/">guide d'installation</a>.</p>
+	<p>Les mises à jour arrivent ensuite par Home Assistant ; l'écran n'accepte que le micrologiciel signé par le projet. Chaque étape, avec ses captures, est dans le guide.</p>
+	<ul class="liens">
+		<li><a class="principal" href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/fr/installation/">Guide d'installation</a></li>
+		<li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/install/">Installer depuis le navigateur</a></li>
+		<li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/demo/">L'essayer dans le navigateur, sans rien installer</a></li>
+	</ul>
 </section>
 
 <section class="bloc" aria-labelledby="comment">
