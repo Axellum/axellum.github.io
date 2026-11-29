@@ -2,7 +2,7 @@ chemin: /en/home-assistant-display/
 paire: ecran
 titre: Native ESP32-P4 Home Assistant display: Tab5, Waveshare 7B
 description: A native Home Assistant wall display on the ESP32-P4 (ESPHome, LVGL), no browser: weather, lights, heating, energy, music, voice. 21 themes, 7 languages.
-maj: 2026-11-06
+maj: 2026-11-29
 image: tab5-themes-en.webp
 fil: Home Assistant display
 menu: Home Assistant display
@@ -29,6 +29,7 @@ logo: logo-ecran.svg
 		<p class="chapeau">A wall display that runs directly on an M5Stack Tab5 or a Waveshare ESP32-P4 7B, with no browser: Home Assistant pushes what changed, and the screen redraws only that. It is the screen of my house.</p>
 		<ul class="liens">
 			<li><a class="principal" href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/install/">Install from the browser</a></li>
+			<li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/demo/">Try it in the browser</a></li>
 			<li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/en/">Documentation</a></li>
 			<li><a href="https://github.com/Axellum/M5-Tab5-ESPHome-LVGL">Code on GitHub</a></li>
 		</ul>
@@ -172,13 +173,18 @@ logo: logo-ecran.svg
 	<h2 id="install">Install</h2>
 	<p>No need to compile: you need Chrome or Edge on a computer and a USB-C cable that carries data.</p>
 	<ol class="etapes">
-		<li>Add the Home Assistant files, with HACS (the "Tab5" integration) or with the archive to unzip into <code>config</code>.</li>
+		<li>Add <a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/en/installation/home-assistant-files/">the Home Assistant files</a>, with HACS (the "Tab5" integration, recommended) or with the archive to unzip into <code>config</code>.</li>
 		<li>Install the firmware from <a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/install/">the install page</a>, then the Wi-Fi.</li>
 		<li>Add the screen to Home Assistant (ESPHome discovery).</li>
 		<li>Pick the weather sources and calendars.</li>
 		<li>Describe rooms, tiles and sensors with a blueprint, without reflashing.</li>
 	</ol>
-	<p>Updates then come through Home Assistant; the screen only accepts firmware signed by the project. Everything is in the <a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/en/installation/">installation guide</a>.</p>
+	<p>Updates then come through Home Assistant; the screen only accepts firmware signed by the project. Every step, with its screenshots, is in the guide.</p>
+	<ul class="liens">
+		<li><a class="principal" href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/en/installation/">Installation guide</a></li>
+		<li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/install/">Install from the browser</a></li>
+		<li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/demo/">Try it in the browser, nothing to install</a></li>
+	</ul>
 </section>
 
 <section class="bloc" aria-labelledby="how">
