@@ -74,10 +74,11 @@ def carte(page: dict, par_paire: dict) -> str:
 		logo = f'<img src="{fichier(projet["logo"])}" alt="">'
 	h1 = re.search(r"<h1[^>]*>(.*?)</h1>", corps, re.S)
 	titre = re.sub(r"<[^>]+>", "", h1.group(1)).strip() if h1 else page["titre"]
-	etiquette = re.search(r'<span class="etiquette">(.*?)</span>', corps)
+	# Étiquette des pages, ou sur-titre de l'accueil (« Vigie · météo et alertes », sans son logo)
+	etiquette = re.search(r'<span class="(?:etiquette|sur-titre)">(.*?)</span>', corps)
 	# Visuel : le schéma (moteur), sinon l'image principale du haut de page, sinon le logo du site en grand
 	schema = re.search(r'<figure class="schema">(.*?)</figure>', corps, re.S)
-	haut = re.search(r'<(?:div class="heros"|figure class="un")>.*?<img [^>]*src="([^"]+)"', corps, re.S)
+	haut = re.search(r'<(?:div class="heros"|figure class="un"|figure class="scene")>.*?<img [^>]*src="([^"]+)"', corps, re.S)
 	classe = ""
 	if schema:
 		visuel = schema.group(1).replace('href="/assets/', f'href="{ASSETS.as_uri()}/')
@@ -91,7 +92,7 @@ def carte(page: dict, par_paire: dict) -> str:
 		taille=60 if len(titre) <= 32 else 52 if len(titre) <= 48 else 46,
 		logo=logo,
 		marque=html.escape(construire.TEXTES[page["langue"]]["marque"]),
-		etiquette=f'<span class="etiquette">{etiquette.group(1)}</span>' if etiquette else "",
+		etiquette=f'<span class="etiquette">{re.sub(r"<[^>]+>", "", etiquette.group(1))}</span>' if etiquette else "",
 		titre=html.escape(titre),
 		chemin=html.escape(page["chemin"].rstrip("/")) if page["chemin"] not in ("/", "/en/") else "",
 		visuel=visuel,
