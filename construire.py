@@ -49,12 +49,12 @@ TEXTES = {
 		"projets": "Projets",
 		"ailleurs": "Ailleurs",
 		"doc_tab5": "Doc du Tab5",
-		"devise": "Des écrans et des outils pour la maison, faits avec l'IA et partagés au cas où.",
+		"devise": "Des outils ouverts pour la météo et la maison, faits avec l'IA et partagés au cas où.",
 		"nouveautes": "Nouveautés",
 		"notes": "Notes de version",
 		"flux": "Flux RSS",
 		"flux_titre": "Nouveautés · Aux fils des idées",
-		"flux_description": "Les versions publiées des projets d'Axel Duviella : l'écran Home Assistant, Vigie et le moteur IA.",
+		"flux_description": "Les versions publiées des projets d'Axel Duviella : Vigie, l'écran Home Assistant et le moteur IA.",
 		"deux_points": " : ",
 		"mois": ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
 			"novembre", "décembre"),
@@ -64,9 +64,9 @@ TEXTES = {
 			"<p>Projets personnels, non commerciaux, faits avec l'aide de l'IA et testés surtout chez moi. "
 			"Retours bienvenus sur <a href=\"https://github.com/Axellum\">GitHub</a>.</p>\n"
 			"\t<p>Éditeur : Axel Duviella, particulier, à titre non professionnel (France). Contact : "
-			"<a href=\"https://github.com/Axellum\">github.com/Axellum</a>. Hébergeur : OVH SAS, 2 rue Kellermann, "
-			"59100 Roubaix, France (<a href=\"https://www.ovhcloud.com/fr/\">ovhcloud.com</a>). Ce site ne dépose aucun "
-			"cookie et ne mesure pas ses visites.</p>"
+			"<a href=\"https://github.com/Axellum\">github.com/Axellum</a>. Hébergeur : Oracle France SAS, 6 avenue de "
+			"Messine, 75008 Paris, France, +33 1 57 60 20 20 (<a href=\"https://www.oracle.com/fr/\">oracle.com</a>) ; le serveur est "
+			"dans la région Oracle Cloud de Marseille. Ce site ne dépose aucun cookie et ne mesure pas ses visites.</p>"
 		),
 	},
 	"en": {
@@ -82,12 +82,12 @@ TEXTES = {
 		"projets": "Projects",
 		"ailleurs": "Elsewhere",
 		"doc_tab5": "Tab5 docs",
-		"devise": "Screens and tools for the home, made with AI and shared in case they help.",
+		"devise": "Open tools for the weather and the home, made with AI and shared in case they help.",
 		"nouveautes": "What's new",
 		"notes": "Release notes",
 		"flux": "RSS feed",
 		"flux_titre": "What's new · Aux fils des idées",
-		"flux_description": "Released versions of Axel Duviella's projects: the Home Assistant display, Vigie and the AI engine.",
+		"flux_description": "Released versions of Axel Duviella's projects: Vigie, the Home Assistant display and the AI engine.",
 		"deux_points": ": ",
 		"mois": ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
 			"November", "December"),
@@ -97,9 +97,9 @@ TEXTES = {
 			"<p>Personal, non-commercial projects, made with the help of AI and tested mostly at home. "
 			"Feedback welcome on <a href=\"https://github.com/Axellum\">GitHub</a>.</p>\n"
 			"\t<p>Publisher: Axel Duviella, private individual, non-professional (France). Contact: "
-			"<a href=\"https://github.com/Axellum\">github.com/Axellum</a>. Host: OVH SAS, 2 rue Kellermann, "
-			"59100 Roubaix, France (<a href=\"https://www.ovhcloud.com/en/\">ovhcloud.com</a>). This site sets no "
-			"cookies and does not measure its visits.</p>"
+			"<a href=\"https://github.com/Axellum\">github.com/Axellum</a>. Host: Oracle France SAS, 6 avenue de "
+			"Messine, 75008 Paris, France, +33 1 57 60 20 20 (<a href=\"https://www.oracle.com/\">oracle.com</a>); the server is in "
+			"Oracle Cloud's Marseille region. This site sets no cookies and does not measure its visits.</p>"
 		),
 	},
 }
@@ -122,8 +122,8 @@ LOGO = (
 	'<circle cx="19.2" cy="18.6" r="5" fill="#8fc0ff"/><circle cx="43.6" cy="13.2" r="4.4" fill="#f0a46f"/>'
 	'<circle cx="52.2" cy="24.4" r="4.2" fill="#e8ecf1"/></svg>'
 )
-# Script de la page (progression de lecture, sommaire, apparitions, agrandissement des images), mis en ligne
-# dans chaque page : environ 3,7 Ko (1,7 Ko compressé), aucune requête de plus.
+# Script de la page (progression de lecture, sommaire, agrandissement des images, bouton « Copier »), mis en ligne
+# dans chaque page : environ 2,8 Ko, aucune requête de plus.
 SCRIPT = (ICI / "gabarits" / "site.js").read_text(encoding="utf-8").strip()
 PERSONNE = {
 	"@type": "Person",
@@ -142,7 +142,15 @@ FLUX = "rss.xml"
 DEPOT = "https://github.com/Axellum/axellum.github.io/blob/main"
 # Anciennes adresses, gardées pour les liens déjà donnés : une page qui renvoie aussitôt vers la nouvelle (meta
 # refresh à 0 s, que Google prend pour une redirection définitive ; Caddy et GitHub Pages servent le même fichier).
-REDIRECTIONS = {"/ecran-vigie/": "/vigie/#ecran", "/en/vigie-display/": "/en/vigie/#display"}
+# L'écran Vigie (vigie-display) est remplacé par Meridien (décision d'Axel du 01/12/2026) : ses pages renvoient vers Meridien.
+REDIRECTIONS = {
+	"/ecran-vigie/": "/meridien/",
+	"/en/vigie-display/": "/en/meridien/",
+	"/vigie/m5stack-tab5/": "/meridien/",
+	"/vigie/waveshare-esp32-p4-7b/": "/meridien/",
+	"/en/vigie/m5stack-tab5/": "/en/meridien/",
+	"/en/vigie/waveshare-esp32-p4-7b/": "/en/meridien/",
+}
 
 
 def lire(fichier: Path, langue: str) -> dict:
@@ -258,6 +266,7 @@ def pied(page: dict, pages: list[dict]) -> str:
 		f'\t\t\t<nav aria-label="{t["ailleurs"]}"><p class="bas-titre">{t["ailleurs"]}</p><ul>'
 		'<li><a href="https://github.com/Axellum">GitHub</a></li>'
 		'<li><a href="https://vigie.auxfilsdesidees.fr/">Vigie</a></li>'
+		'<li><a href="https://www.youtube.com/channel/UCmMnfENr9qX3K3oTaCP0SUg">YouTube</a></li>'
 		'<li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/">' + t["doc_tab5"] + '</a></li>'
 		f'<li><a href="{nouveautes["chemin"]}{FLUX}">{t["flux"]}</a></li></ul></nav>\n'
 		'\t\t</div>\n'
@@ -477,8 +486,7 @@ def rendre(page: dict, pages: list[dict], par_paire: dict) -> str:
 <meta property="og:url" content="{url}">
 {partage}
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0e1319" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1117">
 <link rel="icon" href="{ICONE}" type="image/svg+xml">
 <link rel="stylesheet" href="{STYLE}">
 <script type="application/ld+json">
