@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vigie: the world&#x27;s weather warnings and disasters on a map</title>
-<meta name="description" content="The official weather warnings of 48 countries and the world&#x27;s natural disasters on one map, from 55 public sources. Free website, open API.">
+<meta name="description" content="Weather and warnings by place, France first: rain within the hour, sea, mountains, warnings for 48 countries. Website, Home Assistant, app, open API.">
 <link rel="canonical" href="https://auxfilsdesidees.fr/en/vigie/">
 <link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/vigie/">
 <link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/vigie/">
@@ -15,17 +15,16 @@
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:site_name" content="Aux fils des idées">
 <meta property="og:title" content="Vigie: the world&#x27;s weather warnings and disasters on a map">
-<meta property="og:description" content="The official weather warnings of 48 countries and the world&#x27;s natural disasters on one map, from 55 public sources. Free website, open API.">
+<meta property="og:description" content="Weather and warnings by place, France first: rain within the hour, sea, mountains, warnings for 48 countries. Website, Home Assistant, app, open API.">
 <meta property="og:url" content="https://auxfilsdesidees.fr/en/vigie/">
 <meta property="og:image" content="https://auxfilsdesidees.fr/assets/partage/en-vigie.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vigie: the world&#x27;s weather warnings and disasters on a map">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0e1319" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1117">
 <link rel="icon" href="/assets/icone.svg?v=8d13847f41" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=b0223300f7">
+<link rel="stylesheet" href="/assets/style.css?v=81340b9e9b">
 <script type="application/ld+json">
 {
 	"@context": "https://schema.org",
@@ -57,13 +56,13 @@
 			"@id": "https://auxfilsdesidees.fr/en/vigie/#page",
 			"url": "https://auxfilsdesidees.fr/en/vigie/",
 			"name": "Vigie: the world's weather warnings and disasters on a map",
-			"description": "The official weather warnings of 48 countries and the world's natural disasters on one map, from 55 public sources. Free website, open API.",
+			"description": "Weather and warnings by place, France first: rain within the hour, sea, mountains, warnings for 48 countries. Website, Home Assistant, app, open API.",
 			"inLanguage": "en",
 			"isPartOf": {
 				"@id": "https://auxfilsdesidees.fr/#site"
 			},
-			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/vigie-en.webp",
-			"dateModified": "2026-11-29"
+			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/vigie-site-en.webp",
+			"dateModified": "2026-12-01"
 		},
 		{
 			"@type": "BreadcrumbList",
@@ -85,7 +84,7 @@
 		{
 			"@type": "WebApplication",
 			"name": "Vigie",
-			"description": "The world's alerts in one place: official weather warnings and natural disasters on a map.",
+			"description": "Weather and warnings by place: rain within the hour, wind, sea, mountains and official weather warnings, in one place.",
 			"url": "https://vigie.auxfilsdesidees.fr/",
 			"applicationCategory": "WeatherApplication",
 			"operatingSystem": "Web",
@@ -94,7 +93,7 @@
 				"fr",
 				"en"
 			],
-			"image": "https://auxfilsdesidees.fr/assets/vigie-en.webp",
+			"image": "https://auxfilsdesidees.fr/assets/vigie-site-en.webp",
 			"author": {
 				"@id": "https://auxfilsdesidees.fr/#axel"
 			}
@@ -105,7 +104,7 @@
 			"codeRepository": "https://github.com/Axellum/vigie-api",
 			"programmingLanguage": "Python",
 			"license": "https://opensource.org/licenses/MIT",
-			"softwareVersion": "1.3.0",
+			"softwareVersion": "1.6.0",
 			"author": {
 				"@id": "https://auxfilsdesidees.fr/#axel"
 			}
@@ -114,19 +113,9 @@
 			"@type": "SoftwareSourceCode",
 			"name": "Vigie Web",
 			"codeRepository": "https://github.com/Axellum/vigie-web",
-			"programmingLanguage": "TypeScript",
-			"license": "https://opensource.org/licenses/MIT",
-			"author": {
-				"@id": "https://auxfilsdesidees.fr/#axel"
-			}
-		},
-		{
-			"@type": "SoftwareSourceCode",
-			"name": "Vigie Display",
-			"codeRepository": "https://github.com/Axellum/vigie-display",
 			"programmingLanguage": [
-				"C++",
-				"YAML"
+				"TypeScript",
+				"Kotlin"
 			],
 			"license": "https://opensource.org/licenses/MIT",
 			"author": {
@@ -142,7 +131,7 @@
 <header class="haut">
 	<div class="page ligne">
 		<a class="marque" href="/en/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#10151c"/><path d="M30 55V41C30 33 23 29 20 21M30 41C30 35 35 31 39 29" fill="none" stroke="#f0a46f" stroke-width="4.8" stroke-linecap="round"/><path d="M39 29C40.5 24.5 41.5 20 43 15.5M39 29C43 28 47 28 50.5 25.5" fill="none" stroke="#f0a46f" stroke-width="3.8" stroke-linecap="round"/><circle cx="19.2" cy="18.6" r="5" fill="#8fc0ff"/><circle cx="43.6" cy="13.2" r="4.4" fill="#f0a46f"/><circle cx="52.2" cy="24.4" r="4.2" fill="#e8ecf1"/></svg><span>Aux fils des idées</span></a>
-		<nav class="menu" aria-label="Main navigation"><ul><li><a href="/en/home-assistant-display/">Home Assistant display</a></li><li><a href="/en/vigie/" aria-current="page">Vigie</a></li><li><a href="/en/ai-engine/">AI engine</a></li><li><a href="/en/meridien/">Meridien</a></li><li><a href="/en/about/">About</a></li></ul></nav>
+		<nav class="menu" aria-label="Main navigation"><ul><li><a href="/en/vigie/" aria-current="page">Vigie</a></li><li><a href="/en/meridien/">Meridien</a></li><li><a href="/en/home-assistant-display/">Home Assistant display</a></li><li><a href="/en/ai-engine/">AI engine</a></li><li><a href="/en/about/">About</a></li></ul></nav>
 		<a class="langue" href="/vigie/" hreflang="fr" lang="fr">Français</a>
 	</div>
 	<div class="progression" aria-hidden="true"><span></span></div>
@@ -151,35 +140,69 @@
 <div class="page avec-sommaire">
 <main id="contenu">
 <nav class="fil" aria-label="Breadcrumb"><a href="/en/">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Vigie</span></nav>
-<nav class="onglets" aria-label="Project pages"><span class="onglets-projet"><img src="/assets/logo-vigie.svg" width="26" height="26" alt="">Vigie</span><ul><li><a href="/en/vigie/" aria-current="page">Overview</a></li><li><a href="/en/vigie/m5stack-tab5/">M5Stack Tab5</a></li><li><a href="/en/vigie/waveshare-esp32-p4-7b/">Waveshare 7B</a></li></ul></nav>
 <div class="heros">
 	<div>
-		<span class="etiquette">Alerts · world map</span>
-		<h1>Vigie, the world's alerts in one place</h1>
-		<p class="chapeau">The official weather warnings of 48 countries and natural disasters worldwide, on a map, on a "Near me" page and in Home Assistant.</p>
+		<span class="etiquette">Weather · warnings · France first</span>
+		<h1>Vigie, weather and warnings by place</h1>
+		<p class="chapeau">The rain of the coming hour, the wind, the sea, the mountains and the official warnings of 48 countries, in one place. A website, a Home Assistant integration, an Android app in testing and an open API; the Meridien screen will follow.</p>
 		<ul class="liens">
 			<li><a class="principal" href="https://vigie.auxfilsdesidees.fr/">Open Vigie</a></li>
-			<li><a href="https://vigie.auxfilsdesidees.fr/countries">Countries covered</a></li>
+			<li><a href="https://axellum.github.io/vigie-api/">The Home Assistant card demo</a></li>
 			<li><a href="https://github.com/Axellum/vigie-api">The API on GitHub</a></li>
 		</ul>
 	</div>
-	<figure><img fetchpriority="high" src="/assets/vigie-en.webp" width="960" height="600" alt="Vigie, world weather alerts and natural hazards: the map with current warnings, and the list of alerts by level on the left"></figure>
+	<figure><img fetchpriority="high" src="/assets/vigie-site-en.webp" width="1440" height="900" alt="The Vigie website: the world map coloured by each country's highest warning level, the list of warnings in force on the left and the timeline of the rain to come at the bottom"></figure>
 </div>
 
 <dl class="faits">
 	<div><dt>Official warnings</dt><dd>48 countries, 10 territories</dd></div>
-	<div><dt>Sources</dt><dd>55</dd></div>
+	<div><dt>Sources</dt><dd>90</dd></div>
 	<div><dt>Hazards</dt><dd>9 types</dd></div>
 	<div><dt>Languages</dt><dd>English, French</dd></div>
-	<div><dt>API</dt><dd>v1.3.0, open</dd></div>
+	<div><dt>API</dt><dd>v1.6.0, open</dd></div>
 	<div><dt>Code license</dt><dd>MIT</dd></div>
 </dl>
 
 <div class="note"><p>Vigie does not replace official warnings: always follow the instructions of your authorities.</p></div>
 
+<section class="bloc" aria-labelledby="family">
+	<h2 id="family">Four ways to read it</h2>
+	<p>The same data and the same reading everywhere: the answer first, the details after; a value Vigie does not know stays empty, never made up.</p>
+	<div class="grille">
+		<div>
+			<span class="etat">Online</span>
+			<h3>The website</h3>
+			<p>The weather and warnings of a place, the sea, the mountains, the sky, and the map of the world's warnings. No account needed; accounts, by invitation, add notifications.</p>
+			<a href="https://vigie.auxfilsdesidees.fr/">vigie.auxfilsdesidees.fr</a>
+		</div>
+		<div>
+			<span class="etat dispo">Available</span>
+			<h3>Home Assistant</h3>
+			<p>An integration and its dashboard card, no key or account.</p>
+			<a href="#home-assistant">In Home Assistant</a>
+		</div>
+		<div>
+			<span class="etat test">In testing</span>
+			<h3>The Android app</h3>
+			<p>The weather of your places, the sea and the map of spots, widgets and warnings as notifications. Not released yet.</p>
+			<a href="#android">The Android app</a>
+		</div>
+		<div>
+			<span class="etat prochain">Next project</span>
+			<h3>The screen: Meridien</h3>
+			<p>An ESP32-P4 touch screen that runs on its own, without Home Assistant. It takes over from the Vigie display.</p>
+			<a href="#display">The screen</a>
+		</div>
+	</div>
+</section>
+
 <section class="bloc" aria-labelledby="see">
 	<h2 id="see">What you will find</h2>
 	<div class="grille">
+		<div>
+			<h3>The weather of a place</h3>
+			<p>In France, the rain seen by radar then forecast in 5-minute steps, then by the quarter hour and hour by hour by Météo-France's models; the wind, the sea and beaches, the mountains, the sky. Elsewhere, the weather from Open-Meteo.</p>
+		</div>
 		<div>
 			<h3>The world map</h3>
 			<p>All current alerts, with a list filtered by level and type, then a page per country, per area and per alert, where the issuer's text is kept unchanged.</p>
@@ -192,12 +215,8 @@
 			<h3>Forecasts</h3>
 			<p>Cone and track of tropical storms, tsunami arrival times, and active fires seen by satellite (tick them on the map).</p>
 		</div>
-		<div>
-			<h3>Notifications</h3>
-			<p>For accounts, by invitation, with a passkey, no password or email: one alert per area and level, and at night only red alerts.</p>
-		</div>
 	</div>
-	<p>No ads, no audience measurement, no third-party script or font; the only cookie remembers the language.</p>
+	<p>No ads, no audience measurement, no third-party script or font; the only cookie remembers the language, and accounts add a sign-in cookie.</p>
 </section>
 
 <section class="bloc" aria-labelledby="hazards">
@@ -214,76 +233,27 @@
 	<p>When a country is not covered, the reason is shown (for instance a license that forbids redistribution). The full list, with licenses, is on <a href="https://vigie.auxfilsdesidees.fr/sources">the sources page</a>.</p>
 </section>
 
-<section class="bloc" aria-labelledby="parts">
-	<h2 id="parts">Four ways to use it</h2>
-	<div class="grille">
-		<div>
-			<h3>The website</h3>
-			<p>Maps, country pages, "Near me", accounts and notifications. SvelteKit and MapLibre, OpenFreeMap base map.</p>
-			<a href="https://github.com/Axellum/vigie-web">vigie-web on GitHub</a>
-		</div>
-		<div>
-			<h3>The API</h3>
-			<p>All sources in one format: GeoJSON, CAP 1.2, JSON, and a compact frame for small screens. An unknown value stays empty, never made up. Python and FastAPI.</p>
-			<a href="https://github.com/Axellum/vigie-api">vigie-api on GitHub</a>
-		</div>
-		<div>
-			<h3>Home Assistant</h3>
-			<p>An integration, through Home Assistant's Marketplace or HACS: the warnings of the place (highest level, active warning, start, upgrade and end events), the earthquakes nearby, the weather of the place and a dashboard card. No key, no account.</p>
-			<a href="https://github.com/Axellum/vigie-api/blob/main/docs/install-home-assistant.md">Install it in five steps</a>
-		</div>
-		<div>
-			<h3>The screen</h3>
-			<p>A standalone alert screen, without Home Assistant, for the Waveshare ESP32-P4 7B or the M5Stack Tab5: world map, the 5 most severe hazards with distance and direction, weather. ESPHome and LVGL.</p>
-			<a href="#display">The alert display</a>
-		</div>
-	</div>
+<section class="bloc" aria-labelledby="home-assistant">
+	<h2 id="home-assistant">In Home Assistant</h2>
+	<p>An integration, through Home Assistant's Marketplace or HACS: the warnings of the place (highest level, active warning, start, upgrade and end events), the earthquakes nearby, the weather of the place and a dashboard card. No key, no account.</p>
+	<p>The card comes with the integration. Its pages can be chosen: Home, Details, Alerts, Sea, Mountain, “Normal?” and Map. An <a href="https://axellum.github.io/vigie-api/">online demo</a> runs it without Home Assistant, on recorded API answers.</p>
+	<ul class="liens">
+		<li><a href="https://github.com/Axellum/vigie-api/blob/main/docs/install-home-assistant.md">Install it in five steps</a></li>
+		<li><a href="https://axellum.github.io/vigie-api/">Try the card</a></li>
+	</ul>
+</section>
+
+<section class="bloc" aria-labelledby="android">
+	<h2 id="android">The Android app</h2>
+	<p>A native app (Kotlin and Jetpack Compose), in the <a href="https://github.com/Axellum/vigie-web">vigie-web</a> repository: a home page for your places, the sea and a map of spots (surf, kite and wing, boating, shore fishing) with a verdict per activity, home-screen widgets and warnings as notifications.</p>
+	<p>It is being tested on my phone and is not released yet: no install link for now.</p>
 </section>
 
 <section class="bloc" aria-labelledby="display">
-	<h2 id="display">The alert display</h2>
-	<p>A touch screen standing in the house, showing the disasters under way around the world and the weather of the places that matter to you. It stands on its own: no Home Assistant, no app, just Wi-Fi. Its firmware, <a href="https://github.com/Axellum/vigie-display">vigie-display</a>, is made with ESPHome and LVGL, under the MIT licence, in English or French.</p>
-	<div class="grille">
-		<div>
-			<h3>The status bar</h3>
-			<p>The link to the API (up to date, waiting, unreachable, with the age of the data), the date and time of the zone on screen.</p>
-		</div>
-		<div>
-			<h3>The world map</h3>
-			<p>Current hazards as dots coloured by severity (red, orange, yellow, green), and the zones you watch.</p>
-		</div>
-		<div>
-			<h3>The five most severe</h3>
-			<p>Earthquake, cyclone, volcano, flood, fire… with the magnitude when there is one, the source title, distance and direction from the zone on screen, and the age of the alert.</p>
-		</div>
-		<div>
-			<h3>The weather</h3>
-			<p>Current weather, wind and gusts, humidity, rain in the next hour, air quality, waves for coastal zones and a five-day forecast. Touch the panel to go to the next zone.</p>
-		</div>
-	</div>
-	<p>A value the API does not know is left off the screen, never invented. If the API stops answering, or an answer arrives incomplete, the screen keeps the last data and says so in the status bar.</p>
-	<div class="choix">
-		<article class="carte">
-			<figure><img src="/assets/vigie-ecran-tab5-en.webp" width="1280" height="720" loading="lazy" alt="The Vigie alerts screen on the M5Stack Tab5 at 1280 × 720: world map of warnings and weather panel"></figure>
-			<div>
-				<span class="etiquette">5 inch · 1280 × 720</span>
-				<h3><a href="/en/vigie/m5stack-tab5/">M5Stack Tab5</a></h3>
-				<p>The 7B layout scaled up by 20 %. Ran on an ST7121 from 2026-10-28; ST7123 and ILI9881C compiled, not yet run.</p>
-				<span class="suite">Vigie on the Tab5 and its configuration</span>
-			</div>
-		</article>
-		<article class="carte">
-			<figure><img src="/assets/vigie-ecran-waveshare-7b-en.webp" width="1024" height="600" loading="lazy" alt="The Vigie alerts screen on the Waveshare ESP32-P4 7B at 1024 × 600: world map of warnings and weather panel"></figure>
-			<div>
-				<span class="etiquette">7 inch · 1024 × 600</span>
-				<h3><a href="/en/vigie/waveshare-esp32-p4-7b/">Waveshare ESP32-P4 7B</a></h3>
-				<p>The reference layout, to the pixel. Tested on the board on 2026-10-20.</p>
-				<span class="suite">Vigie on the 7B and its configuration</span>
-			</div>
-		</article>
-	</div>
-	<p class="legende">Rendered from the firmware itself on a PC by continuous integration, with a live frame of the public API.</p>
-	<p>Every minute the screen asks the Vigie API for one compact frame; it never talks to the sources directly, nor to Home Assistant. With the public API (<code>https://vigie.auxfilsdesidees.fr</code>, free but rate-limited and with no guarantee of service), it shows the demo zones: Paris, Tokyo, Pointe-à-Pitre, San Francisco and Reykjavik in October 2026. With your own API, on a PC, a NAS or a Raspberry Pi on your network, it shows the zones you add to it.</p>
+	<h2 id="display">The screen: Meridien</h2>
+	<p>Vigie's screen is now <a href="/en/meridien/">Meridien</a>: an ESP32-P4 touch screen that runs on its own, without Home Assistant or ESPHome, and reads the Vigie API for its warnings, its sea page and its climate normals. It is the next project, after the app and the Home Assistant integration.</p>
+	<p>The first alert display, <a href="https://github.com/Axellum/vigie-display">vigie-display</a> (ESPHome and LVGL, for the M5Stack Tab5 and the Waveshare 7B), has been set aside since November 2026: its code stays on GitHub, it is no longer developed.</p>
+	<ul class="liens"><li><a href="/en/meridien/">Meridien in detail</a></li></ul>
 </section>
 
 <section class="bloc" aria-labelledby="api">
@@ -304,28 +274,27 @@
 	<p>Turkey has no reusable official feed. At the request of a user of the Home Assistant display, Vigie computes an unofficial pre-alert per province from the ECMWF model, available only in the API and as an option in the Home Assistant integration. Over the test year it caught 63% of episodes on the day and 71% the day before, and no wind episode: it in no way replaces the warnings of the Turkish weather service.</p>
 </section>
 </main>
-<aside class="sommaire"><nav aria-label="On this page"><p class="sommaire-titre">On this page</p><ul><li><a href="#see">What you will find</a></li><li><a href="#hazards">Hazards and sources</a></li><li><a href="#parts">Four ways to use it</a></li><li><a href="#display">The alert display</a></li><li><a href="#api">The public API</a></li><li><a href="#experimental">Experimental: a pre-alert for Turkey</a></li></ul></nav></aside>
+<aside class="sommaire"><nav aria-label="On this page"><p class="sommaire-titre">On this page</p><ul><li><a href="#family">Four ways to read it</a></li><li><a href="#see">What you will find</a></li><li><a href="#hazards">Hazards and sources</a></li><li><a href="#home-assistant">In Home Assistant</a></li><li><a href="#android">The Android app</a></li><li><a href="#display">The screen: Meridien</a></li><li><a href="#api">The public API</a></li><li><a href="#experimental">Experimental: a pre-alert for Turkey</a></li></ul></nav></aside>
 </div>
 <button class="sommaire-bouton" type="button" popovertarget="sommaire-mobile" aria-label="On this page"><span>On this page</span></button>
-<nav id="sommaire-mobile" class="sommaire-mobile" popover aria-label="On this page"><p class="sommaire-titre">On this page</p><ul><li><a href="#see">What you will find</a></li><li><a href="#hazards">Hazards and sources</a></li><li><a href="#parts">Four ways to use it</a></li><li><a href="#display">The alert display</a></li><li><a href="#api">The public API</a></li><li><a href="#experimental">Experimental: a pre-alert for Turkey</a></li></ul></nav>
+<nav id="sommaire-mobile" class="sommaire-mobile" popover aria-label="On this page"><p class="sommaire-titre">On this page</p><ul><li><a href="#family">Four ways to read it</a></li><li><a href="#see">What you will find</a></li><li><a href="#hazards">Hazards and sources</a></li><li><a href="#home-assistant">In Home Assistant</a></li><li><a href="#android">The Android app</a></li><li><a href="#display">The screen: Meridien</a></li><li><a href="#api">The public API</a></li><li><a href="#experimental">Experimental: a pre-alert for Turkey</a></li></ul></nav>
 
 <footer class="bas">
 	<div class="page">
 		<div class="bas-haut">
-			<div><a class="marque" href="/en/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#10151c"/><path d="M30 55V41C30 33 23 29 20 21M30 41C30 35 35 31 39 29" fill="none" stroke="#f0a46f" stroke-width="4.8" stroke-linecap="round"/><path d="M39 29C40.5 24.5 41.5 20 43 15.5M39 29C43 28 47 28 50.5 25.5" fill="none" stroke="#f0a46f" stroke-width="3.8" stroke-linecap="round"/><circle cx="19.2" cy="18.6" r="5" fill="#8fc0ff"/><circle cx="43.6" cy="13.2" r="4.4" fill="#f0a46f"/><circle cx="52.2" cy="24.4" r="4.2" fill="#e8ecf1"/></svg><span>Aux fils des idées</span></a><p>Screens and tools for the home, made with AI and shared in case they help.</p></div>
-			<nav aria-label="Projects"><p class="bas-titre">Projects</p><ul><li><a href="/en/home-assistant-display/">Home Assistant display</a></li><li><a href="/en/vigie/">Vigie</a></li><li><a href="/en/ai-engine/">AI engine</a></li><li><a href="/en/meridien/">Meridien</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/news/">What's new</a></li></ul></nav>
-			<nav aria-label="Elsewhere"><p class="bas-titre">Elsewhere</p><ul><li><a href="https://github.com/Axellum">GitHub</a></li><li><a href="https://vigie.auxfilsdesidees.fr/">Vigie</a></li><li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/">Tab5 docs</a></li><li><a href="/en/news/rss.xml">RSS feed</a></li></ul></nav>
+			<div><a class="marque" href="/en/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#10151c"/><path d="M30 55V41C30 33 23 29 20 21M30 41C30 35 35 31 39 29" fill="none" stroke="#f0a46f" stroke-width="4.8" stroke-linecap="round"/><path d="M39 29C40.5 24.5 41.5 20 43 15.5M39 29C43 28 47 28 50.5 25.5" fill="none" stroke="#f0a46f" stroke-width="3.8" stroke-linecap="round"/><circle cx="19.2" cy="18.6" r="5" fill="#8fc0ff"/><circle cx="43.6" cy="13.2" r="4.4" fill="#f0a46f"/><circle cx="52.2" cy="24.4" r="4.2" fill="#e8ecf1"/></svg><span>Aux fils des idées</span></a><p>Open tools for the weather and the home, made with AI and shared in case they help.</p></div>
+			<nav aria-label="Projects"><p class="bas-titre">Projects</p><ul><li><a href="/en/vigie/">Vigie</a></li><li><a href="/en/meridien/">Meridien</a></li><li><a href="/en/home-assistant-display/">Home Assistant display</a></li><li><a href="/en/ai-engine/">AI engine</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/news/">What's new</a></li></ul></nav>
+			<nav aria-label="Elsewhere"><p class="bas-titre">Elsewhere</p><ul><li><a href="https://github.com/Axellum">GitHub</a></li><li><a href="https://vigie.auxfilsdesidees.fr/">Vigie</a></li><li><a href="https://www.youtube.com/channel/UCmMnfENr9qX3K3oTaCP0SUg">YouTube</a></li><li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/">Tab5 docs</a></li><li><a href="/en/news/rss.xml">RSS feed</a></li></ul></nav>
 		</div>
 		<p>Personal, non-commercial projects, made with the help of AI and tested mostly at home. Feedback welcome on <a href="https://github.com/Axellum">GitHub</a>.</p>
-	<p>Publisher: Axel Duviella, private individual, non-professional (France). Contact: <a href="https://github.com/Axellum">github.com/Axellum</a>. Host: OVH SAS, 2 rue Kellermann, 59100 Roubaix, France (<a href="https://www.ovhcloud.com/en/">ovhcloud.com</a>). This site sets no cookies and does not measure its visits.</p>
+	<p>Publisher: Axel Duviella, private individual, non-professional (France). Contact: <a href="https://github.com/Axellum">github.com/Axellum</a>. Host: Oracle France SAS, 6 avenue de Messine, 75008 Paris, France, +33 1 57 60 20 20 (<a href="https://www.oracle.com/">oracle.com</a>); the server is in Oracle Cloud's Marseille region. This site sets no cookies and does not measure its visits.</p>
 	</div>
 </footer>
 <script>
-/* Aux fils des idées : progression de lecture, sommaire qui suit la lecture, apparitions au défilement,
-   agrandissement des images, bouton « Copier » des exemples de code. Sans bibliothèque ; rien ne bouge si le
-   système demande moins d'animations. */
+/* Aux fils des idées : progression de lecture, sommaire qui suit la lecture, agrandissement des images, bouton
+   « Copier » des exemples de code. Sans bibliothèque ; rien n'apparaît en fondu : tout est là dès le chargement. */
 (() => {
-	const d = document, h = d.documentElement, calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+	const d = document, h = d.documentElement;
 	h.classList.add("js");
 	const liens = [...d.querySelectorAll(".sommaire a, .sommaire-mobile a")];
 	const titres = [...new Set(liens.map(a => a.hash))].map(x => d.getElementById(x.slice(1))).filter(Boolean);
@@ -349,23 +318,6 @@
 	addEventListener("resize", maj);
 	maj();
 	d.getElementById("sommaire-mobile")?.addEventListener("click", e => e.target.closest("a") && e.currentTarget.hidePopover());
-	if (!calme && "IntersectionObserver" in window) {
-		const vu = new IntersectionObserver(es => es.forEach(e => {
-			if (e.isIntersecting) {
-				const x = e.target;
-				x.classList.add("vu");
-				vu.unobserve(x);
-				setTimeout(() => x.style.transitionDelay = "", 900);
-			}
-		}), { rootMargin: "0px 0px -6% 0px" });
-		d.querySelectorAll("main > section > :not(.grille, .cartes), main > .faits, .grille > *, .cartes > *, .journal li").forEach(x => {
-			if (x.getBoundingClientRect().top < innerHeight) return;
-			const rang = [...x.parentElement.children].indexOf(x);
-			if (x.parentElement.matches(".grille, .cartes, .journal ul")) x.style.transitionDelay = Math.min(rang, 4) * 70 + "ms";
-			x.classList.add("revele");
-			vu.observe(x);
-		});
-	}
 	const fr = h.lang === "fr";
 	d.querySelectorAll(".code").forEach(bloc => {
 		const b = d.createElement("button"), code = bloc.querySelector("code");
@@ -384,7 +336,7 @@
 	loupe.addEventListener("click", () => loupe.close());
 	d.body.append(loupe);
 	d.querySelectorAll("main figure img").forEach(img => {
-		if (img.closest(".diaporama, .collage")) return;
+		if (img.closest(".diaporama, .scene")) return;
 		img.classList.add("agrandir");
 		img.addEventListener("click", () => {
 			const grande = loupe.firstChild;

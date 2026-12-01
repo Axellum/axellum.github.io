@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aux fils des idées · projets d&#x27;Axel Duviella</title>
-<meta name="description" content="Projets d&#x27;Axel Duviella, gratuits et ouverts : un écran Home Assistant natif pour M5Stack Tab5 et Waveshare 7B, les alertes du monde Vigie, un moteur IA.">
+<meta name="description" content="Projets ouverts d&#x27;Axel Duviella : Vigie, la météo et les alertes par lieu (site, Home Assistant, appli), l&#x27;écran Meridien, un écran Home Assistant.">
 <link rel="canonical" href="https://auxfilsdesidees.fr/">
 <link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/">
 <link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/">
@@ -15,17 +15,16 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="Aux fils des idées">
 <meta property="og:title" content="Aux fils des idées · projets d&#x27;Axel Duviella">
-<meta property="og:description" content="Projets d&#x27;Axel Duviella, gratuits et ouverts : un écran Home Assistant natif pour M5Stack Tab5 et Waveshare 7B, les alertes du monde Vigie, un moteur IA.">
+<meta property="og:description" content="Projets ouverts d&#x27;Axel Duviella : Vigie, la météo et les alertes par lieu (site, Home Assistant, appli), l&#x27;écran Meridien, un écran Home Assistant.">
 <meta property="og:url" content="https://auxfilsdesidees.fr/">
 <meta property="og:image" content="https://auxfilsdesidees.fr/assets/partage/fr-accueil.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Aux fils des idées · projets d&#x27;Axel Duviella">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0e1319" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1117">
 <link rel="icon" href="/assets/icone.svg?v=8d13847f41" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=b0223300f7">
+<link rel="stylesheet" href="/assets/style.css?v=81340b9e9b">
 <script type="application/ld+json">
 {
 	"@context": "https://schema.org",
@@ -57,13 +56,13 @@
 			"@id": "https://auxfilsdesidees.fr/#page",
 			"url": "https://auxfilsdesidees.fr/",
 			"name": "Aux fils des idées · projets d'Axel Duviella",
-			"description": "Projets d'Axel Duviella, gratuits et ouverts : un écran Home Assistant natif pour M5Stack Tab5 et Waveshare 7B, les alertes du monde Vigie, un moteur IA.",
+			"description": "Projets ouverts d'Axel Duviella : Vigie, la météo et les alertes par lieu (site, Home Assistant, appli), l'écran Meridien, un écran Home Assistant.",
 			"inLanguage": "fr",
 			"isPartOf": {
 				"@id": "https://auxfilsdesidees.fr/#site"
 			},
-			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/partage.jpg",
-			"dateModified": "2026-11-26"
+			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/vigie-site-fr.webp",
+			"dateModified": "2026-12-01"
 		}
 	]
 }
@@ -74,7 +73,7 @@
 <header class="haut">
 	<div class="page ligne">
 		<a class="marque" href="/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#10151c"/><path d="M30 55V41C30 33 23 29 20 21M30 41C30 35 35 31 39 29" fill="none" stroke="#f0a46f" stroke-width="4.8" stroke-linecap="round"/><path d="M39 29C40.5 24.5 41.5 20 43 15.5M39 29C43 28 47 28 50.5 25.5" fill="none" stroke="#f0a46f" stroke-width="3.8" stroke-linecap="round"/><circle cx="19.2" cy="18.6" r="5" fill="#8fc0ff"/><circle cx="43.6" cy="13.2" r="4.4" fill="#f0a46f"/><circle cx="52.2" cy="24.4" r="4.2" fill="#e8ecf1"/></svg><span>Aux fils des idées</span></a>
-		<nav class="menu" aria-label="Navigation principale"><ul><li><a href="/ecran-home-assistant/">Écran Home Assistant</a></li><li><a href="/vigie/">Vigie</a></li><li><a href="/moteur-ia/">Moteur IA</a></li><li><a href="/meridien/">Meridien</a></li><li><a href="/a-propos/">À propos</a></li></ul></nav>
+		<nav class="menu" aria-label="Navigation principale"><ul><li><a href="/vigie/">Vigie</a></li><li><a href="/meridien/">Meridien</a></li><li><a href="/ecran-home-assistant/">Écran Home Assistant</a></li><li><a href="/moteur-ia/">Moteur IA</a></li><li><a href="/a-propos/">À propos</a></li></ul></nav>
 		<a class="langue" href="/en/" hreflang="en" lang="en">English</a>
 	</div>
 	<div class="progression" aria-hidden="true"><span></span></div>
@@ -82,78 +81,99 @@
 
 <div class="page">
 <main id="contenu">
-<section class="accueil-heros" aria-labelledby="titre">
-	<svg class="fils" viewBox="0 0 1440 520" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-		<path d="M-20 380C220 260 380 420 620 300S1020 120 1460 230"/>
-		<path d="M-20 300C260 200 420 340 700 250S1100 60 1460 140"/>
-		<path d="M-20 450C300 360 520 480 820 380S1200 260 1460 330"/>
-		<path d="M-20 200C200 150 460 260 760 170S1180 20 1460 70"/>
-	</svg>
+<section class="vitrine" aria-labelledby="titre">
 	<div>
-		<span class="etiquette">Domotique · écrans · IA</span>
-		<h1 id="titre">Mes projets, partagés au cas où</h1>
-		<p class="chapeau">Je m'appelle Axel. Je fabrique des écrans et des outils pour ma maison, avec l'aide de l'IA, et je les partage au cas où ils serviraient à quelqu'un d'autre. Tout est gratuit, le code est ouvert, sans publicité ni pistage.</p>
+		<span class="sur-titre"><img src="/assets/logo-vigie.svg" width="28" height="28" alt="">Vigie · météo et alertes</span>
+		<h1 id="titre">La météo de chez vous, <em>lisible d'un coup d'œil</em></h1>
+		<p class="chapeau">Vigie rassemble au même endroit la pluie de l'heure qui vient, le vent, la mer, la montagne et les vigilances officielles. Pensée d'abord pour la France et l'outre-mer, elle se lit sur le web et dans Home Assistant ; une appli Android est en test, un écran suivra.</p>
 		<ul class="liens">
-			<li><a class="principal" href="#projets">Voir les projets</a></li>
-			<li><a href="https://github.com/Axellum">GitHub</a></li>
+			<li><a class="principal" href="https://vigie.auxfilsdesidees.fr/">Ouvrir Vigie</a></li>
+			<li><a href="/vigie/">Vigie en détail</a></li>
 		</ul>
+		<dl class="chiffres">
+			<div><dt>48</dt><dd>pays et 10 territoires<br>en vigilance officielle</dd></div>
+			<div><dt>90</dt><dd>sources<br>publiques</dd></div>
+			<div><dt>MIT</dt><dd>code ouvert,<br>sans pub ni pistage</dd></div>
+		</dl>
 	</div>
-	<div class="collage">
-		<figure class="deux"><img src="/assets/vigie-fr.webp" width="960" height="600" alt="Vigie, alertes météo et risques naturels du monde : la carte avec les vigilances en cours"></figure>
-		<figure class="un"><img src="/assets/deux-ecrans.webp" fetchpriority="high" width="1400" height="788" alt="Le M5Stack Tab5 sur son trépied et la Waveshare 7B sur son socle, côte à côte sur un bureau : le même écran Home Assistant, dans deux thèmes différents"></figure>
+	<figure class="scene">
+		<div class="navigateur"><div class="barre" aria-hidden="true"><i></i><i></i><i></i><span>vigie.auxfilsdesidees.fr</span></div><img src="/assets/vigie-site-fr.webp" fetchpriority="high" width="1440" height="900" alt="Le site Vigie : la carte du monde colorée par le niveau de vigilance le plus haut de chaque pays, la liste des alertes en cours et la frise de la pluie à venir"></div>
+		<div class="carte-ha"><img src="/assets/vigie-carte-ha-fr.webp" width="560" height="642" alt="La carte Vigie dans Home Assistant : l'heure, 11 degrés et couvert, le vent, l'humidité, « Pas de pluie dans l'heure » et les heures à venir"></div>
+		<div class="telephone"><img src="/assets/vigie-appli-android.webp" width="480" height="1040" alt="L'appli Vigie sur Android : la carte des spots du littoral breton, avec la température des villes et la houle des spots de surf"></div>
+	</figure>
+</section>
+
+<section class="bloc" aria-labelledby="famille">
+	<h2 id="famille">Une seule Vigie, quatre façons de la lire</h2>
+	<p>Les mêmes données, la même lecture partout : on voit la réponse avant les détails, et ce qui manque est dit, jamais inventé.</p>
+	<div class="cartes famille">
+		<article class="carte">
+			<figure><img src="/assets/vigie-site-fr.webp" width="1440" height="900" loading="lazy" alt="Le site Vigie : carte du monde des vigilances et liste des alertes"></figure>
+			<div>
+				<span class="etat">En ligne</span>
+				<h3><a href="https://vigie.auxfilsdesidees.fr/">Le site</a></h3>
+				<p>La météo et les alertes par lieu, la mer, la montagne, le ciel, et la carte des vigilances du monde. Sans compte.</p>
+				<span class="suite">Ouvrir Vigie</span>
+			</div>
+		</article>
+		<article class="carte">
+			<figure class="tel"><img src="/assets/vigie-appli-android.webp" width="480" height="1040" loading="lazy" alt="L'appli Vigie sur Android : la carte des spots"></figure>
+			<div>
+				<span class="etat test">En test</span>
+				<h3><a href="/vigie/#android">L'appli Android</a></h3>
+				<p>La météo de vos lieux, la mer et la carte des spots (surf, kite, bateau, pêche à pied), des widgets et les alertes en notification. Pas encore publiée.</p>
+				<span class="suite">L'appli en détail</span>
+			</div>
+		</article>
+		<article class="carte">
+			<figure class="ha"><img src="/assets/vigie-carte-ha-fr.webp" width="560" height="642" loading="lazy" alt="La carte Vigie dans un tableau de bord Home Assistant"></figure>
+			<div>
+				<span class="etat dispo">Disponible</span>
+				<h3><a href="https://axellum.github.io/vigie-api/">Home Assistant</a></h3>
+				<p>Une intégration et sa carte : vigilances, pluie de l'heure, mer, montagne, et des capteurs pour vos automatisations. Sans clé ni compte.</p>
+				<span class="suite">Essayer la démo</span>
+			</div>
+		</article>
+		<article class="carte">
+			<figure class="ecran"><img src="/assets/meridien-pluie-proche.webp" width="1280" height="720" loading="lazy" alt="Rendu sur ordinateur de l'écran Meridien : l'heure, 11 degrés, « Pluie dans 15 min », la courbe des heures et cinq jours"></figure>
+			<div>
+				<span class="etat prochain">Prochain chantier</span>
+				<h3><a href="/meridien/">Meridien, l'écran</a></h3>
+				<p>Un écran ESP32-P4 qui tourne seul, sans Home Assistant : l'heure, la météo et les alertes de Vigie. Il prend la suite de l'écran Vigie, après l'appli et l'intégration Home Assistant.</p>
+				<span class="suite">Meridien en détail</span>
+			</div>
+		</article>
 	</div>
 </section>
 
 <section class="bloc" aria-labelledby="projets">
-	<h2 id="projets">Les projets</h2>
-	<div class="cartes quatre">
+	<h2 id="projets">Les autres projets</h2>
+	<div class="duo">
 		<article class="carte">
-			<figure><img src="/assets/ecran-maison-fr.webp" width="640" height="360" loading="lazy" alt="Tableau de bord Home Assistant, vue Maison : cinq pièces en colonnes, chaque appareil avec son état, et un bouton pour tout éteindre"></figure>
+			<figure><img src="/assets/deux-ecrans.webp" width="1400" height="788" loading="lazy" alt="Le M5Stack Tab5 sur son trépied et la Waveshare 7B sur son socle, côte à côte sur un bureau : le même écran Home Assistant, dans deux thèmes différents"></figure>
 			<div>
-				<img class="carte-logo" src="/assets/logo-ecran.svg" width="46" height="46" alt="">
-				<span class="etiquette">Home Assistant · ESP32-P4</span>
+				<span class="etat">Version 3.10.0</span>
 				<h3><a href="/ecran-home-assistant/">Écran Home Assistant natif</a></h3>
-				<p>L'écran de ma maison, sans navigateur : Home Assistant lui envoie les données, l'écran n'interroge jamais. Météo, lumières, chauffage, énergie, musique, voix. 21 thèmes, 7 langues.</p>
-				<span class="suite">Découvrir l'écran</span>
-			</div>
-		</article>
-		<article class="carte">
-			<figure><img src="/assets/vigie-fr.webp" width="960" height="600" loading="lazy" alt="Vigie, alertes météo et risques naturels du monde : la carte et la liste des vigilances par niveau"></figure>
-			<div>
-				<img class="carte-logo" src="/assets/logo-vigie.svg" width="46" height="46" alt="">
-				<span class="etiquette">Alertes · carte du monde</span>
-				<h3><a href="/vigie/">Vigie</a></h3>
-				<p>Les alertes du monde au même endroit : vigilances officielles de 48 pays, séismes, cyclones, volcans, crues, feux. Un site, une API ouverte, une intégration Home Assistant et un écran.</p>
-				<span class="suite">Le projet en détail</span>
+				<p>L'écran de la maison, sans navigateur : Home Assistant lui envoie les données, l'écran n'interroge jamais. Météo, lumières, chauffage, énergie, musique, voix. 21 thèmes, 7 langues.</p>
+				<p class="meta">M5Stack Tab5 · Waveshare 7B · ESPHome et LVGL</p>
 			</div>
 		</article>
 		<article class="carte">
 			<figure>
 				<svg viewBox="0 0 320 200" aria-hidden="true" focusable="false">
-					<rect width="320" height="200" fill="#0d1522"/>
-					<g stroke="#f0a46f" stroke-opacity=".55" stroke-width="1.5" fill="none">
+					<rect width="320" height="200" fill="#0a1220"/>
+					<g stroke="#ffc857" stroke-opacity=".5" stroke-width="1.5" fill="none">
 						<path d="M60 100L140 50M60 100L140 100M60 100L140 150M140 50L230 75M140 100L230 75M140 100L230 125M140 150L230 125M230 75L280 100M230 125L280 100"/>
 					</g>
 					<g fill="#8fc0ff"><circle cx="140" cy="50" r="7"/><circle cx="140" cy="100" r="7"/><circle cx="140" cy="150" r="7"/><circle cx="230" cy="75" r="7"/><circle cx="230" cy="125" r="7"/></g>
-					<g fill="#f0a46f"><circle cx="60" cy="100" r="10"/><circle cx="280" cy="100" r="10"/></g>
+					<g fill="#ffc857"><circle cx="60" cy="100" r="10"/><circle cx="280" cy="100" r="10"/></g>
 				</svg>
 			</figure>
 			<div>
-				<img class="carte-logo" src="/assets/logo-moteur.svg" width="46" height="46" alt="">
-				<span class="etiquette">IA · Python</span>
+				<span class="etat">En service chez moi</span>
 				<h3><a href="/moteur-ia/">Moteur IA multi-agents</a></h3>
 				<p>Un orchestrateur qui choisit le bon modèle d'IA pour chaque tâche, travaille en parallèle et se répare seul. Né pour piloter l'écran Home Assistant.</p>
-				<span class="suite">Le moteur en détail</span>
-			</div>
-		</article>
-		<article class="carte">
-			<figure><img src="/assets/meridien-ecran.webp" width="1024" height="600" loading="lazy" alt="Rendu sur ordinateur de l'écran principal de Meridien : l'heure, la météo, la courbe des heures, un bandeau de pluie et d'alerte, cinq jours, et la roue d'appui long"></figure>
-			<div>
-				<img class="carte-logo" src="/assets/logo-meridien.svg" width="46" height="46" alt="">
-				<span class="etiquette">ESP32-P4 · sans Home Assistant</span>
-				<h3><a href="/meridien/">Meridien</a></h3>
-				<p>Un écran tactile qui tourne seul, sans Home Assistant ni ESPHome : l'heure, la météo, des alertes, des réglages servis par l'écran. Cousin de l'écran Home Assistant, tout au début.</p>
-				<span class="suite">Meridien en détail</span>
+				<p class="meta">Python · environ 18 fournisseurs d'IA</p>
 			</div>
 		</article>
 	</div>
@@ -199,56 +219,31 @@
 	<p class="tout"><a href="https://www.youtube.com/channel/UCmMnfENr9qX3K3oTaCP0SUg">Toutes les vidéos sur la chaîne YouTube</a> · <a href="https://github.com/Axellum/M5-Tab5-ESPHome-LVGL">Le code sur GitHub</a> · <a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/install/">Installer depuis le navigateur</a></p>
 </section>
 
-<section class="bloc" aria-labelledby="choisir">
-	<h2 id="choisir">Quel écran choisir ?</h2>
-	<p>Le même micrologiciel, la même configuration dans Home Assistant : ce qui est testé, ce qui change, ce qui manque.</p>
-	<div class="choix">
-		<article class="carte">
-			<figure><img src="/assets/tab5.webp" width="800" height="539" loading="lazy" alt="Tableau de bord Home Assistant du M5Stack Tab5 dans un thème bleu sombre : lecteur, heure, températures et prévisions météo à 5 jours"></figure>
-			<div>
-				<span class="etiquette">5 pouces · 1280 × 720</span>
-				<h3><a href="/m5stack-tab5/">M5Stack Tab5</a></h3>
-				<p>La tablette pour laquelle le projet est né, en trois versions d'écran (ST7123, ST7121, ILI9881C) : comment reconnaître la vôtre.</p>
-				<span class="suite">Le Tab5 et ses versions</span>
-			</div>
-		</article>
-		<article class="carte">
-			<figure><img src="/assets/waveshare-7b.webp" width="800" height="533" loading="lazy" alt="Tableau de bord Home Assistant sur un écran Waveshare ESP32-P4 7 pouces : heure, températures, énergie, horaires et prévisions météo à 5 jours"></figure>
-			<div>
-				<span class="etiquette">7 pouces · 1024 × 600</span>
-				<h3><a href="/waveshare-esp32-p4-7b/">Waveshare ESP32-P4 7B</a></h3>
-				<p>Plus grande, moins chère, avec moins de choses à bord. L'écran de ma maison depuis le 14 octobre 2026, sous Meridien depuis le 7 novembre.</p>
-				<span class="suite">La Waveshare 7B</span>
-			</div>
-		</article>
-	</div>
-</section>
-
 <section class="bloc journal" aria-labelledby="nouveautes">
 	<h2 id="nouveautes">Nouveautés</h2>
 	<ul>
 		<li>
-			<time datetime="2026-11-26">26 nov. 2026</time>
+			<time datetime="2026-12-01">1 déc. 2026</time>
 			<div>
-				<strong><a href="/ecran-home-assistant/">Écran Home Assistant</a> 3.10.0</strong>
-				<p>voitures électriques sur l&#x27;écran Énergie et une fenêtre Voitures, pluie et vigilances par Vigie</p>
-				<a href="https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.10.0">Notes de version</a>
+				<strong><a href="/vigie/">Vigie API</a> 1.6.0</strong>
+				<p>une nouvelle page d&#x27;accueil pour la carte Home Assistant, des frises des heures qui défilent, et plus de pays, d&#x27;aléas et de marégraphes</p>
+				<a href="https://github.com/Axellum/vigie-api/releases/tag/v1.6.0">Notes de version</a>
 			</div>
 		</li>
 		<li>
-			<time datetime="2026-11-22">22 nov. 2026</time>
+			<time datetime="2026-11-29">29 nov. 2026</time>
 			<div>
-				<strong><a href="/vigie/">Vigie API</a> 1.3.0</strong>
-				<p>la météo de France par les modèles de Météo-France, le radar, et la météo du lieu dans Home Assistant</p>
-				<a href="https://github.com/Axellum/vigie-api/releases/tag/v1.3.0">Notes de version</a>
+				<strong><a href="/vigie/">Vigie API</a> 1.5.0</strong>
+				<p>la prochaine éclipse de Soleil et les gaz des sargasses en Martinique dans la carte Home Assistant</p>
+				<a href="https://github.com/Axellum/vigie-api/releases/tag/v1.5.0">Notes de version</a>
 			</div>
 		</li>
 		<li>
-			<time datetime="2026-11-08">8 nov. 2026</time>
+			<time datetime="2026-11-29">29 nov. 2026</time>
 			<div>
-				<strong><a href="/vigie/">Vigie API</a> 1.2.0</strong>
-				<p>spots de surf, quatre activités en mer, marées, température de la mer, éclipses et aurores</p>
-				<a href="https://github.com/Axellum/vigie-api/releases/tag/v1.2.0">Notes de version</a>
+				<strong><a href="/vigie/">Vigie API</a> 1.4.0</strong>
+				<p>quatorze jours de prévisions, la pluie au quart d&#x27;heure jusqu&#x27;à six heures, pollens, plages et stations de ski, et de nouvelles pages pour la carte Home Assistant</p>
+				<a href="https://github.com/Axellum/vigie-api/releases/tag/v1.4.0">Notes de version</a>
 			</div>
 		</li>
 	</ul>
@@ -271,7 +266,7 @@
 			<p>Ce sont d'abord les écrans et les outils de ma maison ; chaque page dit ce qui est testé et ce qui ne l'est pas.</p>
 		</div>
 	</div>
-	<p><a href="/a-propos/">Plus sur moi et sur ces projets</a></p>
+	<p class="tout"><a href="/a-propos/">Plus sur moi et sur ces projets</a></p>
 </section>
 </main>
 </div>
@@ -279,20 +274,19 @@
 <footer class="bas">
 	<div class="page">
 		<div class="bas-haut">
-			<div><a class="marque" href="/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#10151c"/><path d="M30 55V41C30 33 23 29 20 21M30 41C30 35 35 31 39 29" fill="none" stroke="#f0a46f" stroke-width="4.8" stroke-linecap="round"/><path d="M39 29C40.5 24.5 41.5 20 43 15.5M39 29C43 28 47 28 50.5 25.5" fill="none" stroke="#f0a46f" stroke-width="3.8" stroke-linecap="round"/><circle cx="19.2" cy="18.6" r="5" fill="#8fc0ff"/><circle cx="43.6" cy="13.2" r="4.4" fill="#f0a46f"/><circle cx="52.2" cy="24.4" r="4.2" fill="#e8ecf1"/></svg><span>Aux fils des idées</span></a><p>Des écrans et des outils pour la maison, faits avec l'IA et partagés au cas où.</p></div>
-			<nav aria-label="Projets"><p class="bas-titre">Projets</p><ul><li><a href="/ecran-home-assistant/">Écran Home Assistant</a></li><li><a href="/vigie/">Vigie</a></li><li><a href="/moteur-ia/">Moteur IA</a></li><li><a href="/meridien/">Meridien</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/nouveautes/">Nouveautés</a></li></ul></nav>
-			<nav aria-label="Ailleurs"><p class="bas-titre">Ailleurs</p><ul><li><a href="https://github.com/Axellum">GitHub</a></li><li><a href="https://vigie.auxfilsdesidees.fr/">Vigie</a></li><li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/">Doc du Tab5</a></li><li><a href="/nouveautes/rss.xml">Flux RSS</a></li></ul></nav>
+			<div><a class="marque" href="/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#10151c"/><path d="M30 55V41C30 33 23 29 20 21M30 41C30 35 35 31 39 29" fill="none" stroke="#f0a46f" stroke-width="4.8" stroke-linecap="round"/><path d="M39 29C40.5 24.5 41.5 20 43 15.5M39 29C43 28 47 28 50.5 25.5" fill="none" stroke="#f0a46f" stroke-width="3.8" stroke-linecap="round"/><circle cx="19.2" cy="18.6" r="5" fill="#8fc0ff"/><circle cx="43.6" cy="13.2" r="4.4" fill="#f0a46f"/><circle cx="52.2" cy="24.4" r="4.2" fill="#e8ecf1"/></svg><span>Aux fils des idées</span></a><p>Des outils ouverts pour la météo et la maison, faits avec l'IA et partagés au cas où.</p></div>
+			<nav aria-label="Projets"><p class="bas-titre">Projets</p><ul><li><a href="/vigie/">Vigie</a></li><li><a href="/meridien/">Meridien</a></li><li><a href="/ecran-home-assistant/">Écran Home Assistant</a></li><li><a href="/moteur-ia/">Moteur IA</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/nouveautes/">Nouveautés</a></li></ul></nav>
+			<nav aria-label="Ailleurs"><p class="bas-titre">Ailleurs</p><ul><li><a href="https://github.com/Axellum">GitHub</a></li><li><a href="https://vigie.auxfilsdesidees.fr/">Vigie</a></li><li><a href="https://www.youtube.com/channel/UCmMnfENr9qX3K3oTaCP0SUg">YouTube</a></li><li><a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/">Doc du Tab5</a></li><li><a href="/nouveautes/rss.xml">Flux RSS</a></li></ul></nav>
 		</div>
 		<p>Projets personnels, non commerciaux, faits avec l'aide de l'IA et testés surtout chez moi. Retours bienvenus sur <a href="https://github.com/Axellum">GitHub</a>.</p>
-	<p>Éditeur : Axel Duviella, particulier, à titre non professionnel (France). Contact : <a href="https://github.com/Axellum">github.com/Axellum</a>. Hébergeur : OVH SAS, 2 rue Kellermann, 59100 Roubaix, France (<a href="https://www.ovhcloud.com/fr/">ovhcloud.com</a>). Ce site ne dépose aucun cookie et ne mesure pas ses visites.</p>
+	<p>Éditeur : Axel Duviella, particulier, à titre non professionnel (France). Contact : <a href="https://github.com/Axellum">github.com/Axellum</a>. Hébergeur : Oracle France SAS, 6 avenue de Messine, 75008 Paris, France, +33 1 57 60 20 20 (<a href="https://www.oracle.com/fr/">oracle.com</a>) ; le serveur est dans la région Oracle Cloud de Marseille. Ce site ne dépose aucun cookie et ne mesure pas ses visites.</p>
 	</div>
 </footer>
 <script>
-/* Aux fils des idées : progression de lecture, sommaire qui suit la lecture, apparitions au défilement,
-   agrandissement des images, bouton « Copier » des exemples de code. Sans bibliothèque ; rien ne bouge si le
-   système demande moins d'animations. */
+/* Aux fils des idées : progression de lecture, sommaire qui suit la lecture, agrandissement des images, bouton
+   « Copier » des exemples de code. Sans bibliothèque ; rien n'apparaît en fondu : tout est là dès le chargement. */
 (() => {
-	const d = document, h = d.documentElement, calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+	const d = document, h = d.documentElement;
 	h.classList.add("js");
 	const liens = [...d.querySelectorAll(".sommaire a, .sommaire-mobile a")];
 	const titres = [...new Set(liens.map(a => a.hash))].map(x => d.getElementById(x.slice(1))).filter(Boolean);
@@ -316,23 +310,6 @@
 	addEventListener("resize", maj);
 	maj();
 	d.getElementById("sommaire-mobile")?.addEventListener("click", e => e.target.closest("a") && e.currentTarget.hidePopover());
-	if (!calme && "IntersectionObserver" in window) {
-		const vu = new IntersectionObserver(es => es.forEach(e => {
-			if (e.isIntersecting) {
-				const x = e.target;
-				x.classList.add("vu");
-				vu.unobserve(x);
-				setTimeout(() => x.style.transitionDelay = "", 900);
-			}
-		}), { rootMargin: "0px 0px -6% 0px" });
-		d.querySelectorAll("main > section > :not(.grille, .cartes), main > .faits, .grille > *, .cartes > *, .journal li").forEach(x => {
-			if (x.getBoundingClientRect().top < innerHeight) return;
-			const rang = [...x.parentElement.children].indexOf(x);
-			if (x.parentElement.matches(".grille, .cartes, .journal ul")) x.style.transitionDelay = Math.min(rang, 4) * 70 + "ms";
-			x.classList.add("revele");
-			vu.observe(x);
-		});
-	}
 	const fr = h.lang === "fr";
 	d.querySelectorAll(".code").forEach(bloc => {
 		const b = d.createElement("button"), code = bloc.querySelector("code");
@@ -351,7 +328,7 @@
 	loupe.addEventListener("click", () => loupe.close());
 	d.body.append(loupe);
 	d.querySelectorAll("main figure img").forEach(img => {
-		if (img.closest(".diaporama, .collage")) return;
+		if (img.closest(".diaporama, .scene")) return;
 		img.classList.add("agrandir");
 		img.addEventListener("click", () => {
 			const grande = loupe.firstChild;
