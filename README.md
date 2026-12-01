@@ -20,7 +20,8 @@ Les pages des projets d'Axel Duviella, en français et en anglais (`/en/…`).
   `esphome config`, et `esphome compile` avec ESPHome 2026.9.1 au moins (pour les essais, un `name:` à part pour ne
   pas écraser le dossier de build d'un appareil) ; la CI ne le fait pas.
 - **Anciennes adresses** : `REDIRECTIONS` dans `construire.py` écrit à l'ancienne adresse une page qui renvoie vers la
-  nouvelle (`/ecran-vigie/` depuis le 28/10/2026). Ne pas en retirer une : des liens extérieurs peuvent y mener.
+  nouvelle (`/ecran-vigie/` depuis le 28/10/2026 ; les pages de l'écran Vigie vers Meridien depuis le 01/12/2026).
+  Ne pas en retirer une : des liens extérieurs peuvent y mener.
 
 - **auxfilsdesidees.fr** : servie par le Caddy du serveur de Vigie. `./deploy.sh` y copie toutes les pages, les images,
   `auxfilsdesidees/robots.txt`, la clé IndexNow (`auxfilsdesidees/<clé>.txt`) et `auxfilsdesidees/sitemap.xml` ;

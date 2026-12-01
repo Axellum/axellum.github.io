@@ -1,8 +1,7 @@
-/* Aux fils des idées : progression de lecture, sommaire qui suit la lecture, apparitions au défilement,
-   agrandissement des images, bouton « Copier » des exemples de code. Sans bibliothèque ; rien ne bouge si le
-   système demande moins d'animations. */
+/* Aux fils des idées : progression de lecture, sommaire qui suit la lecture, agrandissement des images, bouton
+   « Copier » des exemples de code. Sans bibliothèque ; rien n'apparaît en fondu : tout est là dès le chargement. */
 (() => {
-	const d = document, h = d.documentElement, calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+	const d = document, h = d.documentElement;
 	h.classList.add("js");
 	const liens = [...d.querySelectorAll(".sommaire a, .sommaire-mobile a")];
 	const titres = [...new Set(liens.map(a => a.hash))].map(x => d.getElementById(x.slice(1))).filter(Boolean);
@@ -26,23 +25,6 @@
 	addEventListener("resize", maj);
 	maj();
 	d.getElementById("sommaire-mobile")?.addEventListener("click", e => e.target.closest("a") && e.currentTarget.hidePopover());
-	if (!calme && "IntersectionObserver" in window) {
-		const vu = new IntersectionObserver(es => es.forEach(e => {
-			if (e.isIntersecting) {
-				const x = e.target;
-				x.classList.add("vu");
-				vu.unobserve(x);
-				setTimeout(() => x.style.transitionDelay = "", 900);
-			}
-		}), { rootMargin: "0px 0px -6% 0px" });
-		d.querySelectorAll("main > section > :not(.grille, .cartes), main > .faits, .grille > *, .cartes > *, .journal li").forEach(x => {
-			if (x.getBoundingClientRect().top < innerHeight) return;
-			const rang = [...x.parentElement.children].indexOf(x);
-			if (x.parentElement.matches(".grille, .cartes, .journal ul")) x.style.transitionDelay = Math.min(rang, 4) * 70 + "ms";
-			x.classList.add("revele");
-			vu.observe(x);
-		});
-	}
 	const fr = h.lang === "fr";
 	d.querySelectorAll(".code").forEach(bloc => {
 		const b = d.createElement("button"), code = bloc.querySelector("code");
@@ -61,7 +43,7 @@
 	loupe.addEventListener("click", () => loupe.close());
 	d.body.append(loupe);
 	d.querySelectorAll("main figure img").forEach(img => {
-		if (img.closest(".diaporama, .collage")) return;
+		if (img.closest(".diaporama, .scene")) return;
 		img.classList.add("agrandir");
 		img.addEventListener("click", () => {
 			const grande = loupe.firstChild;

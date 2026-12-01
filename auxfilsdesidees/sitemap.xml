@@ -9,24 +9,20 @@
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/"/>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-fr.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/deux-ecrans.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/ecran-maison-fr.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/logo-ecran.svg</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/logo-vigie.svg</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/logo-moteur.svg</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-ecran.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/logo-meridien.svg</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-site-fr.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-carte-ha-fr.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-appli-android.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-pluie-proche.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/deux-ecrans.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-dashboard-esp32-p4-tour-video.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-screen-install-esphome-video.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-screen-settings-blueprint-video.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-voice-assistant-esp32-p4-video.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/tab5.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/waveshare-7b.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/ecran-home-assistant/</loc>
@@ -53,7 +49,7 @@
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/meridien/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/meridien/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/meridien/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/meridien/"/>
@@ -68,7 +64,7 @@
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/nouveautes/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/news/"/>
@@ -84,30 +80,12 @@
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/tab5-photo-chauffage.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://auxfilsdesidees.fr/vigie/waveshare-esp32-p4-7b/</loc>
-    <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/vigie/waveshare-esp32-p4-7b/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/vigie/waveshare-esp32-p4-7b/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/vigie/waveshare-esp32-p4-7b/"/>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-ecran-waveshare-7b-fr.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://auxfilsdesidees.fr/vigie/m5stack-tab5/</loc>
-    <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/vigie/m5stack-tab5/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/vigie/m5stack-tab5/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/vigie/m5stack-tab5/"/>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-ecran-tab5-fr.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://auxfilsdesidees.fr/vigie/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/vigie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/vigie/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/vigie/"/>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-fr.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-ecran-tab5-fr.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-ecran-waveshare-7b-fr.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-site-fr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/waveshare-esp32-p4-7b/</loc>
@@ -128,24 +106,20 @@
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/en/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/"/>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/deux-ecrans.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/ecran-maison-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/logo-ecran.svg</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/logo-vigie.svg</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/logo-moteur.svg</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-ecran.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/logo-meridien.svg</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-site-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-carte-ha-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-appli-android.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-pluie-proche.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/deux-ecrans.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-dashboard-esp32-p4-tour-video.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-screen-install-esphome-video.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-screen-settings-blueprint-video.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-voice-assistant-esp32-p4-video.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/tab5.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/waveshare-7b.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/en/home-assistant-display/</loc>
@@ -172,7 +146,7 @@
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/en/meridien/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/meridien/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/meridien/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/meridien/"/>
@@ -187,7 +161,7 @@
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/en/news/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/nouveautes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/news/"/>
@@ -203,30 +177,12 @@
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/tab5-photo-chauffage.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://auxfilsdesidees.fr/en/vigie/waveshare-esp32-p4-7b/</loc>
-    <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/vigie/waveshare-esp32-p4-7b/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/vigie/waveshare-esp32-p4-7b/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/vigie/waveshare-esp32-p4-7b/"/>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-ecran-waveshare-7b-en.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://auxfilsdesidees.fr/en/vigie/m5stack-tab5/</loc>
-    <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/vigie/m5stack-tab5/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/vigie/m5stack-tab5/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/vigie/m5stack-tab5/"/>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-ecran-tab5-en.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://auxfilsdesidees.fr/en/vigie/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/vigie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/vigie/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/vigie/"/>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-ecran-tab5-en.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-ecran-waveshare-7b-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-site-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/en/waveshare-esp32-p4-7b/</loc>

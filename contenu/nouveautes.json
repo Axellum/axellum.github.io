@@ -1,5 +1,41 @@
 [
 	{
+		"cle": "vigie-api@v1.6.0",
+		"projet": "vigie",
+		"depot": "vigie-api",
+		"version": "1.6.0",
+		"date": "2026-12-01T16:50:38Z",
+		"url": "https://github.com/Axellum/vigie-api/releases/tag/v1.6.0",
+		"titre": {
+			"en": "a new home page for the Home Assistant card, scrolling strips of the hours, and more countries, hazards and tide gauges",
+			"fr": "une nouvelle page d'accueil pour la carte Home Assistant, des frises des heures qui défilent, et plus de pays, d'aléas et de marégraphes"
+		}
+	},
+	{
+		"cle": "vigie-api@v1.5.0",
+		"projet": "vigie",
+		"depot": "vigie-api",
+		"version": "1.5.0",
+		"date": "2026-11-29T20:07:48Z",
+		"url": "https://github.com/Axellum/vigie-api/releases/tag/v1.5.0",
+		"titre": {
+			"en": "the next solar eclipse and the sargassum gases of Martinique in the Home Assistant card",
+			"fr": "la prochaine éclipse de Soleil et les gaz des sargasses en Martinique dans la carte Home Assistant"
+		}
+	},
+	{
+		"cle": "vigie-api@v1.4.0",
+		"projet": "vigie",
+		"depot": "vigie-api",
+		"version": "1.4.0",
+		"date": "2026-11-29T16:18:15Z",
+		"url": "https://github.com/Axellum/vigie-api/releases/tag/v1.4.0",
+		"titre": {
+			"en": "fourteen days of forecast, rain by the quarter hour up to six hours, pollen, beaches and ski areas, and new pages for the Home Assistant card",
+			"fr": "quatorze jours de prévisions, la pluie au quart d'heure jusqu'à six heures, pollens, plages et stations de ski, et de nouvelles pages pour la carte Home Assistant"
+		}
+	},
+	{
 		"cle": "M5-Tab5-ESPHome-LVGL@v3.10.0",
 		"projet": "ecran",
 		"depot": "M5-Tab5-ESPHome-LVGL",
