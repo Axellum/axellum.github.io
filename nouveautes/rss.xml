@@ -6,7 +6,15 @@
     <atom:link href="https://auxfilsdesidees.fr/nouveautes/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Les versions publiées des projets d&#x27;Axel Duviella : Vigie, l&#x27;écran Home Assistant et le moteur IA.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:50:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:41:34 GMT</lastBuildDate>
+    <item>
+      <title>Écran Home Assistant 3.11.0 : tout le curseur de luminosité sur le ST7121, une page « Normale » dans la fenêtre Météo</title>
+      <link>https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.11.0</link>
+      <guid isPermaLink="true">https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.11.0</guid>
+      <pubDate>Wed, 09 Dec 2026 00:41:34 GMT</pubDate>
+      <category>Écran Home Assistant</category>
+      <description>tout le curseur de luminosité sur le ST7121, une page « Normale » dans la fenêtre Météo</description>
+    </item>
     <item>
       <title>Vigie API 1.6.0 : une nouvelle page d&#x27;accueil pour la carte Home Assistant, des frises des heures qui défilent, et plus de pays, d&#x27;aléas et de marégraphes</title>
       <link>https://github.com/Axellum/vigie-api/releases/tag/v1.6.0</link>
