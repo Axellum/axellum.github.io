@@ -148,7 +148,7 @@
 		<div>
 			<h3 id="st7123">ST7123</h3>
 			<p>Fabriquée du 14 octobre 2025 au 28 avril 2026. Écran et tactile dans une seule puce.</p>
-			<p><strong>Prise en charge</strong> : la version sur laquelle le projet a été développé et vérifié, jusqu'à la panne de ma tablette le 11 octobre 2026. C'est le choix par défaut ; le micrologiciel de la 3.10.0 n'a pas encore tourné sur un appareil.</p>
+			<p><strong>Prise en charge</strong> : la version sur laquelle le projet a été développé et vérifié, jusqu'à la panne de ma tablette le 11 octobre 2026. C'est le choix par défaut ; le micrologiciel de la 3.11.0 n'a pas encore tourné sur un appareil.</p>
 		</div>
 		<div>
 			<h3 id="st7121">ST7121</h3>
@@ -323,6 +323,9 @@
       <span class="k">y_min</span>: 0
       <span class="k">y_max</span>: 1280
 
+<span class="c"># Sur une ST7121, le rétroéclairage ne bouge pas sous ~25 % de rapport cyclique (issue #647 du</span>
+<span class="c"># projet) : ajoutez « min_power: 0.25 » et « zero_means_zero: true » à backlight_pwm, et</span>
+<span class="c"># « gamma_correct: 1.0 » à la lumière, pour que tout le curseur agisse (3.11.0).</span>
 <span class="k">output</span>:
   - <span class="k">platform</span>: ledc
     <span class="k">id</span>: backlight_pwm

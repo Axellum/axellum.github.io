@@ -152,6 +152,9 @@ touchscreen:
       y_min: 0
       y_max: 1280
 
+# Sur une ST7121, le rétroéclairage ne bouge pas sous ~25 % de rapport cyclique (issue #647 du
+# projet) : ajoutez « min_power: 0.25 » et « zero_means_zero: true » à backlight_pwm, et
+# « gamma_correct: 1.0 » à la lumière, pour que tout le curseur agisse (3.11.0).
 output:
   - platform: ledc
     id: backlight_pwm

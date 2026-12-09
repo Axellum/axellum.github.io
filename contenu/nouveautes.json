@@ -1,5 +1,17 @@
 [
 	{
+		"cle": "M5-Tab5-ESPHome-LVGL@v3.11.0",
+		"projet": "ecran",
+		"depot": "M5-Tab5-ESPHome-LVGL",
+		"version": "3.11.0",
+		"date": "2026-12-09T00:41:34Z",
+		"url": "https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.11.0",
+		"titre": {
+			"en": "the whole brightness slider on the ST7121, a « Normal » page in the Weather popup",
+			"fr": "tout le curseur de luminosité sur le ST7121, une page « Normale » dans la fenêtre Météo"
+		}
+	},
+	{
 		"cle": "vigie-api@v1.6.0",
 		"projet": "vigie",
 		"depot": "vigie-api",

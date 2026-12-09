@@ -6,7 +6,15 @@
     <atom:link href="https://auxfilsdesidees.fr/en/news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Released versions of Axel Duviella&#x27;s projects: Vigie, the Home Assistant display and the AI engine.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:50:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:41:34 GMT</lastBuildDate>
+    <item>
+      <title>Home Assistant display 3.11.0: the whole brightness slider on the ST7121, a « Normal » page in the Weather popup</title>
+      <link>https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.11.0</link>
+      <guid isPermaLink="true">https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.11.0</guid>
+      <pubDate>Wed, 09 Dec 2026 00:41:34 GMT</pubDate>
+      <category>Home Assistant display</category>
+      <description>the whole brightness slider on the ST7121, a « Normal » page in the Weather popup</description>
+    </item>
     <item>
       <title>Vigie API 1.6.0: a new home page for the Home Assistant card, scrolling strips of the hours, and more countries, hazards and tide gauges</title>
       <link>https://github.com/Axellum/vigie-api/releases/tag/v1.6.0</link>

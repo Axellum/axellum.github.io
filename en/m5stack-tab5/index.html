@@ -148,7 +148,7 @@
 		<div>
 			<h3 id="st7123">ST7123</h3>
 			<p>Made from 14 October 2025 to 28 April 2026. Display and touch in a single chip.</p>
-			<p><strong>Supported</strong>: the version the project was developed and checked on, until my tablet failed on 11 October 2026. It is the default; the 3.10.0 firmware has not run on a device yet.</p>
+			<p><strong>Supported</strong>: the version the project was developed and checked on, until my tablet failed on 11 October 2026. It is the default; the 3.11.0 firmware has not run on a device yet.</p>
 		</div>
 		<div>
 			<h3 id="st7121">ST7121</h3>
@@ -323,6 +323,9 @@
       <span class="k">y_min</span>: 0
       <span class="k">y_max</span>: 1280
 
+<span class="c"># On an ST7121, the backlight does not react below ~25 % PWM duty (the project's issue</span>
+<span class="c"># #647): add « min_power: 0.25 » and « zero_means_zero: true » to backlight_pwm, and</span>
+<span class="c"># « gamma_correct: 1.0 » to the light, so that the whole slider acts (3.11.0).</span>
 <span class="k">output</span>:
   - <span class="k">platform</span>: ledc
     <span class="k">id</span>: backlight_pwm

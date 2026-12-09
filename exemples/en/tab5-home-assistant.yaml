@@ -152,6 +152,9 @@ touchscreen:
       y_min: 0
       y_max: 1280
 
+# On an ST7121, the backlight does not react below ~25 % PWM duty (the project's issue
+# #647): add « min_power: 0.25 » and « zero_means_zero: true » to backlight_pwm, and
+# « gamma_correct: 1.0 » to the light, so that the whole slider acts (3.11.0).
 output:
   - platform: ledc
     id: backlight_pwm
