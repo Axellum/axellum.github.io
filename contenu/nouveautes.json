@@ -1,5 +1,17 @@
 [
 	{
+		"cle": "M5-Tab5-ESPHome-LVGL@v3.12.0",
+		"projet": "ecran",
+		"depot": "M5-Tab5-ESPHome-LVGL",
+		"version": "3.12.0",
+		"date": "2026-12-10T09:55:15Z",
+		"url": "https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.12.0",
+		"titre": {
+			"en": "Happy Holidays: 11 animated festive themes, interactive snowglobe and fireworks",
+			"fr": "Joyeuses fêtes : 11 thèmes festifs animés, boule à neige interactive et feux d'artifice"
+		}
+	},
+	{
 		"cle": "M5-Tab5-ESPHome-LVGL@v3.11.0",
 		"projet": "ecran",
 		"depot": "M5-Tab5-ESPHome-LVGL",

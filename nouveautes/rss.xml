@@ -6,7 +6,15 @@
     <atom:link href="https://auxfilsdesidees.fr/nouveautes/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Les versions publiées des projets d&#x27;Axel Duviella : Vigie, l&#x27;écran Home Assistant et le moteur IA.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:41:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:55:15 GMT</lastBuildDate>
+    <item>
+      <title>Écran Home Assistant 3.12.0 : Joyeuses fêtes : 11 thèmes festifs animés, boule à neige interactive et feux d&#x27;artifice</title>
+      <link>https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.12.0</link>
+      <guid isPermaLink="true">https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.12.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:55:15 GMT</pubDate>
+      <category>Écran Home Assistant</category>
+      <description>Joyeuses fêtes : 11 thèmes festifs animés, boule à neige interactive et feux d&#x27;artifice</description>
+    </item>
     <item>
       <title>Écran Home Assistant 3.11.0 : tout le curseur de luminosité sur le ST7121, une page « Normale » dans la fenêtre Météo</title>
       <link>https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.11.0</link>

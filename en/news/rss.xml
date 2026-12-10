@@ -6,7 +6,15 @@
     <atom:link href="https://auxfilsdesidees.fr/en/news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Released versions of Axel Duviella&#x27;s projects: Vigie, the Home Assistant display and the AI engine.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:41:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:55:15 GMT</lastBuildDate>
+    <item>
+      <title>Home Assistant display 3.12.0: Happy Holidays: 11 animated festive themes, interactive snowglobe and fireworks</title>
+      <link>https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.12.0</link>
+      <guid isPermaLink="true">https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.12.0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:55:15 GMT</pubDate>
+      <category>Home Assistant display</category>
+      <description>Happy Holidays: 11 animated festive themes, interactive snowglobe and fireworks</description>
+    </item>
     <item>
       <title>Home Assistant display 3.11.0: the whole brightness slider on the ST7121, a « Normal » page in the Weather popup</title>
       <link>https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.11.0</link>
