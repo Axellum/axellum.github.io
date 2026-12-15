@@ -275,6 +275,31 @@ main { padding-bottom: 80px; min-width: 0; }
 .duo .carte > div { flex: 1 1 50%; padding: 26px; }
 .duo .carte .meta { font-size: 13.5px; color: var(--discret); margin: auto 0 0; }
 
+/* Page de l'appli : une capture de téléphone à côté du texte, et l'échelle de temps de la pluie */
+.heros figure.tel-solo { max-width: 310px; justify-self: center; border-radius: 28px; background: none; }
+.tel-solo img { display: block; width: 100%; height: auto; border-radius: 28px; box-shadow: var(--ombre-forte); }
+.avec-tel { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 48px; align-items: start; margin-top: 18px; }
+.avec-tel.inverse { grid-template-columns: 270px minmax(0, 1fr); }
+.avec-tel.inverse > figure { order: -1; }
+.bloc .avec-tel > figure { margin: 6px 0 0; }
+.avec-tel > figure { position: sticky; top: 84px; }
+.avec-tel h3 { margin-top: 22px; }
+.avec-tel > div > h3:first-child { margin-top: 0; }
+.echelle { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; list-style: none; margin: 26px 0 8px; padding: 0; }
+.bloc .echelle li { margin: 0; max-width: none; padding: 14px 15px 16px; border: 1px solid var(--trait); border-top: 4px solid var(--c, var(--bleu)); border-radius: 12px; background: var(--carte); color: var(--doux); font-size: 14.5px; line-height: 1.45; }
+.echelle li:nth-child(1) { --c: var(--violet); }
+.echelle li:nth-child(2) { --c: var(--bleu); }
+.echelle li:nth-child(3) { --c: var(--vert); }
+.echelle li:nth-child(4) { --c: var(--jaune); }
+.echelle li:nth-child(5) { --c: var(--accent); }
+.echelle .quand { display: block; font-size: 12px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--discret); }
+.echelle .pas { display: block; font-size: 23px; font-weight: 750; letter-spacing: -.01em; color: var(--texte); margin: 4px 0 6px; }
+.bloc > h3 { margin-top: 30px; }
+.bloc > h3 + p { margin-top: 6px; }
+.heros figure.tel-solo { box-shadow: none; overflow: visible; }
+.grille .etiquette { margin-bottom: 10px; }
+.grille.deux { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
 /* Pied de page */
 footer.bas { background: #090d12; border-top: 1px solid var(--trait); color: var(--doux); font-size: 14.5px; padding: 52px 0 36px; }
 .bas-haut { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; padding-bottom: 28px; margin-bottom: 24px; border-bottom: 1px solid var(--trait); }
@@ -301,6 +326,12 @@ dialog.loupe { padding: 0; border: 0; background: transparent; max-width: min(12
 	.heros, .avec-sommaire .heros { grid-template-columns: 1fr; gap: 26px; }
 	.heros figure { order: -1; }
 	.cartes, .choix, .principes { grid-template-columns: 1fr; }
+	.avec-tel, .avec-tel.inverse { grid-template-columns: 1fr; gap: 24px; }
+	.heros figure.tel-solo { order: 1; max-width: 280px; }
+	.avec-tel > figure { position: static; max-width: 300px; }
+	.avec-tel.inverse > figure { order: 0; }
+	.echelle { grid-template-columns: 1fr 1fr; }
+	.grille.deux { grid-template-columns: 1fr; }
 	.bas-haut { grid-template-columns: 1fr 1fr; }
 	.bas-haut > div:first-child { grid-column: 1 / -1; }
 }

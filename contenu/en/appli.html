@@ -1,0 +1,242 @@
+chemin: /en/vigie/app/
+paire: vigie-appli
+titre: Vigie app: 5-minute rain, sea, surf and weather alerts
+description: Vigie for Android: the rain of the next hour every 5 minutes, read within about 1 km of you, then every quarter hour; sea, surf, storms and alerts.
+maj: 2026-12-15
+image: vigie-appli-accueil.webp
+fil: The Android app
+menu: The Android app
+ordre: 1
+parent: vigie
+---
+<div class="heros">
+	<div>
+		<span class="etiquette">Android app · closed testing</span>
+		<h1>Vigie: the weather where you are, not in the next town</h1>
+		<p class="chapeau">The rain of the coming hour every 5 minutes, read within about 1 km of you, then every quarter hour up to 6 hours. And in the same place: the sea, the right slot to surf or go out in a boat, the bad weather on its way, and alerts you set yourself.</p>
+		<ul class="liens">
+			<li><a class="principal" href="https://vigie.auxfilsdesidees.fr/testers">Become a tester</a></li>
+			<li><a href="https://vigie.auxfilsdesidees.fr/">The website, no account</a></li>
+			<li><a href="#autres">What sets it apart</a></li>
+		</ul>
+	</div>
+	<figure class="tel-solo"><img fetchpriority="high" src="/assets/vigie-appli-accueil.webp" width="600" height="1067" alt="The home screen of the Vigie app in Rennes (in French): “Il pleut, faible” (light rain) with the twelve five-minute bars of the coming hour, the 72-hour curve and the 14-day forecast"></figure>
+</div>
+
+<dl class="faits">
+	<div><dt>Rain in the hour</dt><dd>one step of 5 minutes</dd></div>
+	<div><dt>Read at</dt><dd>about 1 km</dd></div>
+	<div><dt>Then</dt><dd>15 minutes, up to 6 h</dd></div>
+	<div><dt>Sea spots</dt><dd>171</dd></div>
+	<div><dt>Official warnings</dt><dd>48 countries, 10 territories</dd></div>
+	<div><dt>Ads</dt><dd>none</dd></div>
+</dl>
+
+<div class="note"><p>Vigie does not replace official warnings or your own judgement on the spot: look at the sea and the flags, and follow your authorities' instructions. It is a personal project, made with the help of AI and tested mostly at home.</p></div>
+
+<section class="bloc" aria-labelledby="raisons">
+	<h2 id="raisons">What you get</h2>
+	<p>Six things the app does that are rarely found in one place. The figures come from Vigie's API and the documentation of its sources, read on 15 December 2026.</p>
+	<div class="grille">
+		<div>
+			<span class="etiquette">Your point</span>
+			<h3>The exact place, not the municipality</h3>
+			<p>Pick a place by name, or let “Ici” (here) follow your phone. The position is approximate (rounded to about 1 km), read only while the app is open, never in the background. The weather, the sea and the warnings are those of that point.</p>
+		</div>
+		<div>
+			<span class="etiquette">5 minutes</span>
+			<h3>An hour of rain, in 5-minute steps</h3>
+			<p>Twelve bars to see whether the shower arrives in 10 minutes or has passed in 25. Météo-France's nowcast, read within about 1 km of your point, in mainland France and Corsica.</p>
+		</div>
+		<div>
+			<span class="etiquette">6 hours</span>
+			<h3>Then every quarter hour</h3>
+			<p>After the first hour the rain goes on in 15-minute steps up to 6 hours, with gusts, hail and visibility. Then hour by hour for 48 hours, then 14 days.</p>
+		</div>
+		<div>
+			<span class="etiquette">The sea</span>
+			<h3>The sea, explained</h3>
+			<p>Tide, swell and period, wind measured by the stations, rip currents, bathing water quality: at 171 spots on the French coast and about 3,600 beaches.</p>
+		</div>
+		<div>
+			<span class="etiquette">The right slot</span>
+			<h3>A verdict per activity, with its reason</h3>
+			<p>Surf, kite and wing, boat, shore fishing: good, possible or poor, hour by hour, and why. The rules are written down, with their thresholds.</p>
+		</div>
+		<div>
+			<span class="etiquette">Your alerts</span>
+			<h3>Alerts you set</h3>
+			<p>Rain coming, a good slot, gusts, hail, fresh snow, auroras, on top of the official warnings: each with its own threshold, no account, and quiet hours at night.</p>
+		</div>
+	</div>
+</section>
+
+<section class="bloc" aria-labelledby="pluie">
+	<h2 id="pluie">Rain, as close as it gets</h2>
+	<p>It is what you check before going out: will it rain, and when? The answer gets coarser the further ahead you look, and the app says so.</p>
+	<ol class="echelle">
+		<li><span class="quand">Now</span><span class="pas">The radar</span>“It is raining” is read from Météo-France's radar image, published about 2 minutes after the measurement.</li>
+		<li><span class="quand">In the hour</span><span class="pas">5 min</span>Twelve bars of the PIAF nowcast, read within about 1 km of your point.</li>
+		<li><span class="quand">6 hours</span><span class="pas">15 min</span>The AROME-PI model: rain, gusts, hail, visibility and type of precipitation.</li>
+		<li><span class="quand">48 hours</span><span class="pas">1 h</span>The sky, the rain and its chance, the wind and gusts.</li>
+		<li><span class="quand">14 days</span><span class="pas">1 day</span>Highs and lows, rain, wind, gusts and hours of sun.</li>
+	</ol>
+	<h3>Why the radar for “it is raining”</h3>
+	<p>On 13 December 2026 the nowcast, published 15 to 19 minutes after its hour, missed a half-hour shower over a house; the radar, published about 2 minutes after the measurement, had seen it. Since then Vigie says whether it is raining right now from the measured radar, and keeps the forecast for what follows.</p>
+	<h3>Where this applies</h3>
+	<ul>
+		<li><strong>Mainland France and Corsica</strong>: 5 minutes within the hour, then 15 minutes up to 6 hours.</li>
+		<li><strong>Martinique and Guadeloupe</strong>: the next half hour, from Météo-France's radar extended by Vigie.</li>
+		<li><strong>Elsewhere</strong>: Open-Meteo's rain in quarter hours. Vigie never shows finer than the source gives.</li>
+	</ul>
+	<p>It is a forecast: a shower can shift or form without warning. The app writes the time of each reading (“Relevé à 21 h 27”) and switches to “non lue” (not read) when the rain data is more than 30 minutes old.</p>
+</section>
+
+<section class="bloc" aria-labelledby="mer">
+	<h2 id="mer">The sea, surf and tides</h2>
+	<div class="avec-tel">
+		<div>
+			<p>The Sea screen gathers what you look for before going to the water, for the beach you follow, and states its limits.</p>
+			<ul>
+				<li><strong>The tide</strong> is calculated by Vigie (EOT20 model), with no call to any source. Compared with the tide gauges of 10 French ports, it met the criterion set beforehand in 9 cases: high and low tides within 3 to 18 minutes. The coefficient is “estimated”: the official coefficient is the SHOM's.</li>
+				<li><strong>The swell</strong>: height, period and direction from Météo-France's MFWAM model. Compared with the CANDHIS wave buoys it reads about 10 % low on average, and the app does not adjust it.</li>
+				<li><strong>The wind</strong>, forecast, and measured by Météo-France's coastal stations every 6 minutes, with “offshore” or “onshore” according to the direction the beach faces.</li>
+				<li><strong>Rip currents</strong> (baïnes), from 3 hours before to 3 hours after low tide, on the coast from Charente-Maritime to the Basque Country.</li>
+				<li><strong>Bathing water</strong>: the class of the monitored site, and whether the beach is lifeguarded (mainland France).</li>
+			</ul>
+			<h3>The right slot, explained</h3>
+			<p>For each spot, four activities get an hour-by-hour verdict: <strong>surf</strong>, <strong>kite and wing</strong>, <strong>boat</strong> and <strong>shore fishing</strong>. The verdict is good, possible or poor, with the criterion behind it (“Vent : trop faible”, wind too weak; “Coefficient : moyen”) and the best slot of the day. The rules are ours, written down with their thresholds, and an official coastal warning caps them: at red, everything becomes poor.</p>
+			<p>You follow the spots you want around a place, and one of them comes first.</p>
+		</div>
+		<figure class="tel-solo"><img src="/assets/vigie-appli-mer.webp" width="600" height="1067" loading="lazy" alt="The Sea screen of the app (in French) at Lacanau, Plage Sud: 2.3 m waves, swell, offshore wind, rip currents, water quality, surf, kite, boat and shore-fishing verdicts, and the 24-hour tide curve"></figure>
+	</div>
+	<div class="avec-tel inverse">
+		<figure class="tel-solo"><img src="/assets/vigie-appli-android.webp" width="480" height="1040" loading="lazy" alt="The app's spot map around Carnac (in French): one dot per spot, coloured by the verdict of the chosen activity, with the swell and its period for the current hour and the weather of the towns"></figure>
+		<div>
+			<h3>The spot map</h3>
+			<p>One dot per spot on the coast, in the colour of the chosen activity's verdict, with the figures of the hour: swell and period for surf, wind for kite and boat, tide for shore fishing. A time bar (now, 12 h, 15 h, tomorrow 8 h…) shows where and when it will be good.</p>
+			<p>The base map is OpenFreeMap's and OpenStreetMap's, or the IGN's plan and aerial photo. The last verdicts stay on the phone: the dots show at once, before the network answers.</p>
+			<p><strong>This is not a safety or navigation tool.</strong> Look at the sea on the spot, the flags and the lifeguards, and read the tide tables and the official warnings.</p>
+		</div>
+	</div>
+</section>
+
+<section class="bloc" aria-labelledby="alertes">
+	<h2 id="alertes">Bad weather and alerts</h2>
+	<div class="grille">
+		<div>
+			<h3>Official warnings, word for word</h3>
+			<p>For the exact point of your place: the zone that contains it, or the river section within 5 km. In France, Météo-France and Vigicrues. The headline, description and instruction are the issuer's, unreworded; only the level (green, yellow, orange, red) and the type of phenomenon are filed by Vigie, and marked as such.</p>
+		</div>
+		<div>
+			<h3>What is coming in the next 6 hours</h3>
+			<p>Gusts “strong” from 60 km/h and “very strong” from 90, hail by Météo-France's thresholds, reduced visibility under 1,000 m, snow or ice: every quarter hour, for your point. It is a model forecast, never presented as a warning.</p>
+		</div>
+	</div>
+	<h3>Alerts you set</h3>
+	<p>One bell per place for the warnings (from yellow, from orange, or red only), then alerts on criteria, with no account. You create as many as you like and you see what each one said.</p>
+	<ul>
+		<li><strong>Rain</strong>: warned 5 to 30 minutes before the shower, once per shower.</li>
+		<li><strong>A good slot</strong>: surf, kite, boat or shore fishing, the evening before at 7 p.m. and in the morning at 7 a.m., when a “good” verdict lasts at least 2 hours of daylight.</li>
+		<li><strong>Gusts and hail</strong>: a gust threshold from 60 to 100 km/h, or hail, within the next 6 hours.</li>
+		<li><strong>Fresh snow</strong>: 10, 15, 20 or 30 cm in 48 hours at the top of a ski area.</li>
+		<li><strong>Auroras</strong>: a 20 % or 50 % chance of seeing one tonight at your place.</li>
+	</ul>
+	<p>Alerts on criteria stay quiet from 10 p.m. to 7 a.m. (except auroras, if you tick “Me réveiller la nuit”, wake me at night), warn once per episode and are six a day at most. A rain alert never follows your position: it is about a saved place.</p>
+	<p><strong>Where we honestly stand:</strong> the rain alert has been received for real on a phone; those of the good slot, gusts, hail and auroras are live but have not yet been seen in real conditions. The default thresholds will be adjusted after a measurement of two to three weeks.</p>
+	<h3>And in the rest of the world</h3>
+	<p>The website and the API follow the official warnings of 48 countries and 10 overseas territories, earthquakes (felt ones from magnitude 3 in the Mediterranean), tsunamis, cyclones, volcanoes and fires seen by satellite. <a href="/en/vigie/">The Vigie page</a> lists the sources.</p>
+</section>
+
+<section class="bloc" aria-labelledby="montagne">
+	<h2 id="montagne">Mountains, the sky and the rest</h2>
+	<ul>
+		<li><strong>Snow</strong>: for about 250 ski areas, the top and the foot, the 0 °C isotherm, fresh snow and the avalanche bulletin, with the level at each altitude.</li>
+		<li><strong>The sky</strong>: sunrise and sunset, the moon, the UV index and, at night, the chance of seeing auroras.</li>
+		<li><strong>Air and the season</strong>: air quality, pollen, and the strongest line of the moment (avalanche, drought, pollen).</li>
+		<li><strong>Widgets</strong>: two, for the home screen, which re-read the last reading kept on the phone every half hour.</li>
+	</ul>
+</section>
+
+<section class="bloc" aria-labelledby="autres">
+	<h2 id="autres">What sets it apart</h2>
+	<p>There are very good weather apps, and each does part of the above well. What we have not found together elsewhere is this combination, for France:</p>
+	<ul>
+		<li>rain at 5 minutes, read within about 1 km, then every quarter hour up to 6 hours, in the same view as the sea;</li>
+		<li>a verdict per activity <strong>with its criteria</strong>, next to the official warning left intact;</li>
+		<li>alerts on criteria (rain, slot, gusts, hail, snow, auroras) without creating an account;</li>
+		<li>the measurement next to the forecast (stations every 6 minutes, wave buoys), and the age of each piece of data;</li>
+		<li>the same data on the phone, the website, <a href="/en/vigie/#home-assistant">Home Assistant</a>, the <a href="/en/meridien/">Meridien</a> wall screen and an open API;</li>
+		<li>no ads, no tracking, open code (MIT licence).</li>
+	</ul>
+	<p class="legende">Surveys of 22 November 2026 (Google Play listings of thirteen weather and sea apps) and 15 December 2026 (pages of eight well-known apps). On those pages, none says how far from you it reads the rain in the hour. This is not exhaustive: do not take the list as proof of absence.</p>
+	<h3>What it does not do</h3>
+	<div class="grille deux">
+		<div>
+			<ul>
+				<li>It is not an official warning service, and the verdicts are not made for safety or navigation.</li>
+				<li>For general weather, Météo-France's app remains the reference: Vigie is made for the coast and the nearby rain.</li>
+				<li>There is no iPhone app today.</li>
+			</ul>
+		</div>
+		<div>
+			<ul>
+				<li>5-minute rain only exists in mainland France and Corsica; the French Antilles get the next half hour.</li>
+				<li>The spots and their verdicts cover the French coasts; outside France the weather comes from Open-Meteo.</li>
+				<li>The app is in French only, with a few words of English.</li>
+				<li>The tide coefficient is estimated, not the SHOM's.</li>
+			</ul>
+		</div>
+	</div>
+</section>
+
+<section class="bloc" aria-labelledby="confiance">
+	<h2 id="confiance">Honest data, nothing hidden</h2>
+	<div class="grille">
+		<div>
+			<h3>Nothing is made up</h3>
+			<p>When a source does not give a value, the app leaves it empty: never a plausible number instead. Each screen says where the data comes from.</p>
+		</div>
+		<div>
+			<h3>No ads, no account</h3>
+			<p>No ads, no tracking. Only the search you type and the coordinates of your places leave the phone; a bell also sends the name and point of its place, and the base map asks OpenFreeMap for its tiles, which sees the area shown. An anonymous crash report (phone model, Android version) may be sent.</p>
+		</div>
+		<div>
+			<h3>Open</h3>
+			<p>The code of the app and the site is under the MIT licence, and the API is public to read. The data keeps the licence of its source, credited on each page.</p>
+		</div>
+		<div>
+			<h3>Even without a network</h3>
+			<p>The last readings and the last spot verdicts stay on the phone: the app opens at once, and says how old what it shows is when the network is missing.</p>
+		</div>
+	</div>
+</section>
+
+<section class="bloc" aria-labelledby="suite">
+	<h2 id="suite">What is coming</h2>
+	<p>What is under way or being studied, in the order we think of it. Nothing here is a promise of a date.</p>
+	<ul>
+		<li><strong>The release on Google Play.</strong> Google asks for 12 testers for 14 days before publishing the app. It is in closed testing in France (overseas included), Belgium, Switzerland, Luxembourg, Monaco and Türkiye.</li>
+		<li><strong>The seabed of the beaches.</strong> Seabed profiles read from the IGN's Litto3D data are built for 145 spots in Nouvelle-Aquitaine. The data is ready; how to show it is still to be decided.</li>
+		<li><strong>Corrected swell.</strong> A correction from the buoys exists for eight spots, measured but set aside; whether the verdicts should use it is to be decided.</li>
+		<li><strong>Better-tuned alerts</strong>: the default thresholds after a two-to-three-week measurement, then more criteria.</li>
+		<li><strong>Finer rain in the Antilles</strong>: a radar measurement bench is running.</li>
+		<li><strong>An iPhone version.</strong> The survey of what Apple requires is done (account, tools, notifications); feasibility is being studied, the Android app being native.</li>
+		<li><strong>The Meridien screen</strong>: a wall screen reading the same API, <a href="/en/meridien/">the next project</a>.</li>
+	</ul>
+</section>
+
+<section class="bloc" aria-labelledby="essayer">
+	<h2 id="essayer">Try it</h2>
+	<ol class="etapes">
+		<li><strong>Become a tester.</strong> On the <a href="https://vigie.auxfilsdesidees.fr/testers">testers page</a>: join the “Vigie testeurs” group, tap “Devenir testeur” (become a tester) with the same Google account (without that button the app's listing stays empty), then install the app from the page's link. You need Android 7 or later.</li>
+		<li><strong>Or open the website</strong> <a href="https://vigie.auxfilsdesidees.fr/">vigie.auxfilsdesidees.fr</a>: the same weather, sea and warnings, with no account.</li>
+		<li><strong>Or put it in Home Assistant</strong>: an integration and a card, no key. <a href="/en/vigie/#home-assistant">Install it</a>.</li>
+	</ol>
+	<ul class="liens">
+		<li><a class="principal" href="https://vigie.auxfilsdesidees.fr/testers">Become a tester</a></li>
+		<li><a href="https://github.com/Axellum/vigie-web/tree/main/android">The app's code</a></li>
+		<li><a href="https://github.com/Axellum/vigie-api">The API on GitHub</a></li>
+		<li><a href="/en/vigie/">The whole Vigie family</a></li>
+	</ul>
+</section>

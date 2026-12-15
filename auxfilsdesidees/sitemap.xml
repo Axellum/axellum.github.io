@@ -25,6 +25,16 @@
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-voice-assistant-esp32-p4-video.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://auxfilsdesidees.fr/vigie/appli/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/vigie/appli/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/vigie/app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/vigie/app/"/>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-appli-accueil.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-appli-mer.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-appli-android.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://auxfilsdesidees.fr/ecran-home-assistant/</loc>
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/ecran-home-assistant/"/>
@@ -81,7 +91,7 @@
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/vigie/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/vigie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/vigie/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/vigie/"/>
@@ -120,6 +130,16 @@
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-screen-install-esphome-video.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-screen-settings-blueprint-video.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-voice-assistant-esp32-p4-video.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://auxfilsdesidees.fr/en/vigie/app/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/vigie/appli/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/vigie/app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/vigie/app/"/>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-appli-accueil.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-appli-mer.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-appli-android.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/en/home-assistant-display/</loc>
@@ -178,7 +198,7 @@
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/en/vigie/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/vigie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/vigie/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/vigie/"/>
