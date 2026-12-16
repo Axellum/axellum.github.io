@@ -19,6 +19,10 @@ Les pages des projets d'Axel Duviella, en français et en anglais (`/en/…`).
   `<!--exemple nom-->` dans un corps les met en bloc de code (bouton « Copier »). Les valider avant de publier :
   `esphome config`, et `esphome compile` avec ESPHome 2026.9.1 au moins (pour les essais, un `name:` à part pour ne
   pas écraser le dossier de build d'un appareil) ; la CI ne le fait pas.
+- **Page hors gabarit** : `vigie/surf-plage/index.html` (maquette « Surf et Plage », un seul fichier de 1,2 Mo, en français) est posée à la main,
+  sans passer par `construire.py` (la CI et `deploy.sh` ne regardent que les pages qu'il écrit ; `deploy.sh` copie le dossier `vigie/` en entier). C'est la page
+  `docs/estran-plage-surf/index.html` du dépôt `AuxFilsDesIdees` (privé) avec deux ajouts : `<meta name="robots" content="noindex">` et un bandeau
+  « Maquette » avant `<main>` (valeurs lues le 15/12/2026, pas la prévision du jour). Hors sitemap, sans IndexNow. Pour la mettre à jour : recopier la page, refaire les deux ajouts.
 - **Anciennes adresses** : `REDIRECTIONS` dans `construire.py` écrit à l'ancienne adresse une page qui renvoie vers la
   nouvelle (`/ecran-vigie/` depuis le 28/10/2026 ; les pages de l'écran Vigie vers Meridien depuis le 01/12/2026).
   Ne pas en retirer une : des liens extérieurs peuvent y mener.
