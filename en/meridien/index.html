@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meridien, a standalone ESP32-P4 touch screen</title>
-<meta name="description" content="Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Tab5, Waveshare 7B). Time, weather, no Home Assistant. Early days.">
+<meta name="description" content="Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Waveshare 7B). Time, weather, no Home Assistant. Early days.">
 <link rel="canonical" href="https://auxfilsdesidees.fr/en/meridien/">
 <link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/meridien/">
 <link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/meridien/">
@@ -15,7 +15,7 @@
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:site_name" content="Aux fils des idées">
 <meta property="og:title" content="Meridien, a standalone ESP32-P4 touch screen">
-<meta property="og:description" content="Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Tab5, Waveshare 7B). Time, weather, no Home Assistant. Early days.">
+<meta property="og:description" content="Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Waveshare 7B). Time, weather, no Home Assistant. Early days.">
 <meta property="og:url" content="https://auxfilsdesidees.fr/en/meridien/">
 <meta property="og:image" content="https://auxfilsdesidees.fr/assets/partage/en-meridien.jpg">
 <meta property="og:image:width" content="1200">
@@ -56,12 +56,12 @@
 			"@id": "https://auxfilsdesidees.fr/en/meridien/#page",
 			"url": "https://auxfilsdesidees.fr/en/meridien/",
 			"name": "Meridien, a standalone ESP32-P4 touch screen",
-			"description": "Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Tab5, Waveshare 7B). Time, weather, no Home Assistant. Early days.",
+			"description": "Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Waveshare 7B). Time, weather, no Home Assistant. Early days.",
 			"inLanguage": "en",
 			"isPartOf": {
 				"@id": "https://auxfilsdesidees.fr/#site"
 			},
-			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/meridien-ecran.webp",
+			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/meridien-accueil-1024x600.webp",
 			"dateModified": "2026-12-22"
 		},
 		{
@@ -117,23 +117,23 @@
 	<div>
 		<span class="etiquette">Vigie's screen · ESP32-P4</span>
 		<h1>Meridien, a screen that runs on its own</h1>
-		<p class="chapeau">A touch screen for the ESP32-P4 that needs neither Home Assistant nor ESPHome. The goal: the time, the weather from an API, a voice assistant linked to the AI model of your choice, and a settings page served by the screen itself. It is native ESP-IDF and LVGL 9 firmware, a sibling of <a href="/en/home-assistant-display/">my Home Assistant display</a>: it keeps its taste (themes, fonts, short texts, accents) but not its dependency. It is the screen of the <a href="/en/vigie/">Vigie</a> family, replacing the original Vigie display, and the next project, after the app and the Home Assistant integration. The project is only at its beginning: this page says what runs and what does not exist yet.</p>
+		<p class="chapeau">A touch screen for the ESP32-P4 that needs neither Home Assistant nor ESPHome. The goal: the time, the weather from an API, a voice assistant linked to the AI model of your choice, and a settings page served by the screen itself. It is native ESP-IDF and LVGL 9 firmware, a sibling of <a href="/en/home-assistant-display/">my Home Assistant display</a>: it keeps its taste (themes, fonts, short texts, accents) but not its dependency. It is the screen of the <a href="/en/vigie/">Vigie</a> family, replacing the original Vigie display. The project is only at its beginning, and its interface is frozen for now (fixes only): this page says what runs and what does not exist yet.</p>
 		<ul class="liens">
 			<li><a class="principal" href="https://github.com/Axellum/meridien">Code on GitHub</a></li>
 			<li><a href="https://github.com/Axellum/meridien/blob/main/docs/compatibilite.md">What runs, board by board</a></li>
 			<li><a href="https://github.com/Axellum/meridien/blob/main/README.md">Read the README</a></li>
 		</ul>
 	</div>
-	<figure><img fetchpriority="high" src="/assets/meridien-ecran.webp" width="1024" height="600" alt="PC render of Meridien's main screen at 1024 × 600: the time, the weather, the hourly curve, a rain and alert banner, five days, and a wheel of three buttons (Settings, Details, Alerts) opened by a long press"></figure>
+	<figure><img fetchpriority="high" src="/assets/meridien-accueil-1024x600.webp" width="1024" height="600" alt="PC render of Meridien's main screen at 1024 × 600, in French, for Hossegor: the Now card (17:03, 9.4 degrees, rain in 37 minutes), then seven hours and six days in strips, with the sky, the rain, the temperature curve and the wind"></figure>
 </div>
-<p class="legende">A render of the firmware itself, made on a PC (example data), not a photo of the board. It dates from November: the main screen was redrawn in December 2026.</p>
+<p class="legende">A render made on a PC by the firmware's own screen code, not a photo of the board: Vigie's forecast for Hossegor (France), 22 December 2026 at 17:03, with the screen in French.</p>
 
 <dl class="faits">
-	<div><dt>Boards</dt><dd>M5Stack Tab5 · Waveshare 7B</dd></div>
+	<div><dt>Boards</dt><dd>Waveshare 7B · M5Stack Tab5 (current version not tried)</dd></div>
 	<div><dt>Built on</dt><dd>ESP-IDF 5.5 · LVGL 9</dd></div>
 	<div><dt>Screen languages</dt><dd>7</dd></div>
 	<div><dt>Licence</dt><dd>MIT</dd></div>
-	<div><dt>Status</dt><dd>Early days, next project</dd></div>
+	<div><dt>Status</dt><dd>Early days, interface frozen</dd></div>
 </dl>
 
 <section class="bloc" aria-labelledby="fonctions">
@@ -142,7 +142,7 @@
 	<div class="grille">
 		<div>
 			<h3>The main screen</h3>
-			<p>A “Now” card (the time, the temperature, the next rain), then the hours and the days in two strips, on a sky drawn from the time of day and the weather, with the official alerts laid on them. The strips slide under the finger; a short tap opens the 72 hours, the 14 days or one day.</p>
+			<p>A “Now” card (the time, the temperature, the next rain), then the hours and the days in two strips, on a sky drawn from the time of day and the weather, with the official alerts laid on them. The strips slide under the finger; a short tap opens the 72 hours or one day, and from there the 14 days.</p>
 		</div>
 		<div>
 			<h3>A long press, no button</h3>
@@ -169,26 +169,26 @@
 
 <section class="bloc" aria-labelledby="etat">
 	<h2 id="etat">Where it stands</h2>
-	<p>Taken from the repository's <a href="https://github.com/Axellum/meridien/blob/main/docs/compatibilite.md">compatibility table</a>, where a function is written as seen only on the board where it was seen. The December trials on the 7B come from the <a href="https://github.com/Axellum/meridien/blob/main/docs/decisions/0049-accueil-plein-ecran-et-alertes-dans-les-frises.md">decisions of the repository</a>: the table does not have them yet.</p>
+	<p>Taken on 22 December 2026 from the repository's <a href="https://github.com/Axellum/meridien/blob/main/docs/compatibilite.md">compatibility table</a>, where a function is written as seen only on the board where it was seen.</p>
 	<div class="grille">
 		<div>
 			<h3>Seen running on the board</h3>
-			<p>On the M5Stack Tab5 (ST7121 display): the display and the touch, Wi-Fi through the ESP32-C6 chip, the time, the weather from Open-Meteo, the main screen and the settings screens. On the Waveshare 7B: it boots, the display shows well, Wi-Fi, the time and the weather work, and the main screen with its strips, sliding included, was judged on the panel in December; it has been the screen of my house since 7 November 2026.</p>
+			<p>On the Waveshare 7B, the screen of my house since 7 November 2026: the picture, the touch and the main screen with its strips, judged on the panel in December; Wi-Fi, the time and the weather from Vigie work too. On the M5Stack Tab5 (ST7121 display), a November version: the picture, the touch, Wi-Fi and the time. <strong>The current version is built for the Tab5 but has never been started on one</strong>, and the other Tab5 displays (ST7123, ILI9881C) get no picture.</p>
 		</div>
 		<div>
 			<h3>On the 7B, not yet judged on the panel</h3>
-			<p>The long-press wheel, the Details page, the sea page, the normals pill and the Sources page have been in the 7B's firmware since November 2026, and its requests answer in its serial log; nothing in the repository says yet that they were looked at on the panel. The sound has not been tried on this board.</p>
+			<p>The official alerts and the sea page: their data does arrive (read in the board's log), but these pages have not been judged on the panel yet. The long-press wheel, the Details and Sources pages and the normals pill are in the firmware, but the repository does not say they have been. The settings page is served, but its current pairing code has not been seen working. Going back to the old Wi-Fi (seen on the Tab5 in November) and the sound have not been tried on this board.</p>
 		</div>
 		<div>
 			<h3>Written and checked on a PC, not yet seen on a board</h3>
-			<p>The weather sources by country read directly (MET Norway, the NWS in the United States).</p>
+			<p>The weather sources by country read directly (MET Norway, the NWS in the United States), and the guided first installation on a board that knows no Wi-Fi yet.</p>
 		</div>
 		<div>
-			<h3>Not started</h3>
-			<p>The voice assistant: its logic is written and checked on a PC, but no real speech-recognition or language-model service has been called, and echo cancellation and the wake word are not started. Neither are the Google calendar and the first-connection portal.</p>
+			<h3>Not there</h3>
+			<p>The voice assistant: its logic is written and checked on a PC, but no real speech-recognition or language-model service has been called, and echo cancellation and the wake word are not started. Neither are the Google calendar and updating over the network.</p>
 		</div>
 	</div>
-	<div class="note"><p>What was not looked at or not measured is written as such in the table. The plan, the cost in time and tokens, the measurements, the research notes and the decisions of the repository are working documents, in French.</p></div>
+	<div class="note"><p>The repository's table does not list everything. The plan, the cost in time and tokens, the measurements, the research notes and the decisions of the repository are working documents, in French.</p></div>
 </section>
 
 <section class="bloc" aria-labelledby="limites">
@@ -198,7 +198,7 @@
 		<li><strong>Little tried elsewhere</strong>: GitHub's continuous integration builds both boards with ESP-IDF 5.5.5, but the Windows build script has not been tried on any PC other than mine.</li>
 		<li><strong>Modest security</strong>: the Wi-Fi password and the settings are kept in the device's flash memory <strong>without encryption</strong>, and the settings page is served over plain local HTTP behind a six-digit code (see <a href="https://github.com/Axellum/meridien/blob/main/SECURITY.md">SECURITY.md</a>).</li>
 		<li><strong>Memory to watch</strong>: free memory drops slowly while the screen runs; according to the repository, it is LVGL's font caches filling up, not a leak (proven on a PC on 12 November 2026, not on the board).</li>
-		<li><strong>A white flash on the 7B</strong>, a few times an hour: filmed on 25 November 2026, it is the backlight jumping for an instant, just after an HTTPS request starts; the cause is not found yet.</li>
+		<li><strong>A white flash on the 7B</strong>, a few times a day: the panel turns white for about one frame, usually during an HTTPS request. According to the films measured again on 22 December 2026, it is the panel that turns white, not the backlight that jumps as this page used to say; the cause is not proven (<a href="https://github.com/Axellum/meridien/blob/main/docs/mesures/flash-blanc-7b.md">what is known</a>).</li>
 		<li><strong>Translations not reviewed</strong>: only the French was reviewed; the six other languages were written by an AI, and none has been reviewed by a speaker.</li>
 		<li><strong>One maintainer</strong>, code written with a lot of help from AI, no promise of support.</li>
 	</ul>
@@ -209,7 +209,7 @@
 	<ul>
 		<li>An ESP32-P4 (RISC-V) with an ESP32-C6 for Wi-Fi; developed on the Tab5, with a board layer for the Waveshare 7B.</li>
 		<li>Native C++ on ESP-IDF 5.5 and LVGL 9, without Home Assistant or ESPHome. Each zone of the main screen is a single LVGL object that draws everything, to save memory.</li>
-		<li>The core (weather, time and time zones, settings, voice-assistant logic) is C++ with no ESP-IDF or LVGL, tested on a PC with AddressSanitizer, UBSan and mutation tests (more than 1,400 tests on 7 November 2026). That says nothing about how it behaves on the board.</li>
+		<li>The core (weather, time and time zones, settings, voice-assistant logic) is C++ with no ESP-IDF or LVGL, tested on a PC with AddressSanitizer, UBSan and mutation tests (more than 2,400 tests on 21 December 2026). That says nothing about how it behaves on the board.</li>
 		<li>The images on this page are renders made on a PC by the same drawing code as the screen's.</li>
 	</ul>
 	<div class="note"><p>A personal project shared in case it helps, written with the help of AI: the author sets the goals and judges the result on the real screen.</p></div>

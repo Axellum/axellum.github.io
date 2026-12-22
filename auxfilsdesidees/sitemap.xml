@@ -17,7 +17,7 @@
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-site-fr.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-carte-ha-fr.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-appli-android.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-pluie-proche.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-accueil-1280x720.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/deux-ecrans.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-dashboard-esp32-p4-tour-video.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-screen-install-esphome-video.webp</image:loc></image:image>
@@ -63,7 +63,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/meridien/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/meridien/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/meridien/"/>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-ecran.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-accueil-1024x600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/moteur-ia/</loc>
@@ -124,7 +124,7 @@
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-site-en.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-carte-ha-en.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/vigie-appli-android.webp</image:loc></image:image>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-pluie-proche.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-accueil-1280x720.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/deux-ecrans.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-dashboard-esp32-p4-tour-video.webp</image:loc></image:image>
     <image:image><image:loc>https://auxfilsdesidees.fr/assets/home-assistant-screen-install-esphome-video.webp</image:loc></image:image>
@@ -170,7 +170,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/meridien/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/meridien/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auxfilsdesidees.fr/en/meridien/"/>
-    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-ecran.webp</image:loc></image:image>
+    <image:image><image:loc>https://auxfilsdesidees.fr/assets/meridien-accueil-1024x600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://auxfilsdesidees.fr/en/ai-engine/</loc>
