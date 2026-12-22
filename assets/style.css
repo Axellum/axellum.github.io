@@ -185,6 +185,8 @@ main { padding-bottom: 80px; min-width: 0; }
 .grille p strong { color: var(--texte); }
 .grille .etat + h3 { margin-top: 12px; }
 @media (min-width: 761px) { .grille:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); } }
+/* Six cartes : 3 + 3, jamais 4 + 2 */
+@media (min-width: 1000px) { .grille:has(> :nth-child(6):last-child) { grid-template-columns: repeat(3, 1fr); } }
 .grille.vignettes { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 .grille.vignettes figure { margin: 0; }
 .agrandir { cursor: zoom-in; }
@@ -338,14 +340,18 @@ dialog.loupe { padding: 0; border: 0; background: transparent; max-width: min(12
 }
 /* En-tête sur deux lignes dès la tablette : en une ligne, le menu dépassait de l'écran jusqu'à 830 px environ */
 @media (max-width: 900px) {
-	.haut .ligne { flex-wrap: wrap; height: auto; padding: 10px 16px 0; gap: 6px 12px; }
+	.haut .ligne { flex-wrap: wrap; height: auto; padding: 10px 24px 0; gap: 6px 12px; }
 	.marque { font-size: 15px; }
 	.langue { margin-left: auto; }
-	nav.menu { order: 3; margin: 0 -16px; padding: 0 10px 6px; width: calc(100% + 32px); overflow-x: auto; scrollbar-width: none; }
+	nav.menu { order: 3; margin: 0 -24px; padding: 0 18px 6px; width: calc(100% + 48px); overflow-x: auto; scrollbar-width: none; }
 	nav.menu a { padding: 6px 8px; font-size: 14px; }
+	[id] { scroll-margin-top: 108px; }
+	.avec-tel > figure { top: 108px; }
 }
 @media (max-width: 760px) {
 	.page { padding: 0 16px; }
+	.haut .ligne { padding: 10px 16px 0; }
+	nav.menu { margin: 0 -16px; padding: 0 10px 6px; width: calc(100% + 32px); }
 	.onglets ul { width: 100%; }
 	.onglets li { flex: 1; }
 	.onglets a { padding: 6px 8px; font-size: 13.5px; text-align: center; }

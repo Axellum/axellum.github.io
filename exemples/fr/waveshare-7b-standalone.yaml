@@ -1,6 +1,7 @@
 # Waveshare ESP32-P4-WIFI6-Touch-LCD-7B avec ESPHome, sans Home Assistant : écran, tactile,
 # Wi-Fi et rétroéclairage, et l'écran lit lui-même une API web pour afficher la température
-# et la vigilance météo d'un lieu (route /v1/point de l'API publique de Vigie). Broches et
+# et les aléas proches d'un lieu (route /v1/point de l'API publique de Vigie ; les vigilances
+# officielles n'y sont pas). Broches et
 # réglages repris du micrologiciel Vigie display, mis de côté depuis ; cet exemple, lui, est
 # compilé avec ESPHome 2026.9.1 mais pas essayé tel quel.
 substitutions:
@@ -137,7 +138,7 @@ interval:
             - http_request.get:
                 url: "https://vigie.auxfilsdesidees.fr/v1/point?lat=${latitude}&lon=${longitude}"
                 capture_response: true
-                max_response_buffer_size: 16384
+                max_response_buffer_size: 32768
                 on_response:
                   then:
                     - lambda: |-
@@ -146,13 +147,14 @@ interval:
                           return;
                         }
                         json::parse_json(body, [](JsonObject racine) -> bool {
-                          // Vigilance la plus forte au point : GREEN, YELLOW, ORANGE ou RED.
+                          // Alerte la plus forte parmi les aléas proches : GREEN, YELLOW, ORANGE ou RED.
+                          // Ce ne sont pas les vigilances officielles : elles sont dans /v1/vigilances?lat=…&lon=…
                           std::string niveau = racine["local_alert_level"] | "";
-                          const char *texte = "Pas de vigilance";
+                          const char *texte = "Pas d'aléa proche";
                           uint32_t couleur = 0x3FA34D;
-                          if (niveau == "YELLOW") { texte = "Vigilance jaune"; couleur = 0xF2C230; }
-                          if (niveau == "ORANGE") { texte = "Vigilance orange"; couleur = 0xF08A24; }
-                          if (niveau == "RED") { texte = "Vigilance rouge"; couleur = 0xE5484D; }
+                          if (niveau == "YELLOW") { texte = "Aléa proche : jaune"; couleur = 0xF2C230; }
+                          if (niveau == "ORANGE") { texte = "Aléa proche : orange"; couleur = 0xF08A24; }
+                          if (niveau == "RED") { texte = "Aléa proche : rouge"; couleur = 0xE5484D; }
                           lv_label_set_text(id(level_label), texte);
                           lv_obj_set_style_text_color(id(level_label), lv_color_hex(couleur), LV_PART_MAIN);
                           // Une valeur absente reste absente : rien n'est inventé.
