@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meridien, a standalone ESP32-P4 touch screen</title>
-<meta name="description" content="Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Tab5, Waveshare 7B). Time, weather, no Home Assistant. Early days.">
+<meta name="description" content="Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Waveshare 7B). Time, weather, no Home Assistant. Early days.">
 <link rel="canonical" href="https://auxfilsdesidees.fr/en/meridien/">
 <link rel="alternate" hreflang="fr" href="https://auxfilsdesidees.fr/meridien/">
 <link rel="alternate" hreflang="en" href="https://auxfilsdesidees.fr/en/meridien/">
@@ -15,7 +15,7 @@
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:site_name" content="Aux fils des idées">
 <meta property="og:title" content="Meridien, a standalone ESP32-P4 touch screen">
-<meta property="og:description" content="Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Tab5, Waveshare 7B). Time, weather, no Home Assistant. Early days.">
+<meta property="og:description" content="Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Waveshare 7B). Time, weather, no Home Assistant. Early days.">
 <meta property="og:url" content="https://auxfilsdesidees.fr/en/meridien/">
 <meta property="og:image" content="https://auxfilsdesidees.fr/assets/partage/en-meridien.jpg">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@
 			"@id": "https://auxfilsdesidees.fr/en/meridien/#page",
 			"url": "https://auxfilsdesidees.fr/en/meridien/",
 			"name": "Meridien, a standalone ESP32-P4 touch screen",
-			"description": "Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Tab5, Waveshare 7B). Time, weather, no Home Assistant. Early days.",
+			"description": "Meridien: native ESP-IDF and LVGL firmware for an ESP32-P4 touch screen (Waveshare 7B). Time, weather, no Home Assistant. Early days.",
 			"inLanguage": "en",
 			"isPartOf": {
 				"@id": "https://auxfilsdesidees.fr/#site"
@@ -129,7 +129,7 @@
 <p class="legende">A render made on a PC by the firmware's own screen code, not a photo of the board: Vigie's forecast for Hossegor (France), 22 December 2026 at 17:03, with the screen in French.</p>
 
 <dl class="faits">
-	<div><dt>Boards</dt><dd>M5Stack Tab5 · Waveshare 7B</dd></div>
+	<div><dt>Boards</dt><dd>Waveshare 7B · M5Stack Tab5 (current version not tried)</dd></div>
 	<div><dt>Built on</dt><dd>ESP-IDF 5.5 · LVGL 9</dd></div>
 	<div><dt>Screen languages</dt><dd>7</dd></div>
 	<div><dt>Licence</dt><dd>MIT</dd></div>
@@ -142,7 +142,7 @@
 	<div class="grille">
 		<div>
 			<h3>The main screen</h3>
-			<p>A “Now” card (the time, the temperature, the next rain), then the hours and the days in two strips, on a sky drawn from the time of day and the weather, with the official alerts laid on them. The strips slide under the finger; a short tap opens the 72 hours, the 14 days or one day.</p>
+			<p>A “Now” card (the time, the temperature, the next rain), then the hours and the days in two strips, on a sky drawn from the time of day and the weather, with the official alerts laid on them. The strips slide under the finger; a short tap opens the 72 hours or one day, and from there the 14 days.</p>
 		</div>
 		<div>
 			<h3>A long press, no button</h3>
@@ -173,22 +173,22 @@
 	<div class="grille">
 		<div>
 			<h3>Seen running on the board</h3>
-			<p>On the Waveshare 7B, the screen of my house since 7 November 2026: the picture and the touch, Wi-Fi, the time, the weather from Vigie and the main screen with its strips, judged on the panel in December. On the M5Stack Tab5 (ST7121 display), a November version: the picture, the touch, Wi-Fi and the time. <strong>The current version is built for the Tab5 but has never been started on one</strong>, and the other Tab5 displays (ST7123, ILI9881C) get no picture.</p>
+			<p>On the Waveshare 7B, the screen of my house since 7 November 2026: the picture, the touch and the main screen with its strips, judged on the panel in December; Wi-Fi, the time and the weather from Vigie work too. On the M5Stack Tab5 (ST7121 display), a November version: the picture, the touch, Wi-Fi and the time. <strong>The current version is built for the Tab5 but has never been started on one</strong>, and the other Tab5 displays (ST7123, ILI9881C) get no picture.</p>
 		</div>
 		<div>
 			<h3>On the 7B, not yet judged on the panel</h3>
-			<p>The official alerts and the sea page: their requests answer in the serial log, but the pages have not been judged on the panel. The settings page is served; its pairing code, as it is now, has not been tried from a phone yet. The sound has not been tried on this board.</p>
+			<p>The official alerts and the sea page: their data does arrive (read in the board's log), but these pages have not been judged on the panel yet. The long-press wheel, the Details and Sources pages and the normals pill are in the firmware, but the repository does not say they have been. The settings page is served, but its current pairing code has not been seen working. Going back to the old Wi-Fi (seen on the Tab5 in November) and the sound have not been tried on this board.</p>
 		</div>
 		<div>
 			<h3>Written and checked on a PC, not yet seen on a board</h3>
 			<p>The weather sources by country read directly (MET Norway, the NWS in the United States), and the guided first installation on a board that knows no Wi-Fi yet.</p>
 		</div>
 		<div>
-			<h3>Not started</h3>
+			<h3>Not there</h3>
 			<p>The voice assistant: its logic is written and checked on a PC, but no real speech-recognition or language-model service has been called, and echo cancellation and the wake word are not started. Neither are the Google calendar and updating over the network.</p>
 		</div>
 	</div>
-	<div class="note"><p>What was not looked at or not measured is written as such in the table. The plan, the cost in time and tokens, the measurements, the research notes and the decisions of the repository are working documents, in French.</p></div>
+	<div class="note"><p>The repository's table does not list everything. The plan, the cost in time and tokens, the measurements, the research notes and the decisions of the repository are working documents, in French.</p></div>
 </section>
 
 <section class="bloc" aria-labelledby="limites">
@@ -209,7 +209,7 @@
 	<ul>
 		<li>An ESP32-P4 (RISC-V) with an ESP32-C6 for Wi-Fi; developed on the Tab5, with a board layer for the Waveshare 7B.</li>
 		<li>Native C++ on ESP-IDF 5.5 and LVGL 9, without Home Assistant or ESPHome. Each zone of the main screen is a single LVGL object that draws everything, to save memory.</li>
-		<li>The core (weather, time and time zones, settings, voice-assistant logic) is C++ with no ESP-IDF or LVGL, tested on a PC with AddressSanitizer, UBSan and mutation tests (more than 1,400 tests on 7 November 2026). That says nothing about how it behaves on the board.</li>
+		<li>The core (weather, time and time zones, settings, voice-assistant logic) is C++ with no ESP-IDF or LVGL, tested on a PC with AddressSanitizer, UBSan and mutation tests (more than 2,400 tests on 21 December 2026). That says nothing about how it behaves on the board.</li>
 		<li>The images on this page are renders made on a PC by the same drawing code as the screen's.</li>
 	</ul>
 	<div class="note"><p>A personal project shared in case it helps, written with the help of AI: the author sets the goals and judges the result on the real screen.</p></div>
