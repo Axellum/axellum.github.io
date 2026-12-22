@@ -1,5 +1,17 @@
 [
 	{
+		"cle": "vigie-api@v1.7.0",
+		"projet": "vigie",
+		"depot": "vigie-api",
+		"version": "1.7.0",
+		"date": "2026-12-22T09:10:09Z",
+		"url": "https://github.com/Axellum/vigie-api/releases/tag/v1.7.0",
+		"titre": {
+			"en": "the Sea and Mountain pages of the Home Assistant card in three tabs, a sky drawn hour by hour, and the tides",
+			"fr": "les pages Mer et Montagne de la carte Home Assistant en trois onglets, un ciel dessiné heure par heure, et les marées"
+		}
+	},
+	{
 		"cle": "M5-Tab5-ESPHome-LVGL@v3.12.1",
 		"projet": "ecran",
 		"depot": "M5-Tab5-ESPHome-LVGL",

@@ -62,7 +62,7 @@
 				"@id": "https://auxfilsdesidees.fr/#site"
 			},
 			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/vigie-site-en.webp",
-			"dateModified": "2026-12-15"
+			"dateModified": "2026-12-22"
 		},
 		{
 			"@type": "BreadcrumbList",
@@ -104,7 +104,7 @@
 			"codeRepository": "https://github.com/Axellum/vigie-api",
 			"programmingLanguage": "Python",
 			"license": "https://opensource.org/licenses/MIT",
-			"softwareVersion": "1.6.0",
+			"softwareVersion": "1.7.0",
 			"author": {
 				"@id": "https://auxfilsdesidees.fr/#axel"
 			}
@@ -157,10 +157,10 @@
 
 <dl class="faits">
 	<div><dt>Official warnings</dt><dd>48 countries, 10 territories</dd></div>
-	<div><dt>Sources</dt><dd>90</dd></div>
+	<div><dt>Sources</dt><dd>92</dd></div>
 	<div><dt>Hazards</dt><dd>9 types</dd></div>
 	<div><dt>Languages</dt><dd>English, French</dd></div>
-	<div><dt>API</dt><dd>v1.6.0, open</dd></div>
+	<div><dt>API</dt><dd>v1.7.0, open</dd></div>
 	<div><dt>Code license</dt><dd>MIT</dd></div>
 </dl>
 
@@ -173,7 +173,7 @@
 		<div>
 			<span class="etat">Online</span>
 			<h3>The website</h3>
-			<p>The weather and warnings of a place, the sea, the mountains, the sky, and the map of the world's warnings. No account needed; accounts, by invitation, add notifications.</p>
+			<p>The weather and warnings of a place, the sea, the mountains, the sky, and the map of the world's warnings. No account needed; an account, by email or Google, adds notifications.</p>
 			<a href="https://vigie.auxfilsdesidees.fr/">vigie.auxfilsdesidees.fr</a>
 		</div>
 		<div>
@@ -210,7 +210,7 @@
 		</div>
 		<div>
 			<h3>Near me</h3>
-			<p>A place chosen by name, the browser's location or a click on the map. The place stays in the browser; only a position rounded to about 5 km goes to the server, for the weather.</p>
+			<p>A place chosen by name, the browser's location or a click on the map. The place stays in the browser; only a rounded position goes to the server, for the weather: to about 5 km, or about 1 km for a place you keep.</p>
 		</div>
 		<div>
 			<h3>Forecasts</h3>
@@ -222,13 +222,13 @@
 
 <section class="bloc" aria-labelledby="hazards">
 	<h2 id="hazards">Hazards and sources</h2>
-	<p><strong>Natural disasters</strong>: earthquakes, tsunamis, volcanoes, cyclones, tornadoes, floods, extreme rain, wildfires and solar storms. Sources: USGS, EMSC, GDACS, USGS Volcano, NHC, NOAA SWPC, NASA FIRMS.</p>
+	<p><strong>Natural disasters</strong>: earthquakes, tsunamis, volcanoes, cyclones, tornadoes, floods, extreme rain, wildfires and solar storms. Sources: USGS, EMSC, GDACS, USGS Volcano, NHC, JTWC, NOAA SWPC, NASA FIRMS.</p>
 	<p><strong>Official weather warnings</strong>, in green, yellow, orange and red (wind, rain, thunderstorms, snow and ice, heat, cold, floods, avalanches, coastal, fire, fog):</p>
 	<ul>
-		<li>MeteoAlarm (EUMETNET) for 36 European countries;</li>
-		<li>Météo-France (France and 10 overseas territories), Deutscher Wetterdienst (Germany), Vigicrues (floods in France);</li>
+		<li>MeteoAlarm (EUMETNET) for 29 countries, almost all in Europe;</li>
+		<li>Météo-France (France and 10 overseas territories), Vigicrues (floods in France), Deutscher Wetterdienst (Germany), GeoSphere (Austria), KNMI (Netherlands), SMHI (Sweden);</li>
 		<li>Environment and Climate Change Canada, NWS/NOAA (United States), MetService (New Zealand);</li>
-		<li>the services of the WMO register for Algeria, Argentina, Barbados, Jamaica, Mexico, the Philippines and Spain (AEMET);</li>
+		<li>the services of the WMO register for Algeria, Argentina, Barbados, Croatia, Finland, Ireland, Jamaica, Mexico, Norway, the Philippines and Spain (AEMET);</li>
 		<li>tsunami messages from the NOAA warning centres.</li>
 	</ul>
 	<p>When a country is not covered, the reason is shown (for instance a license that forbids redistribution). The full list, with licenses, is on <a href="https://vigie.auxfilsdesidees.fr/sources">the sources page</a>.</p>
@@ -237,7 +237,7 @@
 <section class="bloc" aria-labelledby="home-assistant">
 	<h2 id="home-assistant">In Home Assistant</h2>
 	<p>An integration, through Home Assistant's Marketplace or HACS: the warnings of the place (highest level, active warning, start, upgrade and end events), the earthquakes nearby, the weather of the place and a dashboard card. No key, no account.</p>
-	<p>The card comes with the integration. Its pages can be chosen: Home, Details, Alerts, Sea, Mountain, “Normal?” and Map. An <a href="https://axellum.github.io/vigie-api/">online demo</a> runs it without Home Assistant, on recorded API answers.</p>
+	<p>The card comes with the integration. Its pages can be chosen: Home, Details, Place (warnings, risks and climate), Sea, Map and Mountain. An <a href="https://axellum.github.io/vigie-api/">online demo</a> runs it without Home Assistant, on recorded API answers.</p>
 	<ul class="liens">
 		<li><a href="https://github.com/Axellum/vigie-api/blob/main/docs/install-home-assistant.md">Install it in five steps</a></li>
 		<li><a href="https://axellum.github.io/vigie-api/">Try the card</a></li>
@@ -262,13 +262,13 @@
 	<h2 id="api">The public API</h2>
 	<p>The public instance is at <code>https://vigie.auxfilsdesidees.fr/v1</code>, read only. A few routes:</p>
 	<ul>
-		<li><code>/v1/point?lat=…&amp;lon=…</code>: warnings, nearby hazards and weather for a place;</li>
-		<li><code>/v1/vigilances</code> and <code>/v1/vigilances.geojson</code>: current warnings;</li>
+		<li><code>/v1/point?lat=…&amp;lon=…</code>: the weather and nearby hazards of a place;</li>
+		<li><code>/v1/vigilances</code> and <code>/v1/vigilances.geojson</code>: the official warnings in force, everywhere or for a place (<code>?lat=…&amp;lon=…</code>);</li>
 		<li><code>/v1/geojson/hazards</code>: current disasters; <code>/v1/cap/alerts</code>: the same in CAP 1.2;</li>
 		<li><code>/v1/earthquakes</code>, <code>/v1/fires</code>, <code>/v1/history</code>;</li>
 		<li><code>/v1/stream</code>: a WebSocket to receive new alerts.</li>
 	</ul>
-	<p>Limits per address: 300 requests per minute, and 10 per minute (120 per hour) on <code>/v1/point</code>. You can also host your own instance: the code is MIT licensed; the data keeps its source's license.</p>
+	<p>Limits per address: 300 requests per minute, and 10 per minute (120 per hour) on <code>/v1/point</code>, 20 per minute (100 per hour) on <code>/v1/points</code>. You can also host your own instance: the code is MIT licensed; the data keeps its source's license.</p>
 </section>
 
 <section class="bloc" aria-labelledby="experimental">

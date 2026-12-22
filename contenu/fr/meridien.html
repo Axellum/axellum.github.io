@@ -2,7 +2,7 @@ chemin: /meridien/
 paire: meridien
 titre: Meridien, écran tactile autonome pour ESP32-P4
 description: Meridien : firmware natif ESP-IDF et LVGL pour écran tactile ESP32-P4 (Tab5, Waveshare 7B). Heure, météo, sans Home Assistant. Début de projet.
-maj: 2026-12-01
+maj: 2026-12-22
 image: meridien-ecran.webp
 fil: Meridien
 menu: Meridien
@@ -31,7 +31,7 @@ logo: logo-meridien.svg
 	</div>
 	<figure><img fetchpriority="high" src="/assets/meridien-ecran.webp" width="1024" height="600" alt="Rendu sur ordinateur de l'écran principal de Meridien en 1024 × 600 : l'heure, la météo, la courbe des heures, un bandeau de pluie et d'alerte, cinq jours, et une roue de trois boutons (Réglages, Détails, Alertes) ouverte par un appui long"></figure>
 </div>
-<p class="legende">Rendu du micrologiciel lui-même, fait sur PC (données d'exemple), pas une photo de la carte.</p>
+<p class="legende">Rendu du micrologiciel lui-même, fait sur PC (données d'exemple), pas une photo de la carte. Il date de novembre : l'écran principal a été redessiné en décembre 2026.</p>
 
 <dl class="faits">
 	<div><dt>Cartes</dt><dd>M5Stack Tab5 · Waveshare 7B</dd></div>
@@ -47,7 +47,7 @@ logo: logo-meridien.svg
 	<div class="grille">
 		<div>
 			<h3>L'écran principal</h3>
-			<p>L'heure et la date du lieu choisi, la météo du moment, la courbe des heures à venir, un bandeau pour la pluie proche et les alertes, et cinq jours de prévisions. Le fond est un ciel dessiné d'après l'heure et le temps, avec des thèmes.</p>
+			<p>Une case « Maintenant » (l'heure, la température, la prochaine pluie), puis les heures et les jours en deux frises, sur un ciel dessiné d'après l'heure et le temps, avec les alertes officielles posées dessus. On fait glisser les frises au doigt ; un appui court ouvre les 72 heures, les 14 jours ou un jour.</p>
 		</div>
 		<div>
 			<h3>Un appui long, pas de bouton</h3>
@@ -55,11 +55,11 @@ logo: logo-meridien.svg
 		</div>
 		<div>
 			<h3>Une météo sans Home Assistant</h3>
-			<p>L'écran interroge lui-même Open-Meteo. Si le réseau tombe, il garde la dernière météo, grisée et marquée périmée, et il règle son heure par le réseau.</p>
+			<p>L'écran va chercher lui-même sa météo, par défaut auprès de <a href="/vigie/">Vigie</a>, et auprès d'Open-Meteo si Vigie ne répond pas. Si le réseau tombe, il garde la dernière météo, grisée et marquée périmée, et il règle son heure par le réseau.</p>
 		</div>
 		<div>
 			<h3>Alertes, mer et normales</h3>
-			<p>Par <a href="/vigie/">Vigie</a> : les alertes officielles, affichées seulement quand une est en vigueur ; une page mer pour un spot choisi depuis le téléphone ou sur l'écran (un verdict pour le surf, le kite, le bateau et la pêche du bord, la marée et son coefficient) ; en France et outre-mer, une pastille qui compare le maximum prévu du jour à la normale du mois (normales de Météo-France).</p>
+			<p>Par <a href="/vigie/">Vigie</a> : les alertes officielles, en cours ou à venir ; une page mer pour un spot choisi depuis le téléphone ou sur l'écran (un verdict pour le surf, le kite, le bateau et la pêche du bord, la marée et son coefficient) ; en France et outre-mer, une pastille qui compare le maximum prévu du jour à la normale du mois (normales de Météo-France).</p>
 		</div>
 		<div>
 			<h3>Des réglages servis par l'écran</h3>
@@ -78,15 +78,15 @@ logo: logo-meridien.svg
 	<div class="grille">
 		<div>
 			<h3>Vu tourner sur la carte</h3>
-			<p>Sur le M5Stack Tab5 (écran ST7121) : l'écran et le toucher, le Wi-Fi par la puce ESP32-C6, l'heure, la météo d'Open-Meteo, l'écran principal et les écrans de réglages. Sur la Waveshare 7B : elle démarre, l'écran s'affiche bien, le Wi-Fi, l'heure et la météo fonctionnent ; c'est l'écran de ma maison depuis le 7 novembre 2026.</p>
+			<p>Sur le M5Stack Tab5 (écran ST7121) : l'écran et le toucher, le Wi-Fi par la puce ESP32-C6, l'heure, la météo d'Open-Meteo, l'écran principal et les écrans de réglages. Sur la Waveshare 7B : elle démarre, l'écran s'affiche bien, le Wi-Fi, l'heure et la météo fonctionnent, et l'écran principal en frises, glissé au doigt compris, a été jugé sur la dalle en décembre ; c'est l'écran de ma maison depuis le 7 novembre 2026.</p>
 		</div>
 		<div>
-			<h3>Sur la 7B, vu dans son journal seulement</h3>
-			<p>La roue d'appui long, la page Détails, le mode automatique de l'accueil, la bande de pluie et la page mer tournent sur la 7B depuis les 8 à 11 novembre 2026, et ses requêtes de météo, d'alertes et de mer répondent dans son journal série ; aucun de ces écrans n'a encore été regardé sur la dalle ni touché au doigt. Le doigt sur l'écran et le son n'ont pas été essayés sur cette carte.</p>
+			<h3>Sur la 7B, pas encore jugé à l'écran</h3>
+			<p>La roue d'appui long, la page Détails, la page mer, la pastille des normales et la page Sources sont dans le micrologiciel de la 7B depuis novembre 2026, et ses requêtes répondent dans son journal série ; rien dans le dépôt ne dit encore qu'elles ont été regardées sur la dalle. Le son n'a pas été essayé sur cette carte.</p>
 		</div>
 		<div>
 			<h3>Écrit et vérifié sur ordinateur, pas encore vu sur une carte</h3>
-			<p>Les sources météo par pays lues directement (MET Norway, NWS aux États-Unis), la pastille des normales et la page Sources (21 novembre 2026 : compilées pour la 7B, jamais flashées).</p>
+			<p>Les sources météo par pays lues directement (MET Norway, NWS aux États-Unis).</p>
 		</div>
 		<div>
 			<h3>Pas démarré</h3>
@@ -100,7 +100,7 @@ logo: logo-meridien.svg
 	<h2 id="limites">Ses limites</h2>
 	<ul>
 		<li><strong>Un début de projet</strong> : aucune version n'est publiée, donc rien à flasher sans compiler soi-même.</li>
-		<li><strong>Compilé seulement chez l'auteur</strong> : sous Windows, avec l'ESP-IDF 5.5.5 qu'ESPHome avait déjà installé ; le script de compilation n'a été essayé sur aucun autre PC.</li>
+		<li><strong>Peu essayé ailleurs</strong> : l'intégration continue de GitHub compile les deux cartes avec ESP-IDF 5.5.5, mais le script de compilation pour Windows n'a été essayé sur aucun autre PC que le mien.</li>
 		<li><strong>Sécurité modeste</strong> : le mot de passe Wi-Fi et les réglages sont gardés dans la mémoire flash de l'appareil <strong>sans chiffrement</strong>, et la page de réglages est servie en HTTP local, derrière un code à six chiffres (voir <a href="https://github.com/Axellum/meridien/blob/main/SECURITY.md">SECURITY.md</a>).</li>
 		<li><strong>Une mémoire comptée</strong> : la mémoire libre baisse lentement pendant que l'écran tourne ; d'après le dépôt, ce sont les caches de polices de LVGL qui se remplissent, pas une fuite (prouvé sur ordinateur le 12 novembre 2026, pas sur la carte).</li>
 		<li><strong>Un éclair blanc sur la 7B</strong>, quelques fois par heure : filmé le 25 novembre 2026, c'est le rétroéclairage qui saute un instant, juste après le début d'une requête HTTPS ; la cause n'est pas encore trouvée.</li>

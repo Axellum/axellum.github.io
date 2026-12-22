@@ -2,7 +2,7 @@ chemin: /en/vigie/app/
 paire: vigie-appli
 titre: Vigie app: 5-minute rain, sea, surf and weather alerts
 description: Vigie for Android: the rain of the next hour every 5 minutes, read within about 1 km of you, then every quarter hour; sea, surf, storms and alerts.
-maj: 2026-12-15
+maj: 2026-12-22
 image: vigie-appli-accueil.webp
 fil: The Android app
 menu: The Android app
@@ -36,12 +36,12 @@ parent: vigie
 
 <section class="bloc" aria-labelledby="raisons">
 	<h2 id="raisons">What you get</h2>
-	<p>Six things the app does that are rarely found in one place. The figures come from Vigie's API and the documentation of its sources, read on 15 December 2026.</p>
+	<p>Six things the app does that are rarely found in one place. The figures come from Vigie's API and the documentation of its sources, read on 22 December 2026.</p>
 	<div class="grille">
 		<div>
 			<span class="etiquette">Your point</span>
 			<h3>The exact place, not the municipality</h3>
-			<p>Pick a place by name, or let “Ici” (here) follow your phone. The position is approximate (rounded to about 1 km), read only while the app is open, never in the background. The weather, the sea and the warnings are those of that point.</p>
+			<p>Pick a place by name, or let “Here” follow your phone. The position is approximate (rounded to about 1 km), read only while the app is open, never in the background. The weather, the sea and the warnings are those of that point.</p>
 		</div>
 		<div>
 			<span class="etiquette">5 minutes</span>
@@ -56,7 +56,7 @@ parent: vigie
 		<div>
 			<span class="etiquette">The sea</span>
 			<h3>The sea, explained</h3>
-			<p>Tide, swell and period, wind measured by the stations, rip currents, bathing water quality: at 171 spots on the French coast and about 3,600 beaches.</p>
+			<p>Tide, swell and period, wind measured by the stations, rip currents, bathing water quality: at 171 spots on the French Atlantic and Channel coasts and about 3,600 beaches in France.</p>
 		</div>
 		<div>
 			<span class="etiquette">The right slot</span>
@@ -89,7 +89,7 @@ parent: vigie
 		<li><strong>Martinique and Guadeloupe</strong>: the next half hour, from Météo-France's radar extended by Vigie.</li>
 		<li><strong>Elsewhere</strong>: Open-Meteo's rain in quarter hours. Vigie never shows finer than the source gives.</li>
 	</ul>
-	<p>It is a forecast: a shower can shift or form without warning. The app writes the time of each reading (“Relevé à 21 h 27”) and switches to “non lue” (not read) when the rain data is more than 30 minutes old.</p>
+	<p>It is a forecast: a shower can shift or form without warning. The app writes the time of each reading (“Read at 21:27”) and switches to “unread” when the rain data is more than 30 minutes old.</p>
 </section>
 
 <section class="bloc" aria-labelledby="mer">
@@ -98,14 +98,15 @@ parent: vigie
 		<div>
 			<p>The Sea screen gathers what you look for before going to the water, for the beach you follow, and states its limits.</p>
 			<ul>
-				<li><strong>The tide</strong> is calculated by Vigie (EOT20 model), with no call to any source. Compared with the tide gauges of 10 French ports, it met the criterion set beforehand in 9 cases: high and low tides within 3 to 18 minutes. The coefficient is “estimated”: the official coefficient is the SHOM's.</li>
+				<li><strong>The tide</strong> is calculated by Vigie with no call to any source: from the records of SHOM's tide gauge (REFMAR) when there is one close enough, from the FES2022b model elsewhere. Over 8 French ports, high and low tides fall 6 to 7 minutes from the records on average. The coefficient is “estimated”: the official coefficient is the SHOM's.</li>
 				<li><strong>The swell</strong>: height, period and direction from Météo-France's MFWAM model. Compared with the CANDHIS wave buoys it reads about 10 % low on average, and the app does not adjust it.</li>
 				<li><strong>The wind</strong>, forecast, and measured by Météo-France's coastal stations every 6 minutes, with “offshore” or “onshore” according to the direction the beach faces.</li>
 				<li><strong>Rip currents</strong> (baïnes), from 3 hours before to 3 hours after low tide, on the coast from Charente-Maritime to the Basque Country.</li>
 				<li><strong>Bathing water</strong>: the class of the monitored site, and whether the beach is lifeguarded (mainland France).</li>
+				<li><strong>The seabed</strong>: a section of the sea floor off the beach, with the tide of the hour, for 145 spots in Nouvelle-Aquitaine (IGN and SHOM surveys of 2020 to 2022: the sandbars may have moved since).</li>
 			</ul>
 			<h3>The right slot, explained</h3>
-			<p>For each spot, four activities get an hour-by-hour verdict: <strong>surf</strong>, <strong>kite and wing</strong>, <strong>boat</strong> and <strong>shore fishing</strong>. The verdict is good, possible or poor, with the criterion behind it (“Vent : trop faible”, wind too weak; “Coefficient : moyen”) and the best slot of the day. The rules are ours, written down with their thresholds, and an official coastal warning caps them: at red, everything becomes poor.</p>
+			<p>For each spot, four activities get an hour-by-hour verdict: <strong>surf</strong>, <strong>kite and wing</strong>, <strong>boat</strong> and <strong>shore fishing</strong>. The verdict is good, possible or poor, with the criterion behind it (a wind too weak, an average tidal coefficient) and the best slot of the day. The rules are ours, written down with their thresholds, and an official coastal warning caps them: at red, everything becomes poor.</p>
 			<p>You follow the spots you want around a place, and one of them comes first.</p>
 		</div>
 		<figure class="tel-solo"><img src="/assets/vigie-appli-mer.webp" width="600" height="1067" loading="lazy" alt="The Sea screen of the app (in French) at Lacanau, Plage Sud: 2.3 m waves, swell, offshore wind, rip currents, water quality, surf, kite, boat and shore-fishing verdicts, and the 24-hour tide curve"></figure>
@@ -142,7 +143,7 @@ parent: vigie
 		<li><strong>Fresh snow</strong>: 10, 15, 20 or 30 cm in 48 hours at the top of a ski area.</li>
 		<li><strong>Auroras</strong>: a 20 % or 50 % chance of seeing one tonight at your place.</li>
 	</ul>
-	<p>Alerts on criteria stay quiet from 10 p.m. to 7 a.m. (except auroras, if you tick “Me réveiller la nuit”, wake me at night), warn once per episode and are six a day at most. A rain alert never follows your position: it is about a saved place.</p>
+	<p>Alerts on criteria stay quiet from 10 p.m. to 7 a.m. (except auroras, if you ask to be woken at night), warn once per episode and are six a day at most. A rain alert never follows your position: it is about a saved place.</p>
 	<p><strong>Where we honestly stand:</strong> the rain alert has been received for real on a phone; those of the good slot, gusts, hail and auroras are live but have not yet been seen in real conditions. The default thresholds will be adjusted after a measurement of two to three weeks.</p>
 	<h3>And in the rest of the world</h3>
 	<p>The website and the API follow the official warnings of 48 countries and 10 overseas territories, earthquakes (felt ones from magnitude 3 in the Mediterranean), tsunamis, cyclones, volcanoes and fires seen by satellite. <a href="/en/vigie/">The Vigie page</a> lists the sources.</p>
@@ -151,10 +152,10 @@ parent: vigie
 <section class="bloc" aria-labelledby="montagne">
 	<h2 id="montagne">Mountains, the sky and the rest</h2>
 	<ul>
-		<li><strong>Snow</strong>: for about 250 ski areas, the top and the foot, the 0 °C isotherm, fresh snow and the avalanche bulletin, with the level at each altitude.</li>
+		<li><strong>Snow</strong>: for about 250 ski areas in France, the top and the foot, the 0 °C isotherm, fresh snow and the avalanche bulletin, with the level at each altitude.</li>
 		<li><strong>The sky</strong>: sunrise and sunset, the moon, the UV index and, at night, the chance of seeing auroras.</li>
 		<li><strong>Air and the season</strong>: air quality, pollen, and the strongest line of the moment (avalanche, drought, pollen).</li>
-		<li><strong>Widgets</strong>: two, for the home screen, which re-read the last reading kept on the phone every half hour.</li>
+		<li><strong>Widgets</strong>: four, for the home screen (my place, the strip of hours, the clock, a single line), which re-read the last reading kept on the phone every half hour.</li>
 	</ul>
 </section>
 
@@ -182,8 +183,8 @@ parent: vigie
 		<div>
 			<ul>
 				<li>5-minute rain only exists in mainland France and Corsica; the French Antilles get the next half hour.</li>
-				<li>The spots and their verdicts cover the French coasts; outside France the weather comes from Open-Meteo.</li>
-				<li>The app is in French only, with a few words of English.</li>
+				<li>The spots and their verdicts cover the Atlantic and the Channel, not the Mediterranean; outside France the weather comes from Open-Meteo.</li>
+				<li>The app is in French and English; an official text stays in its issuer's language.</li>
 				<li>The tide coefficient is estimated, not the SHOM's.</li>
 			</ul>
 		</div>
@@ -199,7 +200,7 @@ parent: vigie
 		</div>
 		<div>
 			<h3>No ads, no account</h3>
-			<p>No ads, no tracking. Only the search you type and the coordinates of your places leave the phone; a bell also sends the name and point of its place, and the base map asks OpenFreeMap for its tiles, which sees the area shown. An anonymous crash report (phone model, Android version) may be sent.</p>
+			<p>No ads, no tracking. What leaves the phone: the search you type, the coordinates of your places and, once a day, a hello with no identifier (the app's version). A bell also sends the name and point of its place; the base map (OpenFreeMap, or the IGN if you choose it) sees the area shown. A crash report with no name or place (phone model, Android version, an identifier drawn at install) may be sent.</p>
 		</div>
 		<div>
 			<h3>Open</h3>
@@ -217,7 +218,6 @@ parent: vigie
 	<p>What is under way or being studied, in the order we think of it. Nothing here is a promise of a date.</p>
 	<ul>
 		<li><strong>The release on Google Play.</strong> Google asks for 12 testers for 14 days before publishing the app. It is in closed testing in France (overseas included), Belgium, Switzerland, Luxembourg, Monaco and Türkiye.</li>
-		<li><strong>The seabed of the beaches.</strong> Seabed profiles read from the IGN's Litto3D data are built for 145 spots in Nouvelle-Aquitaine. The data is ready; how to show it is still to be decided.</li>
 		<li><strong>Corrected swell.</strong> A correction from the buoys exists for eight spots, measured but set aside; whether the verdicts should use it is to be decided.</li>
 		<li><strong>Better-tuned alerts</strong>: the default thresholds after a two-to-three-week measurement, then more criteria.</li>
 		<li><strong>Finer rain in the Antilles</strong>: a radar measurement bench is running.</li>

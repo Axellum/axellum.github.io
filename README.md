@@ -2,6 +2,9 @@
 
 Les pages des projets d'Axel Duviella, en français et en anglais (`/en/…`).
 
+**Fusionner sur `main` publie** : GitHub Pages reconstruit aussitôt axellum.github.io depuis cette branche.
+auxfilsdesidees.fr, lui, ne change qu'avec `./deploy.sh`. Une PR reste donc ouverte tant que ses textes ne sont pas validés.
+
 - **Écrire** : le contenu est dans `contenu/fr/` et `contenu/en/` (un fichier par page, en-tête « clé: valeur » puis
   le corps HTML ; voir `construire.py`). `python construire.py` écrit les pages (`index.html`, `vigie/`,
   `en/vigie/`…) et `auxfilsdesidees/sitemap.xml`. Ne pas modifier les pages écrites à la main : la CI
@@ -12,9 +15,12 @@ Les pages des projets d'Axel Duviella, en français et en anglais (`/en/…`).
   `assets/partage/<langue>-<paire>.jpg` (1200 × 630) à partir du titre et de l'image du haut de chaque page ; à relancer
   quand l'un des deux change, puis `python construire.py`.
 - **Nouveautés** : après une release GitHub d'un projet, `python outils/nouveautes.py` met à jour
-  `contenu/nouveautes.json` (versions publiées, hors préversions) ; écrire le titre français qu'il signale, puis
+  `contenu/nouveautes.json` (versions publiées, hors préversions) ; écrire le titre français qu'il signale (et l'anglais
+  quand le nom de la release n'en donne pas, cas de Vigie API), puis
   `python construire.py` refait la page `/nouveautes/` (`/en/news/`), les trois dernières versions de l'accueil et les
   flux RSS (`rss.xml` dans le dossier de chaque page). La CI ne lit que le fichier, jamais GitHub.
+- **Affichage** : l'en-tête passe sur deux lignes sous 900 px. Un menu ou un onglet de plus se contrôle à 320, 390, 761, 901 et 1240 px
+  de large, dans les deux langues (la page ne doit pas défiler de côté), et au clavier.
 - **Exemples de configuration** : `exemples/fr/` et `exemples/en/` (même code, commentaires et textes traduits).
   `<!--exemple nom-->` dans un corps les met en bloc de code (bouton « Copier »). Les valider avant de publier :
   `esphome config`, et `esphome compile` avec ESPHome 2026.9.1 au moins (pour les essais, un `name:` à part pour ne

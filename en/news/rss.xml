@@ -6,7 +6,15 @@
     <atom:link href="https://auxfilsdesidees.fr/en/news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Released versions of Axel Duviella&#x27;s projects: Vigie, the Home Assistant display and the AI engine.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:47:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:10:09 GMT</lastBuildDate>
+    <item>
+      <title>Vigie API 1.7.0: the Sea and Mountain pages of the Home Assistant card in three tabs, a sky drawn hour by hour, and the tides</title>
+      <link>https://github.com/Axellum/vigie-api/releases/tag/v1.7.0</link>
+      <guid isPermaLink="true">https://github.com/Axellum/vigie-api/releases/tag/v1.7.0</guid>
+      <pubDate>Tue, 22 Dec 2026 09:10:09 GMT</pubDate>
+      <category>Vigie API</category>
+      <description>the Sea and Mountain pages of the Home Assistant card in three tabs, a sky drawn hour by hour, and the tides</description>
+    </item>
     <item>
       <title>Home Assistant display 3.12.1: Météo-France warnings with Home Assistant 2026.12</title>
       <link>https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.12.1</link>

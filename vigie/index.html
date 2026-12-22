@@ -62,7 +62,7 @@
 				"@id": "https://auxfilsdesidees.fr/#site"
 			},
 			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/vigie-site-fr.webp",
-			"dateModified": "2026-12-15"
+			"dateModified": "2026-12-22"
 		},
 		{
 			"@type": "BreadcrumbList",
@@ -104,7 +104,7 @@
 			"codeRepository": "https://github.com/Axellum/vigie-api",
 			"programmingLanguage": "Python",
 			"license": "https://opensource.org/licenses/MIT",
-			"softwareVersion": "1.6.0",
+			"softwareVersion": "1.7.0",
 			"author": {
 				"@id": "https://auxfilsdesidees.fr/#axel"
 			}
@@ -157,10 +157,10 @@
 
 <dl class="faits">
 	<div><dt>Vigilances officielles</dt><dd>48 pays et 10 territoires</dd></div>
-	<div><dt>Sources</dt><dd>90</dd></div>
+	<div><dt>Sources</dt><dd>92</dd></div>
 	<div><dt>Aléas suivis</dt><dd>9 types</dd></div>
 	<div><dt>Langues</dt><dd>Français, anglais</dd></div>
-	<div><dt>API</dt><dd>v1.6.0, ouverte</dd></div>
+	<div><dt>API</dt><dd>v1.7.0, ouverte</dd></div>
 	<div><dt>Licence du code</dt><dd>MIT</dd></div>
 </dl>
 
@@ -173,7 +173,7 @@
 		<div>
 			<span class="etat">En ligne</span>
 			<h3>Le site</h3>
-			<p>La météo et les alertes d'un lieu, la mer, la montagne, le ciel, et la carte des vigilances du monde. Sans compte ; les comptes, sur invitation, ajoutent les notifications.</p>
+			<p>La météo et les alertes d'un lieu, la mer, la montagne, le ciel, et la carte des vigilances du monde. Sans compte ; un compte, par e-mail ou Google, ajoute les notifications.</p>
 			<a href="https://vigie.auxfilsdesidees.fr/">vigie.auxfilsdesidees.fr</a>
 		</div>
 		<div>
@@ -210,7 +210,7 @@
 		</div>
 		<div>
 			<h3>Autour de moi</h3>
-			<p>Un lieu choisi par son nom, la position du navigateur ou un clic sur la carte. Le lieu reste dans le navigateur ; seule une position arrondie à 5 km environ part vers le serveur, pour la météo.</p>
+			<p>Un lieu choisi par son nom, la position du navigateur ou un clic sur la carte. Le lieu reste dans le navigateur ; seule une position arrondie part vers le serveur, pour la météo : à 5 km environ, ou à 1 km environ pour un lieu que vous gardez.</p>
 		</div>
 		<div>
 			<h3>Les prévisions</h3>
@@ -222,13 +222,13 @@
 
 <section class="bloc" aria-labelledby="aleas">
 	<h2 id="aleas">Les aléas et les sources</h2>
-	<p><strong>Catastrophes naturelles</strong> : séismes, tsunamis, volcans, cyclones, tornades, inondations, pluies extrêmes, feux de forêt et tempêtes solaires. Sources : USGS, EMSC, GDACS, USGS Volcano, NHC, NOAA SWPC, NASA FIRMS.</p>
+	<p><strong>Catastrophes naturelles</strong> : séismes, tsunamis, volcans, cyclones, tornades, inondations, pluies extrêmes, feux de forêt et tempêtes solaires. Sources : USGS, EMSC, GDACS, USGS Volcano, NHC, JTWC, NOAA SWPC, NASA FIRMS.</p>
 	<p><strong>Vigilances météo officielles</strong>, en vert, jaune, orange et rouge (vent, pluie, orage, neige et verglas, canicule, froid, crue, avalanche, submersion, incendie, brouillard) :</p>
 	<ul>
-		<li>MeteoAlarm (EUMETNET) pour 36 pays d'Europe ;</li>
-		<li>Météo-France (la France et 10 territoires d'outre-mer), Deutscher Wetterdienst (Allemagne), Vigicrues (crues en France) ;</li>
+		<li>MeteoAlarm (EUMETNET) pour 29 pays, presque tous en Europe ;</li>
+		<li>Météo-France (la France et 10 territoires d'outre-mer), Vigicrues (crues en France), Deutscher Wetterdienst (Allemagne), GeoSphere (Autriche), KNMI (Pays-Bas), SMHI (Suède) ;</li>
 		<li>Environnement et Changement climatique Canada, NWS/NOAA (États-Unis), MetService (Nouvelle-Zélande) ;</li>
-		<li>les services du registre de l'OMM pour l'Algérie, l'Argentine, la Barbade, l'Espagne (AEMET), la Jamaïque, le Mexique et les Philippines ;</li>
+		<li>les services du registre de l'OMM pour l'Algérie, l'Argentine, la Barbade, la Croatie, l'Espagne (AEMET), la Finlande, l'Irlande, la Jamaïque, le Mexique, la Norvège et les Philippines ;</li>
 		<li>les messages tsunami des centres d'alerte de la NOAA.</li>
 	</ul>
 	<p>Quand un pays n'est pas couvert, la raison est affichée (par exemple une licence qui interdit la redistribution). La liste complète, avec les licences, est sur <a href="https://vigie.auxfilsdesidees.fr/sources">la page des sources</a>.</p>
@@ -237,7 +237,7 @@
 <section class="bloc" aria-labelledby="home-assistant">
 	<h2 id="home-assistant">Dans Home Assistant</h2>
 	<p>Une intégration, par le Marketplace de Home Assistant ou HACS : les vigilances du lieu (niveau maximal, vigilance active, événements de début, de hausse et de fin), les séismes proches, la météo du lieu et une carte de tableau de bord. Sans clé ni compte.</p>
-	<p>La carte vient avec l'intégration. Ses pages se choisissent : Accueil, Détails, Alertes, Mer, Montagne, « Normal ? » et Carte. Une <a href="https://axellum.github.io/vigie-api/">démo en ligne</a> la fait tourner sans Home Assistant, sur des réponses de l'API enregistrées.</p>
+	<p>La carte vient avec l'intégration. Ses pages se choisissent : Accueil, Détails, Lieu (les alertes, les risques et le climat), Mer, Carte et Montagne. Une <a href="https://axellum.github.io/vigie-api/">démo en ligne</a> la fait tourner sans Home Assistant, sur des réponses de l'API enregistrées.</p>
 	<ul class="liens">
 		<li><a href="https://github.com/Axellum/vigie-api/blob/main/docs/install-home-assistant.fr.md">L'installer en cinq étapes</a></li>
 		<li><a href="https://axellum.github.io/vigie-api/">Essayer la carte</a></li>
@@ -262,13 +262,13 @@
 	<h2 id="api">L'API publique</h2>
 	<p>L'instance publique est à <code>https://vigie.auxfilsdesidees.fr/v1</code>, en lecture seule. Quelques routes :</p>
 	<ul>
-		<li><code>/v1/point?lat=…&amp;lon=…</code> : vigilances, aléas proches et météo d'un lieu ;</li>
-		<li><code>/v1/vigilances</code> et <code>/v1/vigilances.geojson</code> : les vigilances en cours ;</li>
+		<li><code>/v1/point?lat=…&amp;lon=…</code> : la météo et les aléas proches d'un lieu ;</li>
+		<li><code>/v1/vigilances</code> et <code>/v1/vigilances.geojson</code> : les vigilances officielles en cours, partout ou pour un lieu (<code>?lat=…&amp;lon=…</code>) ;</li>
 		<li><code>/v1/geojson/hazards</code> : les catastrophes en cours ; <code>/v1/cap/alerts</code> : les mêmes en CAP 1.2 ;</li>
 		<li><code>/v1/earthquakes</code>, <code>/v1/fires</code>, <code>/v1/history</code> ;</li>
 		<li><code>/v1/stream</code> : un WebSocket pour recevoir les nouvelles alertes.</li>
 	</ul>
-	<p>Limites par adresse : 300 requêtes par minute, et 10 par minute (120 par heure) sur <code>/v1/point</code>. Vous pouvez aussi héberger votre propre instance : le code est sous licence MIT ; les données gardent la licence de leur source.</p>
+	<p>Limites par adresse : 300 requêtes par minute, et 10 par minute (120 par heure) sur <code>/v1/point</code>, 20 par minute (100 par heure) sur <code>/v1/points</code>. Vous pouvez aussi héberger votre propre instance : le code est sous licence MIT ; les données gardent la licence de leur source.</p>
 </section>
 
 <section class="bloc" aria-labelledby="experimental">
