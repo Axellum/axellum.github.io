@@ -23,7 +23,6 @@ DEPOTS = {
 	"M5-Tab5-ESPHome-LVGL": "ecran",
 	"vigie-api": "vigie",
 	"vigie-web": "vigie",
-	"vigie-display": "vigie-ecran",
 	"vromvrom-engine": "moteur",
 }
 

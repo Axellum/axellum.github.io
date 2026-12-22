@@ -1,7 +1,7 @@
 # Waveshare ESP32-P4-WIFI6-Touch-LCD-7B avec ESPHome, sans Home Assistant : écran, tactile,
 # Wi-Fi et rétroéclairage, et l'écran lit lui-même une API web pour afficher la température
 # et la vigilance météo d'un lieu (route /v1/point de l'API publique de Vigie). Broches et
-# réglages du micrologiciel Vigie display, qui tourne sur la carte ; cet exemple, lui, est
+# réglages repris du micrologiciel Vigie display, mis de côté depuis ; cet exemple, lui, est
 # compilé avec ESPHome 2026.9.1 mais pas essayé tel quel.
 substitutions:
   # Le lieu affiché (ici Paris).

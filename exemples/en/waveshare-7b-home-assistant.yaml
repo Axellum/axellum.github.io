@@ -1,7 +1,7 @@
 # Waveshare ESP32-P4-WIFI6-Touch-LCD-7B with ESPHome and Home Assistant: display, touch, Wi-Fi
 # and backlight, a Home Assistant temperature in the middle and a button that turns a light on.
-# Pins and settings of the "Home Assistant display" firmware (3.9.0), which runs on the board;
-# this example itself is compiled with ESPHome 2026.9.1 but not tried as is.
+# Pins and settings of the "Home Assistant display" firmware (3.9.0), which ran on the author's
+# board until 7 November 2026; this example itself is compiled with ESPHome 2026.9.1 but not tried as is.
 esphome:
   name: waveshare-7b
   friendly_name: Waveshare 7B

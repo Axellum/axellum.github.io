@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c1117">
 <link rel="icon" href="/assets/icone.svg?v=8d13847f41" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=91db89c211">
+<link rel="stylesheet" href="/assets/style.css?v=c35452d6be">
 <script type="application/ld+json">
 {
 	"@context": "https://schema.org",
@@ -62,7 +62,7 @@
 				"@id": "https://auxfilsdesidees.fr/#site"
 			},
 			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/7b-accueil.webp",
-			"dateModified": "2026-10-30"
+			"dateModified": "2026-12-22"
 		},
 		{
 			"@type": "BreadcrumbList",
@@ -156,10 +156,10 @@
 	<h2 id="configuration">The ESPHome configuration</h2>
 	<p>To start from scratch with ESPHome on this board: a short, complete example that brings up the display, the touch, Wi-Fi and the backlight, shows a Home Assistant temperature and turns a light on. Replace the two entities with your own.</p>
 	<div class="code"><div class="code-tete"><span>waveshare-7b-home-assistant.yaml</span><a href="https://github.com/Axellum/axellum.github.io/blob/main/exemples/en/waveshare-7b-home-assistant.yaml">GitHub</a></div>
-<pre><code><span class="c"># Waveshare ESP32-P4-WIFI6-Touch-LCD-7B with ESPHome and Home Assistant: display, touch, Wi-Fi</span>
+<pre tabindex="0" role="region" aria-label="waveshare-7b-home-assistant.yaml"><code><span class="c"># Waveshare ESP32-P4-WIFI6-Touch-LCD-7B with ESPHome and Home Assistant: display, touch, Wi-Fi</span>
 <span class="c"># and backlight, a Home Assistant temperature in the middle and a button that turns a light on.</span>
-<span class="c"># Pins and settings of the "Home Assistant display" firmware (3.9.0), which runs on the board;</span>
-<span class="c"># this example itself is compiled with ESPHome 2026.9.1 but not tried as is.</span>
+<span class="c"># Pins and settings of the "Home Assistant display" firmware (3.9.0), which ran on the author's</span>
+<span class="c"># board until 7 November 2026; this example itself is compiled with ESPHome 2026.9.1 but not tried as is.</span>
 <span class="k">esphome</span>:
   <span class="k">name</span>: waveshare-7b
   <span class="k">friendly_name</span>: Waveshare 7B
@@ -333,7 +333,7 @@
                   <span class="k">action</span>: light.toggle
                   <span class="k">data</span>:
                     <span class="k">entity_id</span>: light.living_room</code></pre></div>
-	<p class="legende">Validated and compiled with ESPHome 2026.9.1 on 2026-10-28, not tried as is on the board: its pins and settings are those of the full firmware, which runs on mine.</p>
+	<p class="legende">Validated and compiled with ESPHome 2026.9.1 on 2026-10-28, not tried as is on the board: its pins and settings are those of the full firmware, which ran on mine until 7 November 2026.</p>
 	<p>Each unusual setting is explained in a comment, and the problem it solves just below. Two things are not in it: the sound (ES8311 and amplifier, two microphones on an ES7210) and the full reset after a software restart; they are in <a href="https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/blob/main/Tab5/paquets/carte-waveshare-7b.yaml">carte-waveshare-7b.yaml</a>, the board's file in the full firmware. The same board without Home Assistant: <a href="/en/meridien/">Meridien</a>.</p>
 </section>
 
@@ -367,7 +367,7 @@
 		<li>Follow the same <a href="https://axellum.github.io/M5-Tab5-ESPHome-LVGL/en/installation/">Home Assistant steps</a> as for a Tab5.</li>
 	</ol>
 	<p>Updates then come through Home Assistant, from this board's own folder. Board mounted upside down? The device's "Screen direction" setting in Home Assistant flips the image at once, without rebuilding. Replacing a Tab5? Disable the old device in Home Assistant first.</p>
-	<div class="note"><p>Not yet tried from the install page on a real board: mine got the published firmware through an over-the-air update. Not checked on the board either: the microphone and wake word, cameras. If you try it, tell us in <a href="https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/discussions/categories/hardware-compatibility">the Discussions</a>.</p></div>
+	<div class="note"><p>Not yet tried from the install page on a real board: mine got the published firmware through an over-the-air update. Tried on the board, with limits: the microphone and wake word (average recognition), the picture of one camera. Not checked: a power cut without network. If you try it, tell us in <a href="https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/discussions/categories/hardware-compatibility">the Discussions</a>.</p></div>
 </section>
 
 <section class="bloc" aria-labelledby="measures">
@@ -444,12 +444,19 @@
 	d.querySelectorAll("main figure img").forEach(img => {
 		if (img.closest(".diaporama, .scene")) return;
 		img.classList.add("agrandir");
-		img.addEventListener("click", () => {
+		const ouvrir = () => {
 			const grande = loupe.firstChild;
 			grande.src = img.currentSrc || img.src;
 			grande.alt = img.alt;
 			loupe.showModal();
-		});
+		};
+		img.addEventListener("click", ouvrir);
+		// Au clavier aussi, sauf dans une carte : son image double le lien de la carte.
+		if (img.closest(".carte")) return;
+		img.tabIndex = 0;
+		img.setAttribute("role", "button");
+		img.setAttribute("aria-label", (fr ? "Agrandir : " : "Enlarge: ") + img.alt);
+		img.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ouvrir(); } });
 	});
 })();
 </script>

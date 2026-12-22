@@ -1,7 +1,7 @@
 # M5Stack Tab5 with ESPHome, without Home Assistant: display, touch, Wi-Fi and backlight, and
 # the screen reads a web API by itself to show the temperature and the weather warning of a
-# place (the /v1/point route of the public Vigie API). Pins and settings of the Vigie display
-# firmware, which runs on a Tab5 ST7121; this example itself is compiled with ESPHome 2026.9.1
+# place (the /v1/point route of the public Vigie API). Pins and settings taken from the Vigie
+# display firmware, since set aside; this example itself is compiled with ESPHome 2026.9.1
 # but not tried as is.
 substitutions:
   # The display chip is printed on the back of the Tab5, above the Espressif logo:

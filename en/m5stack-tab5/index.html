@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c1117">
 <link rel="icon" href="/assets/icone.svg?v=8d13847f41" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=91db89c211">
+<link rel="stylesheet" href="/assets/style.css?v=c35452d6be">
 <script type="application/ld+json">
 {
 	"@context": "https://schema.org",
@@ -62,7 +62,7 @@
 				"@id": "https://auxfilsdesidees.fr/#site"
 			},
 			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/tab5-photo-lumieres.webp",
-			"dateModified": "2026-12-10"
+			"dateModified": "2026-12-22"
 		},
 		{
 			"@type": "BreadcrumbList",
@@ -148,12 +148,12 @@
 		<div>
 			<h3 id="st7123">ST7123</h3>
 			<p>Made from 14 October 2025 to 28 April 2026. Display and touch in a single chip.</p>
-			<p><strong>Supported</strong>: the version the project was developed and checked on, until my tablet failed on 11 October 2026. It is the default; the 3.12.1 firmware has not run on a device yet.</p>
+			<p><strong>Supported</strong>: the version the project was developed and checked on, until my tablet failed on 11 October 2026. It is the default; I have no working ST7123 at the moment to try the recent versions.</p>
 		</div>
 		<div>
 			<h3 id="st7121">ST7121</h3>
 			<p>Made since 28 April 2026. Display and touch in a single chip.</p>
-			<p><strong>Runs for a user</strong> since October 2026 (display, touch and wake word); also installed on my second tablet on 21 October 2026.</p>
+			<p><strong>Runs for a user</strong> since October 2026 (display, touch and wake word); and on my second tablet since 21 October 2026.</p>
 		</div>
 		<div>
 			<h3 id="ili9881c">ILI9881C</h3>
@@ -169,7 +169,7 @@
 	<h2 id="configuration">The ESPHome configuration</h2>
 	<p>To start from scratch with ESPHome on the Tab5: a short, complete example that brings up the display, the touch, Wi-Fi and the backlight, shows a Home Assistant temperature and turns a light on. Pick your tablet's chip at the top of the file, then replace the two entities with your own.</p>
 	<div class="code"><div class="code-tete"><span>tab5-home-assistant.yaml</span><a href="https://github.com/Axellum/axellum.github.io/blob/main/exemples/en/tab5-home-assistant.yaml">GitHub</a></div>
-<pre><code><span class="c"># M5Stack Tab5 with ESPHome and Home Assistant: display, touch, Wi-Fi and backlight, a Home</span>
+<pre tabindex="0" role="region" aria-label="tab5-home-assistant.yaml"><code><span class="c"># M5Stack Tab5 with ESPHome and Home Assistant: display, touch, Wi-Fi and backlight, a Home</span>
 <span class="c"># Assistant temperature in the middle and a button that turns a light on. Pins and settings of</span>
 <span class="c"># the "Home Assistant display" firmware (3.9.0), which runs on the tablet; this example itself</span>
 <span class="c"># is compiled with ESPHome 2026.9.1 but not tried as is.</span>
@@ -507,12 +507,19 @@
 	d.querySelectorAll("main figure img").forEach(img => {
 		if (img.closest(".diaporama, .scene")) return;
 		img.classList.add("agrandir");
-		img.addEventListener("click", () => {
+		const ouvrir = () => {
 			const grande = loupe.firstChild;
 			grande.src = img.currentSrc || img.src;
 			grande.alt = img.alt;
 			loupe.showModal();
-		});
+		};
+		img.addEventListener("click", ouvrir);
+		// Au clavier aussi, sauf dans une carte : son image double le lien de la carte.
+		if (img.closest(".carte")) return;
+		img.tabIndex = 0;
+		img.setAttribute("role", "button");
+		img.setAttribute("aria-label", (fr ? "Agrandir : " : "Enlarge: ") + img.alt);
+		img.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ouvrir(); } });
 	});
 })();
 </script>

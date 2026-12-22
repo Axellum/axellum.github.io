@@ -1,7 +1,7 @@
 # M5Stack Tab5 avec ESPHome, sans Home Assistant : écran, tactile, Wi-Fi et rétroéclairage,
 # et l'écran lit lui-même une API web pour afficher la température et la vigilance météo
-# d'un lieu (route /v1/point de l'API publique de Vigie). Broches et réglages du micrologiciel
-# Vigie display, qui tourne sur un Tab5 ST7121 ; cet exemple, lui, est compilé avec
+# d'un lieu (route /v1/point de l'API publique de Vigie). Broches et réglages repris du
+# micrologiciel Vigie display, mis de côté depuis ; cet exemple, lui, est compilé avec
 # ESPHome 2026.9.1 mais pas essayé tel quel.
 substitutions:
   # La puce d'écran est écrite au dos du Tab5, au-dessus du logo Espressif :

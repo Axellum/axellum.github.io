@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c1117">
 <link rel="icon" href="/assets/icone.svg?v=8d13847f41" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=91db89c211">
+<link rel="stylesheet" href="/assets/style.css?v=c35452d6be">
 <script type="application/ld+json">
 {
 	"@context": "https://schema.org",
@@ -62,7 +62,7 @@
 				"@id": "https://auxfilsdesidees.fr/#site"
 			},
 			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/tab5-photo-lumieres.webp",
-			"dateModified": "2026-12-10"
+			"dateModified": "2026-12-22"
 		},
 		{
 			"@type": "BreadcrumbList",
@@ -148,12 +148,12 @@
 		<div>
 			<h3 id="st7123">ST7123</h3>
 			<p>Fabriquée du 14 octobre 2025 au 28 avril 2026. Écran et tactile dans une seule puce.</p>
-			<p><strong>Prise en charge</strong> : la version sur laquelle le projet a été développé et vérifié, jusqu'à la panne de ma tablette le 11 octobre 2026. C'est le choix par défaut ; le micrologiciel de la 3.12.1 n'a pas encore tourné sur un appareil.</p>
+			<p><strong>Prise en charge</strong> : la version sur laquelle le projet a été développé et vérifié, jusqu'à la panne de ma tablette le 11 octobre 2026. C'est le choix par défaut ; je n'ai pas de ST7123 en état de marche en ce moment pour essayer les versions récentes.</p>
 		</div>
 		<div>
 			<h3 id="st7121">ST7121</h3>
 			<p>Fabriquée depuis le 28 avril 2026. Écran et tactile dans une seule puce.</p>
-			<p><strong>Tourne chez un utilisateur</strong> depuis octobre 2026 (écran, tactile et mot d'éveil) ; installée aussi sur ma deuxième tablette le 21 octobre 2026.</p>
+			<p><strong>Tourne chez un utilisateur</strong> depuis octobre 2026 (écran, tactile et mot d'éveil) ; et sur ma deuxième tablette depuis le 21 octobre 2026.</p>
 		</div>
 		<div>
 			<h3 id="ili9881c">ILI9881C</h3>
@@ -169,7 +169,7 @@
 	<h2 id="configuration">La configuration ESPHome</h2>
 	<p>Pour partir de zéro avec ESPHome sur le Tab5 : un exemple complet et court, qui allume l'écran, le tactile, le Wi-Fi et le rétroéclairage, montre une température de Home Assistant et allume une lumière. Choisissez la puce de votre tablette en tête du fichier, puis remplacez les deux entités par les vôtres.</p>
 	<div class="code"><div class="code-tete"><span>tab5-home-assistant.yaml</span><a href="https://github.com/Axellum/axellum.github.io/blob/main/exemples/fr/tab5-home-assistant.yaml">GitHub</a></div>
-<pre><code><span class="c"># M5Stack Tab5 avec ESPHome et Home Assistant : écran, tactile, Wi-Fi et rétroéclairage,</span>
+<pre tabindex="0" role="region" aria-label="tab5-home-assistant.yaml"><code><span class="c"># M5Stack Tab5 avec ESPHome et Home Assistant : écran, tactile, Wi-Fi et rétroéclairage,</span>
 <span class="c"># une température de Home Assistant au centre et un bouton qui allume une lumière.</span>
 <span class="c"># Broches et réglages du micrologiciel « Écran Home Assistant » (3.9.0), qui tourne sur la</span>
 <span class="c"># tablette ; cet exemple, lui, est compilé avec ESPHome 2026.9.1 mais pas essayé tel quel.</span>
@@ -506,12 +506,19 @@
 	d.querySelectorAll("main figure img").forEach(img => {
 		if (img.closest(".diaporama, .scene")) return;
 		img.classList.add("agrandir");
-		img.addEventListener("click", () => {
+		const ouvrir = () => {
 			const grande = loupe.firstChild;
 			grande.src = img.currentSrc || img.src;
 			grande.alt = img.alt;
 			loupe.showModal();
-		});
+		};
+		img.addEventListener("click", ouvrir);
+		// Au clavier aussi, sauf dans une carte : son image double le lien de la carte.
+		if (img.closest(".carte")) return;
+		img.tabIndex = 0;
+		img.setAttribute("role", "button");
+		img.setAttribute("aria-label", (fr ? "Agrandir : " : "Enlarge: ") + img.alt);
+		img.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ouvrir(); } });
 	});
 })();
 </script>
