@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c1117">
 <link rel="icon" href="/assets/icone.svg?v=8d13847f41" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=91db89c211">
+<link rel="stylesheet" href="/assets/style.css?v=c0af75f7b9">
 <script type="application/ld+json">
 {
 	"@context": "https://schema.org",
@@ -105,6 +105,14 @@
 <section class="bloc journal" aria-labelledby="m-2026-12">
 	<h2 id="m-2026-12">Décembre 2026</h2>
 	<ul>
+		<li>
+			<time datetime="2026-12-22">22 déc. 2026</time>
+			<div>
+				<strong><a href="/vigie/">Vigie API</a> 1.7.0</strong>
+				<p>les pages Mer et Montagne de la carte Home Assistant en trois onglets, un ciel dessiné heure par heure, et les marées</p>
+				<a href="https://github.com/Axellum/vigie-api/releases/tag/v1.7.0">Notes de version</a>
+			</div>
+		</li>
 		<li>
 			<time datetime="2026-12-22">22 déc. 2026</time>
 			<div>
@@ -465,12 +473,19 @@
 	d.querySelectorAll("main figure img").forEach(img => {
 		if (img.closest(".diaporama, .scene")) return;
 		img.classList.add("agrandir");
-		img.addEventListener("click", () => {
+		const ouvrir = () => {
 			const grande = loupe.firstChild;
 			grande.src = img.currentSrc || img.src;
 			grande.alt = img.alt;
 			loupe.showModal();
-		});
+		};
+		img.addEventListener("click", ouvrir);
+		// Au clavier aussi, sauf dans une carte : son image double le lien de la carte.
+		if (img.closest(".carte")) return;
+		img.tabIndex = 0;
+		img.setAttribute("role", "button");
+		img.setAttribute("aria-label", (fr ? "Agrandir : " : "Enlarge: ") + img.alt);
+		img.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ouvrir(); } });
 	});
 })();
 </script>

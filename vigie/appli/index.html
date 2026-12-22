@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c1117">
 <link rel="icon" href="/assets/icone.svg?v=8d13847f41" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=91db89c211">
+<link rel="stylesheet" href="/assets/style.css?v=c0af75f7b9">
 <script type="application/ld+json">
 {
 	"@context": "https://schema.org",
@@ -62,7 +62,7 @@
 				"@id": "https://auxfilsdesidees.fr/#site"
 			},
 			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/vigie-appli-accueil.webp",
-			"dateModified": "2026-12-15"
+			"dateModified": "2026-12-22"
 		},
 		{
 			"@type": "BreadcrumbList",
@@ -133,7 +133,7 @@
 
 <section class="bloc" aria-labelledby="raisons">
 	<h2 id="raisons">Ce que vous y gagnez</h2>
-	<p>Six choses que l'appli fait, et qu'il est rare de trouver au même endroit. Les chiffres viennent de l'API de Vigie et de la documentation de ses sources, relus le 15 décembre 2026.</p>
+	<p>Six choses que l'appli fait, et qu'il est rare de trouver au même endroit. Les chiffres viennent de l'API de Vigie et de la documentation de ses sources, relus le 22 décembre 2026.</p>
 	<div class="grille">
 		<div>
 			<span class="etiquette">Votre point</span>
@@ -153,7 +153,7 @@
 		<div>
 			<span class="etiquette">La mer</span>
 			<h3>La mer, expliquée</h3>
-			<p>Marée, houle et période, vent mesuré par les stations, baïnes, qualité de l'eau de baignade : sur 171 spots de la côte française et environ 3 600 plages.</p>
+			<p>Marée, houle et période, vent mesuré par les stations, baïnes, qualité de l'eau de baignade : sur 171 spots de l'Atlantique et de la Manche et environ 3 600 plages de France.</p>
 		</div>
 		<div>
 			<span class="etiquette">Le bon créneau</span>
@@ -195,11 +195,12 @@
 		<div>
 			<p>L'écran Mer réunit ce qu'on cherche avant d'aller à l'eau, pour la plage que vous suivez, et le dit avec ses limites.</p>
 			<ul>
-				<li><strong>La marée</strong> est calculée par Vigie (modèle EOT20), sans appel à une source. Comparée aux marégraphes de 10 ports de France, elle tient le critère fixé d'avance dans 9 cas : pleines et basses mers à 3 à 18 minutes près. Le coefficient est « estimé » : le coefficient officiel est celui du SHOM.</li>
+				<li><strong>La marée</strong> est calculée par Vigie sans appel à une source : d'après les relevés du marégraphe du SHOM (REFMAR) quand il y en a un assez près, avec le modèle FES2022b ailleurs. Là où un marégraphe sert, sur 8 ports de France, les pleines et basses mers tombent en moyenne à 6 ou 7 minutes des relevés. Le coefficient est « estimé » : le coefficient officiel est celui du SHOM.</li>
 				<li><strong>La houle</strong> : hauteur, période et direction du modèle MFWAM de Météo-France. Comparé aux bouées de houle CANDHIS, il lit en moyenne environ 10 % trop bas, et l'appli ne le retouche pas.</li>
 				<li><strong>Le vent</strong> prévu, et le vent mesuré par les stations côtières de Météo-France toutes les 6 minutes, avec « de terre » ou « de mer » selon la direction de la plage.</li>
 				<li><strong>Les baïnes</strong>, de 3 heures avant à 3 heures après la basse mer, sur la côte de la Charente-Maritime au Pays basque.</li>
 				<li><strong>L'eau de baignade</strong> : la classe du site surveillé, et si la plage est surveillée (France métropolitaine).</li>
+				<li><strong>Le fond</strong> : une coupe du fond devant la plage, avec la marée de l'heure, pour 145 spots de Nouvelle-Aquitaine (relevés de l'IGN et du SHOM de 2020 à 2022 : les bancs de sable ont pu bouger depuis).</li>
 			</ul>
 			<h3>Le bon créneau, expliqué</h3>
 			<p>Pour chaque spot, quatre activités reçoivent un verdict heure par heure : <strong>surf</strong>, <strong>kite et wing</strong>, <strong>bateau</strong> et <strong>pêche à pied</strong>. Le verdict est bon, possible ou déconseillé, avec le critère qui le fonde (« Vent : trop faible », « Coefficient : moyen ») et le meilleur créneau de la journée. Les règles sont à nous, écrites avec leurs seuils, et une vigilance côtière officielle les plafonne : en rouge, tout devient déconseillé.</p>
@@ -248,10 +249,10 @@
 <section class="bloc" aria-labelledby="montagne">
 	<h2 id="montagne">La montagne, le ciel et le reste</h2>
 	<ul>
-		<li><strong>La neige</strong> : pour environ 250 domaines skiables, le haut et le bas, l'isotherme 0 °C, la neige fraîche et le bulletin d'avalanche, avec le niveau à chaque altitude.</li>
+		<li><strong>La neige</strong> : pour environ 250 domaines skiables de France, le haut et le bas, l'isotherme 0 °C, la neige fraîche et le bulletin d'avalanche, avec le niveau à chaque altitude.</li>
 		<li><strong>Le ciel</strong> : le lever et le coucher du soleil, la lune, l'indice UV et, la nuit, la chance de voir des aurores.</li>
 		<li><strong>L'air et la saison</strong> : qualité de l'air, pollens, et la ligne la plus forte du moment (avalanche, sécheresse, pollen).</li>
-		<li><strong>Les widgets</strong> : deux, pour l'écran d'accueil, qui relisent la dernière lecture gardée sur le téléphone toutes les demi-heures.</li>
+		<li><strong>Les widgets</strong> : quatre, pour l'écran d'accueil (mon lieu, la frise, l'horloge, une ligne), qui relisent la météo de leur lieu toutes les demi-heures et, sans réseau, montrent la dernière lecture avec son âge.</li>
 	</ul>
 </section>
 
@@ -279,8 +280,8 @@
 		<div>
 			<ul>
 				<li>La pluie à 5 minutes n'existe qu'en France métropolitaine et en Corse ; les Antilles ont la demi-heure.</li>
-				<li>Les spots et leurs verdicts couvrent les côtes françaises ; hors de France la météo vient d'Open-Meteo.</li>
-				<li>L'appli est en français seulement, avec quelques mots d'anglais.</li>
+				<li>Les spots et leurs verdicts couvrent l'Atlantique et la Manche, pas la Méditerranée ; hors de France la météo vient d'Open-Meteo.</li>
+				<li>L'appli existe en français et en anglais ; un texte officiel reste dans la langue de son émetteur.</li>
 				<li>Le coefficient de marée est estimé, pas celui du SHOM.</li>
 			</ul>
 		</div>
@@ -296,7 +297,7 @@
 		</div>
 		<div>
 			<h3>Sans publicité, sans compte</h3>
-			<p>Pas de publicité, pas de pistage. Seuls partent la recherche que vous tapez et les coordonnées des lieux ; une cloche envoie en plus le nom et le point de son lieu, et le fond de carte demande ses tuiles à OpenFreeMap, qui voit la zone affichée. Un rapport de plantage anonyme (modèle du téléphone, version d'Android) peut être envoyé.</p>
+			<p>Pas de publicité, pas de pistage. Partent du téléphone : la recherche que vous tapez, les coordonnées des lieux (les widgets les relisent aussi, appli fermée) et, une ou deux fois par jour, un bonjour sans identifiant (la version de l'appli). Une cloche ou une alerte envoie en plus le nom et le point de son lieu (à 1 km près), son réglage, la langue, le fuseau horaire et l'adresse de notification du téléphone. Le compte est facultatif : il se relie avec Google, une clé d'accès ou une adresse e-mail, et peut garder vos lieux. Le fond de carte (OpenFreeMap, ou l'IGN si vous le choisissez) voit la zone affichée. Un rapport de plantage sans nom ni lieu (modèle du téléphone, version d'Android, identifiant tiré à l'installation) peut être envoyé.</p>
 		</div>
 		<div>
 			<h3>Ouvert</h3>
@@ -314,7 +315,6 @@
 	<p>Ce qui est en cours ou à l'étude, dans l'ordre où nous y pensons. Rien ici n'est une promesse de date.</p>
 	<ul>
 		<li><strong>La sortie sur Google Play.</strong> Google demande 12 testeurs pendant 14 jours avant de publier l'appli. Elle est en test fermé en France (outre-mer compris), en Belgique, en Suisse, au Luxembourg, à Monaco et en Turquie.</li>
-		<li><strong>Le fond des plages.</strong> Les profils du fond lus dans les données Litto3D de l'IGN sont construits pour 145 spots de Nouvelle-Aquitaine. Les données sont prêtes ; comment les montrer reste à décider.</li>
 		<li><strong>La houle corrigée.</strong> Une correction par les bouées existe pour huit spots, mesurée mais laissée de côté ; à décider si les verdicts doivent s'en servir.</li>
 		<li><strong>Des alertes mieux réglées</strong> : les seuils par défaut après une mesure de deux à trois semaines, puis d'autres critères.</li>
 		<li><strong>La pluie plus fine aux Antilles</strong> : un banc de mesure du radar est en cours.</li>
@@ -402,12 +402,19 @@
 	d.querySelectorAll("main figure img").forEach(img => {
 		if (img.closest(".diaporama, .scene")) return;
 		img.classList.add("agrandir");
-		img.addEventListener("click", () => {
+		const ouvrir = () => {
 			const grande = loupe.firstChild;
 			grande.src = img.currentSrc || img.src;
 			grande.alt = img.alt;
 			loupe.showModal();
-		});
+		};
+		img.addEventListener("click", ouvrir);
+		// Au clavier aussi, sauf dans une carte : son image double le lien de la carte.
+		if (img.closest(".carte")) return;
+		img.tabIndex = 0;
+		img.setAttribute("role", "button");
+		img.setAttribute("aria-label", (fr ? "Agrandir : " : "Enlarge: ") + img.alt);
+		img.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ouvrir(); } });
 	});
 })();
 </script>

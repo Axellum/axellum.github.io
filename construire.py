@@ -340,7 +340,7 @@ def deplier_exemples(corps: str, langue: str) -> str:
 		return (
 			f'<div class="code"><div class="code-tete"><span>{nom}</span>'
 			f'<a href="{DEPOT}/exemples/{langue}/{nom}">GitHub</a></div>\n'
-			f'<pre><code>{colorer_yaml(texte)}</code></pre></div>'
+			f'<pre tabindex="0" role="region" aria-label="{nom}"><code>{colorer_yaml(texte)}</code></pre></div>'
 		)
 
 	return re.sub(r"<!--exemple ([a-z0-9-]+)-->", bloc, corps)

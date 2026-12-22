@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c1117">
 <link rel="icon" href="/assets/icone.svg?v=8d13847f41" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=91db89c211">
+<link rel="stylesheet" href="/assets/style.css?v=c0af75f7b9">
 <script type="application/ld+json">
 {
 	"@context": "https://schema.org",
@@ -62,7 +62,7 @@
 				"@id": "https://auxfilsdesidees.fr/#site"
 			},
 			"primaryImageOfPage": "https://auxfilsdesidees.fr/assets/tab5-themes-en.webp",
-			"dateModified": "2026-12-10"
+			"dateModified": "2026-12-22"
 		},
 		{
 			"@type": "BreadcrumbList",
@@ -137,7 +137,7 @@
 <dl class="faits">
 	<div><dt>Version</dt><dd>3.12.1 (22 Dec 2026)</dd></div>
 	<div><dt>Screens</dt><dd>Tab5 · Waveshare 7B</dd></div>
-	<div><dt>Themes</dt><dd>21, light or dark</dd></div>
+	<div><dt>Themes</dt><dd>32, light or dark</dd></div>
 	<div><dt>Languages</dt><dd>7</dd></div>
 	<div><dt>License</dt><dd>MIT</dd></div>
 	<div><dt>Requires</dt><dd>Home Assistant 2026.8+</dd></div>
@@ -221,7 +221,7 @@
 		</div>
 		<div>
 			<h3>And more</h3>
-			<p>Plants (Bluetooth sensors), Samsung TV remote, still camera images, fridges and freezers, sensor tracking, a diagnostics console, and 8 small offline games (experimental).</p>
+			<p>Plants (Bluetooth sensors), Samsung TV remote, cameras (still images, optional video), fridges and freezers, sensor tracking, a diagnostics console, and 8 small offline games (experimental).</p>
 		</div>
 	</div>
 </section>
@@ -250,7 +250,7 @@
 			<div>
 				<span class="etiquette">5 inches · 1280 × 720</span>
 				<h3><a href="/en/m5stack-tab5/">M5Stack Tab5</a></h3>
-				<p>Three display chips exist: ST7123 (the development one), ST7121 (runs for a user, tried at home), ILI9881C (builds, untested).</p>
+				<p>Three display chips exist: ST7123 (the development one), ST7121 (runs on my current tablet and for a user), ILI9881C (builds, untested).</p>
 				<span class="suite">The Tab5 and its three versions</span>
 			</div>
 		</article>
@@ -259,7 +259,7 @@
 			<div>
 				<span class="etiquette">7 inches · 1024 × 600</span>
 				<h3><a href="/en/waveshare-esp32-p4-7b/">Waveshare ESP32-P4 7B</a></h3>
-				<p>No longer experimental since 3.9.0: it was the screen of my house with this firmware from 14 October to 7 November 2026 (it runs Meridien since). No motion sensor (so no games by default), clock chip or battery.</p>
+				<p>No longer experimental since 3.9.0: it was the screen of my house with this firmware from 14 October to 7 November 2026 (it runs Meridien since). No motion sensor (so no games by default), clock chip or battery gauge.</p>
 				<span class="suite">The Waveshare 7B in detail</span>
 			</div>
 		</article>
@@ -390,12 +390,19 @@
 	d.querySelectorAll("main figure img").forEach(img => {
 		if (img.closest(".diaporama, .scene")) return;
 		img.classList.add("agrandir");
-		img.addEventListener("click", () => {
+		const ouvrir = () => {
 			const grande = loupe.firstChild;
 			grande.src = img.currentSrc || img.src;
 			grande.alt = img.alt;
 			loupe.showModal();
-		});
+		};
+		img.addEventListener("click", ouvrir);
+		// Au clavier aussi, sauf dans une carte : son image double le lien de la carte.
+		if (img.closest(".carte")) return;
+		img.tabIndex = 0;
+		img.setAttribute("role", "button");
+		img.setAttribute("aria-label", (fr ? "Agrandir : " : "Enlarge: ") + img.alt);
+		img.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ouvrir(); } });
 	});
 })();
 </script>

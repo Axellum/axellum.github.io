@@ -1,8 +1,8 @@
 # Waveshare ESP32-P4-WIFI6-Touch-LCD-7B avec ESPHome et Home Assistant : écran, tactile,
 # Wi-Fi et rétroéclairage, une température de Home Assistant au centre et un bouton qui
 # allume une lumière. Broches et réglages du micrologiciel « Écran Home Assistant » (3.9.0),
-# qui tourne sur la carte ; cet exemple, lui, est compilé avec ESPHome 2026.9.1 mais pas
-# essayé tel quel.
+# qui a tourné sur la carte de l'auteur jusqu'au 07/11/2026 ; cet exemple, lui, est compilé
+# avec ESPHome 2026.9.1 mais pas essayé tel quel.
 esphome:
   name: waveshare-7b
   friendly_name: Waveshare 7B

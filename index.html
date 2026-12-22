@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c1117">
 <link rel="icon" href="/assets/icone.svg?v=8d13847f41" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=91db89c211">
+<link rel="stylesheet" href="/assets/style.css?v=c0af75f7b9">
 <script type="application/ld+json">
 {
 	"@context": "https://schema.org",
@@ -92,7 +92,7 @@
 		</ul>
 		<dl class="chiffres">
 			<div><dt>48</dt><dd>pays et 10 territoires<br>en vigilance officielle</dd></div>
-			<div><dt>90</dt><dd>sources<br>publiques</dd></div>
+			<div><dt>92</dt><dd>sources<br>publiques</dd></div>
 			<div><dt>MIT</dt><dd>code ouvert,<br>sans pub ni pistage</dd></div>
 		</dl>
 	</div>
@@ -120,7 +120,7 @@
 			<figure class="tel"><img src="/assets/vigie-appli-android.webp" width="480" height="1040" loading="lazy" alt="L'appli Vigie sur Android : la carte des spots"></figure>
 			<div>
 				<span class="etat test">En test</span>
-				<h3><a href="/vigie/#android">L'appli Android</a></h3>
+				<h3><a href="/vigie/appli/">L'appli Android</a></h3>
 				<p>La météo de vos lieux, la mer et la carte des spots (surf, kite, bateau, pêche à pied), des widgets et les alertes en notification. En test fermé sur Google Play : testeurs bienvenus.</p>
 				<span class="suite">L'appli en détail</span>
 			</div>
@@ -135,7 +135,7 @@
 			</div>
 		</article>
 		<article class="carte">
-			<figure class="ecran"><img src="/assets/meridien-pluie-proche.webp" width="1280" height="720" loading="lazy" alt="Rendu sur ordinateur de l'écran Meridien : l'heure, 11 degrés, « Pluie dans 15 min », la courbe des heures et cinq jours"></figure>
+			<figure class="ecran"><img src="/assets/meridien-pluie-proche.webp" width="1280" height="720" loading="lazy" alt="Rendu sur ordinateur de l'écran Meridien, en novembre 2026 : l'heure, 11 degrés, « Pluie dans 15 min », la courbe des heures et cinq jours"></figure>
 			<div>
 				<span class="etat prochain">Prochain chantier</span>
 				<h3><a href="/meridien/">Meridien, l'écran</a></h3>
@@ -225,6 +225,14 @@
 		<li>
 			<time datetime="2026-12-22">22 déc. 2026</time>
 			<div>
+				<strong><a href="/vigie/">Vigie API</a> 1.7.0</strong>
+				<p>les pages Mer et Montagne de la carte Home Assistant en trois onglets, un ciel dessiné heure par heure, et les marées</p>
+				<a href="https://github.com/Axellum/vigie-api/releases/tag/v1.7.0">Notes de version</a>
+			</div>
+		</li>
+		<li>
+			<time datetime="2026-12-22">22 déc. 2026</time>
+			<div>
 				<strong><a href="/ecran-home-assistant/">Écran Home Assistant</a> 3.12.1</strong>
 				<p>vigilances Météo-France avec Home Assistant 2026.12</p>
 				<a href="https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.12.1">Notes de version</a>
@@ -236,14 +244,6 @@
 				<strong><a href="/ecran-home-assistant/">Écran Home Assistant</a> 3.12.0</strong>
 				<p>Joyeuses fêtes : 11 thèmes festifs animés, boule à neige interactive et feux d&#x27;artifice</p>
 				<a href="https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.12.0">Notes de version</a>
-			</div>
-		</li>
-		<li>
-			<time datetime="2026-12-09">9 déc. 2026</time>
-			<div>
-				<strong><a href="/ecran-home-assistant/">Écran Home Assistant</a> 3.11.0</strong>
-				<p>tout le curseur de luminosité sur le ST7121, une page « Normale » dans la fenêtre Météo</p>
-				<a href="https://github.com/Axellum/M5-Tab5-ESPHome-LVGL/releases/tag/v3.11.0">Notes de version</a>
 			</div>
 		</li>
 	</ul>
@@ -330,12 +330,19 @@
 	d.querySelectorAll("main figure img").forEach(img => {
 		if (img.closest(".diaporama, .scene")) return;
 		img.classList.add("agrandir");
-		img.addEventListener("click", () => {
+		const ouvrir = () => {
 			const grande = loupe.firstChild;
 			grande.src = img.currentSrc || img.src;
 			grande.alt = img.alt;
 			loupe.showModal();
-		});
+		};
+		img.addEventListener("click", ouvrir);
+		// Au clavier aussi, sauf dans une carte : son image double le lien de la carte.
+		if (img.closest(".carte")) return;
+		img.tabIndex = 0;
+		img.setAttribute("role", "button");
+		img.setAttribute("aria-label", (fr ? "Agrandir : " : "Enlarge: ") + img.alt);
+		img.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ouvrir(); } });
 	});
 })();
 </script>
