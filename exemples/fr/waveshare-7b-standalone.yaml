@@ -2,8 +2,8 @@
 # Wi-Fi et rétroéclairage, et l'écran lit lui-même une API web pour afficher la température
 # et les aléas proches d'un lieu (route /v1/point de l'API publique de Vigie ; les vigilances
 # officielles n'y sont pas). Broches et
-# réglages repris du micrologiciel Vigie display, mis de côté depuis ; cet exemple, lui, est
-# compilé avec ESPHome 2026.9.1 mais pas essayé tel quel.
+# réglages repris du micrologiciel Vigie display, mis de côté depuis ; cet exemple, lui, a sa
+# configuration validée avec ESPHome 2026.12.2, mais n'est pas essayé tel quel.
 substitutions:
   # Le lieu affiché (ici Paris).
   latitude: "48.86"
@@ -150,8 +150,9 @@ interval:
                           // Alerte la plus forte parmi les aléas proches : GREEN, YELLOW, ORANGE ou RED.
                           // Ce ne sont pas les vigilances officielles : elles sont dans /v1/vigilances?lat=…&lon=…
                           std::string niveau = racine["local_alert_level"] | "";
-                          const char *texte = "Pas d'aléa proche";
-                          uint32_t couleur = 0x3FA34D;
+                          const char *texte = "Aléas : inconnu";
+                          uint32_t couleur = 0x8B98A8;
+                          if (niveau == "GREEN") { texte = "Pas d'aléa proche"; couleur = 0x3FA34D; }
                           if (niveau == "YELLOW") { texte = "Aléa proche : jaune"; couleur = 0xF2C230; }
                           if (niveau == "ORANGE") { texte = "Aléa proche : orange"; couleur = 0xF08A24; }
                           if (niveau == "RED") { texte = "Aléa proche : rouge"; couleur = 0xE5484D; }

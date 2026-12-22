@@ -1,8 +1,8 @@
 # M5Stack Tab5 with ESPHome, without Home Assistant: display, touch, Wi-Fi and backlight, and
 # the screen reads a web API by itself to show the temperature and the hazards near a
 # place (the /v1/point route of the public Vigie API; official warnings are not in it). Pins and settings taken from the Vigie
-# display firmware, since set aside; this example itself is compiled with ESPHome 2026.9.1
-# but not tried as is.
+# display firmware, since set aside; this example's configuration is validated with ESPHome
+# 2026.12.2, but it is not tried as is.
 substitutions:
   # The display chip is printed on the back of the Tab5, above the Espressif logo:
   #   ST7123   : M5STACK-TAB5-ST7123, touch st7123, 100ms
@@ -197,8 +197,9 @@ interval:
                           // Highest level among the nearby hazards: GREEN, YELLOW, ORANGE or RED.
                           // These are not the official warnings: those are in /v1/vigilances?lat=…&lon=…
                           std::string level = root["local_alert_level"] | "";
-                          const char *text = "No hazard nearby";
-                          uint32_t colour = 0x3FA34D;
+                          const char *text = "Hazards: unknown";
+                          uint32_t colour = 0x8B98A8;
+                          if (level == "GREEN") { text = "No hazard nearby"; colour = 0x3FA34D; }
                           if (level == "YELLOW") { text = "Hazard nearby: yellow"; colour = 0xF2C230; }
                           if (level == "ORANGE") { text = "Hazard nearby: orange"; colour = 0xF08A24; }
                           if (level == "RED") { text = "Hazard nearby: red"; colour = 0xE5484D; }
