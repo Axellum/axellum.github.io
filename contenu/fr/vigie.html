@@ -2,7 +2,7 @@ chemin: /vigie/
 paire: vigie
 titre: Vigie : météo, pluie, mer et vigilances officielles par lieu
 description: La météo et les alertes par lieu, d'abord en France : pluie de l'heure, mer, montagne, vigilances de 48 pays. Site, Home Assistant, appli, API ouverte.
-maj: 2026-12-22
+maj: 2026-12-26
 image: vigie-site-fr.webp
 fil: Vigie
 menu: Vigie
@@ -26,7 +26,7 @@ logo: logo-vigie.svg
 	"codeRepository": "https://github.com/Axellum/vigie-api",
 	"programmingLanguage": "Python",
 	"license": "https://opensource.org/licenses/MIT",
-	"softwareVersion": "1.7.0"
+	"softwareVersion": "1.8.0"
 } ld-->
 <!--ld {
 	"@type": "SoftwareSourceCode",
@@ -51,10 +51,10 @@ logo: logo-vigie.svg
 
 <dl class="faits">
 	<div><dt>Vigilances officielles</dt><dd>48 pays et 10 territoires</dd></div>
-	<div><dt>Sources</dt><dd>92</dd></div>
+	<div><dt>Sources</dt><dd>93</dd></div>
 	<div><dt>Aléas suivis</dt><dd>9 types</dd></div>
 	<div><dt>Langues</dt><dd>Français, anglais</dd></div>
-	<div><dt>API</dt><dd>v1.7.0, ouverte</dd></div>
+	<div><dt>API</dt><dd>v1.8.0, ouverte</dd></div>
 	<div><dt>Licence du code</dt><dd>MIT</dd></div>
 </dl>
 
@@ -85,7 +85,7 @@ logo: logo-vigie.svg
 		<div>
 			<span class="etat prochain">Début de projet</span>
 			<h3>L'écran : Meridien</h3>
-			<p>Un écran tactile ESP32-P4 qui tourne seul, sans Home Assistant. Il prend la suite de l'écran Vigie.</p>
+			<p>Un écran tactile ESP32-P4 qui tourne seul, sans Home Assistant : chez moi depuis novembre 2026, sans version publiée. Il prend la suite de l'écran Vigie.</p>
 			<a href="#ecran">L'écran</a>
 		</div>
 	</div>
@@ -96,7 +96,7 @@ logo: logo-vigie.svg
 	<div class="grille">
 		<div>
 			<h3>La météo du lieu</h3>
-			<p>En France, la pluie observée au radar puis prévue par pas de 5 minutes, puis par quart d'heure et heure par heure par les modèles de Météo-France ; le vent, la mer et les plages, la montagne, le ciel. Ailleurs, la météo d'Open-Meteo.</p>
+			<p>En France, la pluie observée au radar puis prévue par pas de 5 minutes, puis par quart d'heure et heure par heure par les modèles de Météo-France ; de demain au cinquième jour, plusieurs modèles disent ensemble s'il pleut. Le vent, la mer et les plages, la montagne, le ciel. Ailleurs, la météo d'Open-Meteo.</p>
 		</div>
 		<div>
 			<h3>La carte du monde</h3>
@@ -131,7 +131,7 @@ logo: logo-vigie.svg
 <section class="bloc" aria-labelledby="home-assistant">
 	<h2 id="home-assistant">Dans Home Assistant</h2>
 	<p>Une intégration, par le Marketplace de Home Assistant ou HACS : les vigilances du lieu (niveau maximal, vigilance active, événements de début, de hausse et de fin), les séismes proches, la météo du lieu et une carte de tableau de bord. Sans clé ni compte.</p>
-	<p>La carte vient avec l'intégration. Ses pages se choisissent : Accueil, Détails, Lieu (les alertes, les risques et le climat), Mer, Carte et Montagne. Une <a href="https://axellum.github.io/vigie-api/">démo en ligne</a> la fait tourner sans Home Assistant, sur des réponses de l'API enregistrées.</p>
+	<p>La carte vient avec l'intégration. Ses pages se choisissent : Accueil, Journée (un jour heure par heure), Lieu (les alertes, les risques et le climat), Mer, Carte et Montagne. Une <a href="https://axellum.github.io/vigie-api/">démo en ligne</a> la fait tourner sans Home Assistant, sur des réponses de l'API enregistrées.</p>
 	<ul class="liens">
 		<li><a href="https://github.com/Axellum/vigie-api/blob/main/docs/install-home-assistant.fr.md">L'installer en cinq étapes</a></li>
 		<li><a href="https://axellum.github.io/vigie-api/">Essayer la carte</a></li>
@@ -147,7 +147,7 @@ logo: logo-vigie.svg
 
 <section class="bloc" aria-labelledby="ecran">
 	<h2 id="ecran">L'écran : Meridien</h2>
-	<p>L'écran de Vigie, c'est désormais <a href="/meridien/">Meridien</a> : un écran tactile ESP32-P4 qui tourne seul, sans Home Assistant ni ESPHome, et lit l'API Vigie pour sa météo, ses alertes, sa page mer et ses normales. Le projet en est à ses débuts.</p>
+	<p>L'écran de Vigie, c'est désormais <a href="/meridien/">Meridien</a> : un écran tactile ESP32-P4 qui tourne seul, sans Home Assistant ni ESPHome, et lit l'API Vigie pour sa météo, ses alertes, sa page mer et ses normales. Il tourne tous les jours chez moi, sur une Waveshare 7B, depuis le 7 novembre 2026. Le projet en est encore à ses débuts : aucune version n'est publiée.</p>
 	<p>Le premier écran d'alerte, <a href="https://github.com/Axellum/vigie-display">vigie-display</a> (ESPHome et LVGL, pour le M5Stack Tab5 et la Waveshare 7B), est mis de côté depuis novembre 2026 : son code reste sur GitHub, il n'est plus développé.</p>
 	<ul class="liens"><li><a href="/meridien/">Meridien en détail</a></li></ul>
 </section>

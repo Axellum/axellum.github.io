@@ -2,7 +2,7 @@ chemin: /en/vigie/
 paire: vigie
 titre: Vigie: weather, rain, sea and official warnings by place
 description: Weather and warnings by place, France first: rain within the hour, sea, mountains, warnings for 48 countries. Website, Home Assistant, app, open API.
-maj: 2026-12-22
+maj: 2026-12-26
 image: vigie-site-en.webp
 fil: Vigie
 menu: Vigie
@@ -26,7 +26,7 @@ logo: logo-vigie.svg
 	"codeRepository": "https://github.com/Axellum/vigie-api",
 	"programmingLanguage": "Python",
 	"license": "https://opensource.org/licenses/MIT",
-	"softwareVersion": "1.7.0"
+	"softwareVersion": "1.8.0"
 } ld-->
 <!--ld {
 	"@type": "SoftwareSourceCode",
@@ -51,10 +51,10 @@ logo: logo-vigie.svg
 
 <dl class="faits">
 	<div><dt>Official warnings</dt><dd>48 countries, 10 territories</dd></div>
-	<div><dt>Sources</dt><dd>92</dd></div>
+	<div><dt>Sources</dt><dd>93</dd></div>
 	<div><dt>Hazards</dt><dd>9 types</dd></div>
 	<div><dt>Languages</dt><dd>English, French</dd></div>
-	<div><dt>API</dt><dd>v1.7.0, open</dd></div>
+	<div><dt>API</dt><dd>v1.8.0, open</dd></div>
 	<div><dt>Code license</dt><dd>MIT</dd></div>
 </dl>
 
@@ -85,7 +85,7 @@ logo: logo-vigie.svg
 		<div>
 			<span class="etat prochain">Early days</span>
 			<h3>The screen: Meridien</h3>
-			<p>An ESP32-P4 touch screen that runs on its own, without Home Assistant. It takes over from the Vigie display.</p>
+			<p>An ESP32-P4 touch screen that runs on its own, without Home Assistant: in my home since November 2026, with no published version. It takes over from the Vigie display.</p>
 			<a href="#display">The screen</a>
 		</div>
 	</div>
@@ -96,7 +96,7 @@ logo: logo-vigie.svg
 	<div class="grille">
 		<div>
 			<h3>The weather of a place</h3>
-			<p>In France, the rain seen by radar then forecast in 5-minute steps, then by the quarter hour and hour by hour by Météo-France's models; the wind, the sea and beaches, the mountains, the sky. Elsewhere, the weather from Open-Meteo.</p>
+			<p>In France, the rain seen by radar then forecast in 5-minute steps, then by the quarter hour and hour by hour by Météo-France's models; from tomorrow to the fifth day, several models together say whether it rains. The wind, the sea and beaches, the mountains, the sky. Elsewhere, the weather from Open-Meteo.</p>
 		</div>
 		<div>
 			<h3>The world map</h3>
@@ -131,7 +131,7 @@ logo: logo-vigie.svg
 <section class="bloc" aria-labelledby="home-assistant">
 	<h2 id="home-assistant">In Home Assistant</h2>
 	<p>An integration, through Home Assistant's Marketplace or HACS: the warnings of the place (highest level, active warning, start, upgrade and end events), the earthquakes nearby, the weather of the place and a dashboard card. No key, no account.</p>
-	<p>The card comes with the integration. Its pages can be chosen: Home, Details, Place (warnings, risks and climate), Sea, Map and Mountain. An <a href="https://axellum.github.io/vigie-api/">online demo</a> runs it without Home Assistant, on recorded API answers.</p>
+	<p>The card comes with the integration. Its pages can be chosen: Home, Day (one day hour by hour), Place (warnings, risks and climate), Sea, Map and Mountain. An <a href="https://axellum.github.io/vigie-api/">online demo</a> runs it without Home Assistant, on recorded API answers.</p>
 	<ul class="liens">
 		<li><a href="https://github.com/Axellum/vigie-api/blob/main/docs/install-home-assistant.md">Install it in five steps</a></li>
 		<li><a href="https://axellum.github.io/vigie-api/">Try the card</a></li>
@@ -147,7 +147,7 @@ logo: logo-vigie.svg
 
 <section class="bloc" aria-labelledby="display">
 	<h2 id="display">The screen: Meridien</h2>
-	<p>Vigie's screen is now <a href="/en/meridien/">Meridien</a>: an ESP32-P4 touch screen that runs on its own, without Home Assistant or ESPHome, and reads the Vigie API for its weather, its warnings, its sea page and its climate normals. The project is in its early days.</p>
+	<p>Vigie's screen is now <a href="/en/meridien/">Meridien</a>: an ESP32-P4 touch screen that runs on its own, without Home Assistant or ESPHome, and reads the Vigie API for its weather, its warnings, its sea page and its climate normals. It has been running every day in my home, on a Waveshare 7B, since 7 November 2026. The project is still in its early days: no version is published.</p>
 	<p>The first alert display, <a href="https://github.com/Axellum/vigie-display">vigie-display</a> (ESPHome and LVGL, for the M5Stack Tab5 and the Waveshare 7B), has been set aside since November 2026: its code stays on GitHub, it is no longer developed.</p>
 	<ul class="liens"><li><a href="/en/meridien/">Meridien in detail</a></li></ul>
 </section>
