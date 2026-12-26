@@ -2,7 +2,7 @@ chemin: /vigie/appli/
 paire: vigie-appli
 titre: Vigie, l'appli : pluie à 5 min, mer, surf, alertes
 description: Vigie sur Android : la pluie de l'heure toutes les 5 minutes à 1 km de vous, puis par quart d'heure, la mer, le surf, les intempéries et vos alertes.
-maj: 2026-12-22
+maj: 2026-12-26
 image: vigie-appli-accueil.webp
 fil: L'appli Android
 menu: L'appli Android
@@ -36,7 +36,7 @@ parent: vigie
 
 <section class="bloc" aria-labelledby="raisons">
 	<h2 id="raisons">Ce que vous y gagnez</h2>
-	<p>Six choses que l'appli fait, et qu'il est rare de trouver au même endroit. Les chiffres viennent de l'API de Vigie et de la documentation de ses sources, relus le 22 décembre 2026.</p>
+	<p>Six choses que l'appli fait, et qu'il est rare de trouver au même endroit. Les chiffres viennent de l'API de Vigie et de la documentation de ses sources, relus le 26 décembre 2026.</p>
 	<div class="grille">
 		<div>
 			<span class="etiquette">Votre point</span>
@@ -137,7 +137,7 @@ parent: vigie
 	<h3>Des alertes à votre mesure</h3>
 	<p>Une cloche par lieu pour les vigilances (dès le jaune, dès l'orange, ou rouge seulement), puis des alertes sur critères, sans compte. Vous en créez autant que vous voulez et vous voyez ce que chacune a dit.</p>
 	<ul>
-		<li><strong>Pluie</strong> : prévenu de 5 à 30 minutes avant l'averse, une fois par averse.</li>
+		<li><strong>Pluie</strong> : prévenu de 5 à 30 minutes avant une averse de 2 mm/h ou plus (pas pour quelques gouttes), une fois par averse.</li>
 		<li><strong>Bon créneau</strong> : surf, kite, bateau ou pêche à pied, la veille à 19 h et le matin à 7 h, quand un verdict « bon » dure au moins 2 heures de jour.</li>
 		<li><strong>Rafales et grêle</strong> : un seuil de rafale de 60 à 100 km/h, ou de la grêle, dans les 6 prochaines heures.</li>
 		<li><strong>Neige fraîche</strong> : 10, 15, 20 ou 30 cm en 48 heures au sommet d'un domaine skiable.</li>
@@ -152,7 +152,7 @@ parent: vigie
 <section class="bloc" aria-labelledby="montagne">
 	<h2 id="montagne">La montagne, le ciel et le reste</h2>
 	<ul>
-		<li><strong>La neige</strong> : pour environ 250 domaines skiables de France, le haut et le bas, l'isotherme 0 °C, la neige fraîche et le bulletin d'avalanche, avec le niveau à chaque altitude.</li>
+		<li><strong>La neige</strong> : pour environ 260 domaines skiables de France, le haut et le bas, l'isotherme 0 °C, la neige fraîche et, dans les massifs suivis, le bulletin d'avalanche, avec le niveau à chaque altitude.</li>
 		<li><strong>Le ciel</strong> : le lever et le coucher du soleil, la lune, l'indice UV et, la nuit, la chance de voir des aurores.</li>
 		<li><strong>L'air et la saison</strong> : qualité de l'air, pollens, et la ligne la plus forte du moment (avalanche, sécheresse, pollen).</li>
 		<li><strong>Les widgets</strong> : quatre, pour l'écran d'accueil (mon lieu, la frise, l'horloge, une ligne), qui relisent la météo de leur lieu toutes les demi-heures et, sans réseau, montrent la dernière lecture avec son âge.</li>
@@ -200,7 +200,7 @@ parent: vigie
 		</div>
 		<div>
 			<h3>Sans publicité, sans compte</h3>
-			<p>Pas de publicité, pas de pistage. Partent du téléphone : la recherche que vous tapez, les coordonnées des lieux (les widgets les relisent aussi, appli fermée) et, une ou deux fois par jour, un bonjour sans identifiant (la version de l'appli). Une cloche ou une alerte envoie en plus le nom et le point de son lieu (à 1 km près), son réglage, la langue, le fuseau horaire et l'adresse de notification du téléphone. Le compte est facultatif : il se relie avec Google, une clé d'accès ou une adresse e-mail, et peut garder vos lieux. Le fond de carte (OpenFreeMap, ou l'IGN si vous le choisissez) voit la zone affichée. Un rapport de plantage sans nom ni lieu (modèle du téléphone, version d'Android, identifiant tiré à l'installation) peut être envoyé.</p>
+			<p>Pas de publicité, pas de pistage. Partent du téléphone : la recherche que vous tapez, les coordonnées des lieux (les widgets les relisent aussi, appli fermée) et, une ou deux fois par jour, un bonjour sans identifiant (la version de l'appli). Un trajet envoie l'adresse cherchée et ses étapes au site. En France, l'IGN trouve l'adresse et calcule la route en voiture ou à pied ; à vélo, c'est BRouter, avec Valhalla ou openrouteservice en secours. Le résultat reste jusqu'à 24 heures dans la mémoire du serveur ; le trajet n'est enregistré que si vous le demandez. Un lien Google Maps partagé vers l'appli peut être ouvert chez Google. Une cloche ou une alerte envoie en plus le nom et le point de son lieu (à 1 km près), son réglage, la langue, le fuseau horaire et l'adresse de notification du téléphone. Le compte est facultatif : il se relie avec Google, une clé d'accès ou une adresse e-mail, et peut garder vos lieux. Le fond de carte (OpenFreeMap, ou l'IGN si vous le choisissez) voit la zone affichée. Un rapport de plantage sans nom ni lieu (modèle du téléphone, version d'Android, identifiant tiré à l'installation) peut être envoyé.</p>
 		</div>
 		<div>
 			<h3>Ouvert</h3>
@@ -220,7 +220,7 @@ parent: vigie
 		<li><strong>La sortie sur Google Play.</strong> Google demande 12 testeurs pendant 14 jours avant de publier l'appli. Elle est en test fermé en France (outre-mer compris), en Belgique, en Suisse, au Luxembourg, à Monaco et en Turquie.</li>
 		<li><strong>La houle corrigée.</strong> Une correction par les bouées existe pour huit spots, mesurée mais laissée de côté ; à décider si les verdicts doivent s'en servir.</li>
 		<li><strong>Des alertes mieux réglées</strong> : les seuils par défaut après une mesure de deux à trois semaines, puis d'autres critères.</li>
-		<li><strong>La pluie plus fine aux Antilles</strong> : un banc de mesure du radar est en cours.</li>
+		<li><strong>La pluie plus fine aux Antilles</strong> : la prévision à la demi-heure a été mesurée sur une semaine : elle trouve un peu plus d'une pluie sur deux, et environ une annonce sur trois est fausse. Rien n'est changé pour l'instant.</li>
 		<li><strong>Un iPhone.</strong> Le relevé de ce qu'Apple demande est fait (compte, outils, notifications) ; la faisabilité est à l'étude, l'appli Android étant native.</li>
 		<li><strong>L'écran Meridien</strong> : un écran mural qui lit la même API, <a href="/meridien/">encore à ses débuts</a>.</li>
 	</ul>

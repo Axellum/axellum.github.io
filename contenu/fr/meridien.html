@@ -2,7 +2,7 @@ chemin: /meridien/
 paire: meridien
 titre: Meridien, écran tactile autonome pour ESP32-P4
 description: Meridien : firmware natif ESP-IDF et LVGL pour écran tactile ESP32-P4 (Waveshare 7B). Heure, météo, sans Home Assistant. Début de projet.
-maj: 2026-12-22
+maj: 2026-12-26
 image: meridien-accueil-1024x600.webp
 fil: Meridien
 menu: Meridien
@@ -74,7 +74,7 @@ logo: logo-meridien.svg
 
 <section class="bloc" aria-labelledby="etat">
 	<h2 id="etat">Où il en est</h2>
-	<p>Relevé le 22 décembre 2026 dans le <a href="https://github.com/Axellum/meridien/blob/main/docs/compatibilite.md#version-française">tableau de compatibilité</a> du dépôt, où une fonction n'est écrite «&nbsp;constatée&nbsp;» que sur la carte où elle a été vue.</p>
+	<p>Relevé le 26 décembre 2026 dans le <a href="https://github.com/Axellum/meridien/blob/main/docs/compatibilite.md#version-française">tableau de compatibilité</a> du dépôt, où une fonction n'est écrite «&nbsp;constatée&nbsp;» que sur la carte où elle a été vue.</p>
 	<div class="grille">
 		<div>
 			<h3>Vu tourner sur la carte</h3>
@@ -103,7 +103,7 @@ logo: logo-meridien.svg
 		<li><strong>Peu essayé ailleurs</strong> : l'intégration continue de GitHub compile les deux cartes avec ESP-IDF 5.5.5, mais le script de compilation pour Windows n'a été essayé sur aucun autre PC que le mien.</li>
 		<li><strong>Sécurité modeste</strong> : le mot de passe Wi-Fi et les réglages sont gardés dans la mémoire flash de l'appareil <strong>sans chiffrement</strong>, et la page de réglages est servie en HTTP local, derrière un code à six chiffres (voir <a href="https://github.com/Axellum/meridien/blob/main/SECURITY.md#version-française">SECURITY.md</a>).</li>
 		<li><strong>Une mémoire comptée</strong> : la mémoire libre baisse lentement pendant que l'écran tourne ; d'après le dépôt, ce sont les caches de polices de LVGL qui se remplissent, pas une fuite (prouvé sur ordinateur le 12 novembre 2026, pas sur la carte).</li>
-		<li><strong>Un éclair blanc sur la 7B</strong>, quelques fois par jour : la dalle passe au blanc pendant environ une image, le plus souvent pendant une requête HTTPS. D'après les films relus le 22 décembre 2026, c'est la dalle qui blanchit, pas le rétroéclairage qui monte comme cette page le disait ; la cause n'est pas prouvée (<a href="https://github.com/Axellum/meridien/blob/main/docs/mesures/flash-blanc-7b.md">ce qu'on sait</a>).</li>
+		<li><strong>Un éclair blanc sur la 7B</strong>, vu quelques fois par jour : la dalle passe au blanc pendant environ une image. Le mécanisme est prouvé sur la carte depuis le 22 décembre 2026 : la dalle manque une image quand le signal qui relance l'envoi arrive trop tard. Une correction lui laisse plus de temps, et une cause de retard trouvée le 23 décembre est corrigée ; tous les éclairs ne sont pas expliqués, et il faut encore plusieurs jours de service pour savoir si c'est réglé (<a href="https://github.com/Axellum/meridien/blob/main/docs/mesures/flash-blanc-7b.md">ce qu'on sait</a>).</li>
 		<li><strong>Des traductions pas relues</strong> : seul le français a été relu ; les six autres langues ont été écrites par une IA, et aucune n'a été relue par un locuteur.</li>
 		<li><strong>Un seul mainteneur</strong>, un code écrit avec beaucoup d'aide de l'IA, aucune promesse de support.</li>
 	</ul>

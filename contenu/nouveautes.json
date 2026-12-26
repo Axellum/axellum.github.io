@@ -1,5 +1,17 @@
 [
 	{
+		"cle": "vigie-api@v1.8.0",
+		"projet": "vigie",
+		"depot": "vigie-api",
+		"version": "1.8.0",
+		"date": "2026-12-24T19:12:43Z",
+		"url": "https://github.com/Axellum/vigie-api/releases/tag/v1.8.0",
+		"titre": {
+			"en": "a page for each day, more settings and one colour scale for the wind in the Home Assistant card",
+			"fr": "une page pour chaque jour, plus de réglages et une seule échelle de couleurs du vent dans la carte Home Assistant"
+		}
+	},
+	{
 		"cle": "vigie-api@v1.7.0",
 		"projet": "vigie",
 		"depot": "vigie-api",
