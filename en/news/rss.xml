@@ -4,9 +4,33 @@
     <title>What&#x27;s new · Aux fils des idées</title>
     <link>https://auxfilsdesidees.fr/en/news/</link>
     <atom:link href="https://auxfilsdesidees.fr/en/news/rss.xml" rel="self" type="application/rss+xml"/>
-    <description>Released versions of Axel Duviella&#x27;s projects: Vigie, the Home Assistant display and the AI engine.</description>
+    <description>What&#x27;s new in Axel Duviella&#x27;s projects: Vigie, the Home Assistant display and the AI engine.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:12:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:25:17 GMT</lastBuildDate>
+    <item>
+      <title>Vigie API 1.9.0: a steadier map and the tide on the beaches in the Home Assistant card, and warnings that say when they could not be read</title>
+      <link>https://github.com/Axellum/vigie-api/releases/tag/v1.9.0</link>
+      <guid isPermaLink="true">https://github.com/Axellum/vigie-api/releases/tag/v1.9.0</guid>
+      <pubDate>Sun, 27 Dec 2026 09:25:17 GMT</pubDate>
+      <category>Vigie API</category>
+      <description>a steadier map and the tide on the beaches in the Home Assistant card, and warnings that say when they could not be read</description>
+    </item>
+    <item>
+      <title>Vigie, the website: the tide and the waves are no longer shown at sheltered beaches, where those of the open sea would be wrong, and drought is read better by the sea</title>
+      <link>https://vigie.auxfilsdesidees.fr/sea</link>
+      <guid isPermaLink="false">vigie-site@2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 08:35:00 GMT</pubDate>
+      <category>Vigie, the website</category>
+      <description>the tide and the waves are no longer shown at sheltered beaches, where those of the open sea would be wrong, and drought is read better by the sea</description>
+    </item>
+    <item>
+      <title>Vigie, the website: a page for each seaside town with its beaches, the tide on the map, rainy nights announced, and the rain of the hour told with its margin</title>
+      <link>https://vigie.auxfilsdesidees.fr/sea/communes/soorts-hossegor-40304</link>
+      <guid isPermaLink="false">vigie-site@2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 20:41:00 GMT</pubDate>
+      <category>Vigie, the website</category>
+      <description>a page for each seaside town with its beaches, the tide on the map, rainy nights announced, and the rain of the hour told with its margin</description>
+    </item>
     <item>
       <title>Vigie API 1.8.0: a page for each day, more settings and one colour scale for the wind in the Home Assistant card</title>
       <link>https://github.com/Axellum/vigie-api/releases/tag/v1.8.0</link>

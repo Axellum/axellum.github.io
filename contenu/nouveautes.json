@@ -1,5 +1,45 @@
 [
 	{
+		"cle": "vigie-api@v1.9.0",
+		"projet": "vigie",
+		"depot": "vigie-api",
+		"version": "1.9.0",
+		"date": "2026-12-27T09:25:17Z",
+		"url": "https://github.com/Axellum/vigie-api/releases/tag/v1.9.0",
+		"titre": {
+			"en": "a steadier map and the tide on the beaches in the Home Assistant card, and warnings that say when they could not be read",
+			"fr": "une carte plus stable et la marée sur les plages dans la carte Home Assistant, et des vigilances qui disent quand elles n'ont pas pu être lues"
+		}
+	},
+	{
+		"cle": "vigie-site@2026-12-27",
+		"projet": "vigie",
+		"nom": {
+			"fr": "Vigie, le site",
+			"en": "Vigie, the website"
+		},
+		"date": "2026-12-27T08:35:00Z",
+		"url": "https://vigie.auxfilsdesidees.fr/sea",
+		"titre": {
+			"fr": "la marée et les vagues ne s'affichent plus sur les plages abritées, où celles du large seraient fausses, et la sécheresse est mieux lue au bord de la mer",
+			"en": "the tide and the waves are no longer shown at sheltered beaches, where those of the open sea would be wrong, and drought is read better by the sea"
+		}
+	},
+	{
+		"cle": "vigie-site@2026-12-26",
+		"projet": "vigie",
+		"nom": {
+			"fr": "Vigie, le site",
+			"en": "Vigie, the website"
+		},
+		"date": "2026-12-26T20:41:00Z",
+		"url": "https://vigie.auxfilsdesidees.fr/sea/communes/soorts-hossegor-40304",
+		"titre": {
+			"fr": "une page par commune du littoral avec ses plages, la marée sur la carte, les nuits pluvieuses annoncées et la pluie de l'heure dite avec sa marge",
+			"en": "a page for each seaside town with its beaches, the tide on the map, rainy nights announced, and the rain of the hour told with its margin"
+		}
+	},
+	{
 		"cle": "vigie-api@v1.8.0",
 		"projet": "vigie",
 		"depot": "vigie-api",
