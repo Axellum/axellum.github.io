@@ -1,5 +1,19 @@
 [
 	{
+		"cle": "vigie-licence@2026-12-27",
+		"projet": "vigie",
+		"nom": {
+			"fr": "Vigie, la licence",
+			"en": "Vigie, the licence"
+		},
+		"date": "2026-12-27T13:00:00Z",
+		"url": "https://github.com/Axellum/vigie-api#licence-data-and-credits",
+		"titre": {
+			"fr": "Le code de Vigie (l'API, le site, l'appli, la météo et le radar) passe de la licence MIT à l'AGPL. Vous pouvez toujours l'utiliser, le modifier et l'installer chez vous ; si vous proposez votre version à d'autres, partagez aussi son code. La carte Home Assistant et l'écran Méridien restent sous MIT, comme tout ce qui a déjà été publié.",
+			"en": "The code of Vigie (the API, the site, the app, the weather and the radar) moves from the MIT licence to the AGPL. You can still use it, change it and run it at home; if you offer your version to others, share its code too. The Home Assistant card and the Meridien screen stay under MIT, and so does everything already published."
+		}
+	},
+	{
 		"cle": "vigie-api@v1.9.0",
 		"projet": "vigie",
 		"depot": "vigie-api",

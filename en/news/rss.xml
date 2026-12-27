@@ -6,7 +6,15 @@
     <atom:link href="https://auxfilsdesidees.fr/en/news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>What&#x27;s new in Axel Duviella&#x27;s projects: Vigie, the Home Assistant display and the AI engine.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:25:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Vigie, the licence: The code of Vigie (the API, the site, the app, the weather and the radar) moves from the MIT licence to the AGPL. You can still use it, change it and run it at home; if you offer your version to others, share its code too. The Home Assistant card and the Meridien screen stay under MIT, and so does everything already published.</title>
+      <link>https://github.com/Axellum/vigie-api#licence-data-and-credits</link>
+      <guid isPermaLink="false">vigie-licence@2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 13:00:00 GMT</pubDate>
+      <category>Vigie, the licence</category>
+      <description>The code of Vigie (the API, the site, the app, the weather and the radar) moves from the MIT licence to the AGPL. You can still use it, change it and run it at home; if you offer your version to others, share its code too. The Home Assistant card and the Meridien screen stay under MIT, and so does everything already published.</description>
+    </item>
     <item>
       <title>Vigie API 1.9.0: a steadier map and the tide on the beaches in the Home Assistant card, and warnings that say when they could not be read</title>
       <link>https://github.com/Axellum/vigie-api/releases/tag/v1.9.0</link>
