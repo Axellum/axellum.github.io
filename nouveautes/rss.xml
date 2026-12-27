@@ -6,7 +6,15 @@
     <atom:link href="https://auxfilsdesidees.fr/nouveautes/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Les nouveautés des projets d&#x27;Axel Duviella : Vigie, l&#x27;écran Home Assistant et le moteur IA.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:25:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Vigie, la licence : Le code de Vigie (l&#x27;API, le site, l&#x27;appli, la météo et le radar) passe de la licence MIT à l&#x27;AGPL. Vous pouvez toujours l&#x27;utiliser, le modifier et l&#x27;installer chez vous ; si vous proposez votre version à d&#x27;autres, partagez aussi son code. La carte Home Assistant et l&#x27;écran Méridien restent sous MIT, comme tout ce qui a déjà été publié.</title>
+      <link>https://github.com/Axellum/vigie-api#licence-data-and-credits</link>
+      <guid isPermaLink="false">vigie-licence@2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 13:00:00 GMT</pubDate>
+      <category>Vigie, la licence</category>
+      <description>Le code de Vigie (l&#x27;API, le site, l&#x27;appli, la météo et le radar) passe de la licence MIT à l&#x27;AGPL. Vous pouvez toujours l&#x27;utiliser, le modifier et l&#x27;installer chez vous ; si vous proposez votre version à d&#x27;autres, partagez aussi son code. La carte Home Assistant et l&#x27;écran Méridien restent sous MIT, comme tout ce qui a déjà été publié.</description>
+    </item>
     <item>
       <title>Vigie API 1.9.0 : une carte plus stable et la marée sur les plages dans la carte Home Assistant, et des vigilances qui disent quand elles n&#x27;ont pas pu être lues</title>
       <link>https://github.com/Axellum/vigie-api/releases/tag/v1.9.0</link>
