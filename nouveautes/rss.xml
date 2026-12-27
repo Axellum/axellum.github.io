@@ -4,9 +4,33 @@
     <title>Nouveautés · Aux fils des idées</title>
     <link>https://auxfilsdesidees.fr/nouveautes/</link>
     <atom:link href="https://auxfilsdesidees.fr/nouveautes/rss.xml" rel="self" type="application/rss+xml"/>
-    <description>Les versions publiées des projets d&#x27;Axel Duviella : Vigie, l&#x27;écran Home Assistant et le moteur IA.</description>
+    <description>Les nouveautés des projets d&#x27;Axel Duviella : Vigie, l&#x27;écran Home Assistant et le moteur IA.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:12:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:25:17 GMT</lastBuildDate>
+    <item>
+      <title>Vigie API 1.9.0 : une carte plus stable et la marée sur les plages dans la carte Home Assistant, et des vigilances qui disent quand elles n&#x27;ont pas pu être lues</title>
+      <link>https://github.com/Axellum/vigie-api/releases/tag/v1.9.0</link>
+      <guid isPermaLink="true">https://github.com/Axellum/vigie-api/releases/tag/v1.9.0</guid>
+      <pubDate>Sun, 27 Dec 2026 09:25:17 GMT</pubDate>
+      <category>Vigie API</category>
+      <description>une carte plus stable et la marée sur les plages dans la carte Home Assistant, et des vigilances qui disent quand elles n&#x27;ont pas pu être lues</description>
+    </item>
+    <item>
+      <title>Vigie, le site : la marée et les vagues ne s&#x27;affichent plus sur les plages abritées, où celles du large seraient fausses, et la sécheresse est mieux lue au bord de la mer</title>
+      <link>https://vigie.auxfilsdesidees.fr/sea</link>
+      <guid isPermaLink="false">vigie-site@2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 08:35:00 GMT</pubDate>
+      <category>Vigie, le site</category>
+      <description>la marée et les vagues ne s&#x27;affichent plus sur les plages abritées, où celles du large seraient fausses, et la sécheresse est mieux lue au bord de la mer</description>
+    </item>
+    <item>
+      <title>Vigie, le site : une page par commune du littoral avec ses plages, la marée sur la carte, les nuits pluvieuses annoncées et la pluie de l&#x27;heure dite avec sa marge</title>
+      <link>https://vigie.auxfilsdesidees.fr/sea/communes/soorts-hossegor-40304</link>
+      <guid isPermaLink="false">vigie-site@2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 20:41:00 GMT</pubDate>
+      <category>Vigie, le site</category>
+      <description>une page par commune du littoral avec ses plages, la marée sur la carte, les nuits pluvieuses annoncées et la pluie de l&#x27;heure dite avec sa marge</description>
+    </item>
     <item>
       <title>Vigie API 1.8.0 : une page pour chaque jour, plus de réglages et une seule échelle de couleurs du vent dans la carte Home Assistant</title>
       <link>https://github.com/Axellum/vigie-api/releases/tag/v1.8.0</link>

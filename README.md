@@ -19,6 +19,10 @@ auxfilsdesidees.fr, lui, ne change qu'avec `./deploy.sh`. Une PR reste donc ouve
   quand le nom de la release n'en donne pas, cas de Vigie API), puis
   `python construire.py` refait la page `/nouveautes/` (`/en/news/`), les trois dernières versions de l'accueil et les
   flux RSS (`rss.xml` dans le dossier de chaque page). La CI ne lit que le fichier, jamais GitHub.
+- **Mise en ligne sans version** (le site de Vigie n'en a pas) : ajouter à la main une entrée dans `contenu/nouveautes.json`,
+  avec `cle` (`vigie-site@AAAA-MM-JJ`), `projet`, `nom` (fr et en), `date` en UTC, `url` d'une page à voir et `titre` (fr et en),
+  à sa place dans l'ordre des dates. Une par mise en ligne marquante, deux lignes au plus, et seulement ce qui se voit en ligne.
+  `outils/nouveautes.py` la garde.
 - **Affichage** : l'en-tête passe sur deux lignes sous 900 px. Un menu ou un onglet de plus se contrôle à 320, 390, 761, 901 et 1240 px
   de large, dans les deux langues (la page ne doit pas défiler de côté), et au clavier.
 - **Exemples de configuration** : `exemples/fr/` et `exemples/en/` (même code, commentaires et textes traduits).

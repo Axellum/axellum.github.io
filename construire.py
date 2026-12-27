@@ -11,7 +11,8 @@ parent (paire de la page du projet : la page est alors une sous-page, rangée pa
 logo (page d'un projet : son logo sous /assets/, montré devant le nom du projet au-dessus des onglets).
 Menu du haut : les projets. Sous le fil d'Ariane : les onglets du projet ; à droite, le sommaire (<h2 id>) de la page.
 Un bloc <!--ld … ld--> dans le corps est un objet JSON-LD de plus, ajouté au graphe de la page.
-Nouveautés : contenu/nouveautes.json (versions publiées, tenu à jour par outils/nouveautes.py). Dans un corps,
+Nouveautés : contenu/nouveautes.json (versions publiées, tenues à jour par outils/nouveautes.py, et mises en ligne sans
+version, écrites à la main avec un « nom » : le site de Vigie). Dans un corps,
 <!--nouveautes--> devient la liste complète par mois, <!--nouveautes 3--> les trois dernières ; la page de paire
 « nouveautes » porte aussi le flux RSS de sa langue (rss.xml dans son dossier).
 Exemples : <!--exemple nom--> devient exemples/<langue>/<nom>.yaml en bloc de code. Les anciennes adresses de
@@ -52,9 +53,10 @@ TEXTES = {
 		"devise": "Des outils ouverts pour la météo et la maison, faits avec l'IA et partagés au cas où.",
 		"nouveautes": "Nouveautés",
 		"notes": "Notes de version",
+		"voir": "Voir en ligne",
 		"flux": "Flux RSS",
 		"flux_titre": "Nouveautés · Aux fils des idées",
-		"flux_description": "Les versions publiées des projets d'Axel Duviella : Vigie, l'écran Home Assistant et le moteur IA.",
+		"flux_description": "Les nouveautés des projets d'Axel Duviella : Vigie, l'écran Home Assistant et le moteur IA.",
 		"deux_points": " : ",
 		"mois": ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
 			"novembre", "décembre"),
@@ -85,9 +87,10 @@ TEXTES = {
 		"devise": "Open tools for the weather and the home, made with AI and shared in case they help.",
 		"nouveautes": "What's new",
 		"notes": "Release notes",
+		"voir": "See it online",
 		"flux": "RSS feed",
 		"flux_titre": "What's new · Aux fils des idées",
-		"flux_description": "Released versions of Axel Duviella's projects: Vigie, the Home Assistant display and the AI engine.",
+		"flux_description": "What's new in Axel Duviella's projects: Vigie, the Home Assistant display and the AI engine.",
 		"deux_points": ": ",
 		"mois": ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
 			"November", "December"),
@@ -276,16 +279,18 @@ def pied(page: dict, pages: list[dict]) -> str:
 	)
 
 
-def nom_version(e: dict, langue: str, par_paire: dict) -> tuple[str, str, dict]:
-	"""(« Écran Home Assistant 3.9.0 », titre dans la langue ou à défaut en anglais, page du projet)."""
+def nom_version(e: dict, langue: str, par_paire: dict) -> tuple[str, str, str, dict]:
+	"""(« Écran Home Assistant », « 3.9.0 », titre dans la langue ou à défaut en anglais, page du projet).
+
+	Une mise en ligne sans version porte son « nom » dans chaque langue, et une version vide."""
 	projet = par_paire[e["projet"]][langue]
-	nom = NOMS_DEPOTS.get(e["depot"], projet.get("menu") or projet["fil"])
-	return f'{nom} {e["version"]}', e["titre"].get(langue) or e["titre"]["en"], projet
+	nom = e["nom"][langue] if "nom" in e else NOMS_DEPOTS.get(e["depot"], projet.get("menu") or projet["fil"])
+	return nom, e.get("version", ""), e["titre"].get(langue) or e["titre"]["en"], projet
 
 
 def nouveaute(e: dict, langue: str, par_paire: dict) -> str:
 	t = TEXTES[langue]
-	nom, titre, projet = nom_version(e, langue, par_paire)
+	nom, version, titre, projet = nom_version(e, langue, par_paire)
 	annee, mois, jour = e["date"][:10].split("-")
 	langue_titre = "" if e["titre"].get(langue) else ' lang="en"'
 	resume = f'\t\t\t\t<p{langue_titre}>{html.escape(titre)}</p>\n' if titre else ""
@@ -293,8 +298,8 @@ def nouveaute(e: dict, langue: str, par_paire: dict) -> str:
 		'\t\t<li>\n'
 		f'\t\t\t<time datetime="{e["date"][:10]}">{int(jour)} {t["mois_court"][int(mois) - 1]} {annee}</time>\n'
 		'\t\t\t<div>\n'
-		f'\t\t\t\t<strong><a href="{projet["chemin"]}">{html.escape(nom.rsplit(" ", 1)[0])}</a> {e["version"]}</strong>\n{resume}'
-		f'\t\t\t\t<a href="{e["url"]}">{t["notes"]}</a>\n'
+		f'\t\t\t\t<strong><a href="{projet["chemin"]}">{html.escape(nom)}</a>{" " + version if version else ""}</strong>\n{resume}'
+		f'\t\t\t\t<a href="{e["url"]}">{t["notes"] if version else t["voir"]}</a>\n'
 		'\t\t\t</div>\n'
 		'\t\t</li>\n'
 	)
@@ -367,15 +372,18 @@ def flux_rss(langue: str, par_paire: dict) -> str:
 
 	articles = []
 	for e in NOUVEAUTES:
-		nom, titre, _ = nom_version(e, langue, par_paire)
+		nom, version, titre, _ = nom_version(e, langue, par_paire)
+		complet = f"{nom} {version}".rstrip()
+		# Deux mises en ligne peuvent mener à la même page : leur clé, unique, sert d'identifiant dans le flux
+		guid = f'<guid isPermaLink="true">{e["url"]}</guid>' if version else f'<guid isPermaLink="false">{e["cle"]}</guid>'
 		articles.append(
 			"    <item>\n"
-			f"      <title>{x(nom + (t['deux_points'] + titre if titre else ''))}</title>\n"
+			f"      <title>{x(complet + (t['deux_points'] + titre if titre else ''))}</title>\n"
 			f"      <link>{e['url']}</link>\n"
-			f"      <guid isPermaLink=\"true\">{e['url']}</guid>\n"
+			f"      {guid}\n"
 			f"      <pubDate>{date822(e['date'])}</pubDate>\n"
-			f"      <category>{x(nom.rsplit(' ', 1)[0])}</category>\n"
-			f"      <description>{x(titre or nom)}</description>\n"
+			f"      <category>{x(nom)}</category>\n"
+			f"      <description>{x(titre or complet)}</description>\n"
 			"    </item>"
 		)
 	return (
